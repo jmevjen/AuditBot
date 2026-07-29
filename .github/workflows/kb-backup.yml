@@ -1,0 +1,78 @@
+# Save this file to .github/workflows/kb-backup.yml in the repo that holds
+# this project (kb_snapshot/, zendesk_kb_backup.py, requirements.txt, etc.).
+#
+# Runs the incremental Zendesk pull nightly (cheap — usually a handful of
+# changed articles) and adds a full deletion-reconciliation pass once a
+# week (still cheap, just a metadata-only listing call). Commits the
+# snapshot directly back to the repo, so git history is your backup/
+# rollback log — no separate storage service, no cost beyond GitHub's
+# free tier. Also regenerates the one-.docx-per-article export
+# (docs_export/) from whatever changed, same commit cadence.
+#
+# One-time setup:
+#   1. Repo Settings > Actions > General > Workflow permissions ->
+#      "Read and write permissions" (needed so the workflow can push).
+#   2. Repo Settings > Secrets and variables > Actions, add:
+#        ZENDESK_SUBDOMAIN, ZENDESK_EMAIL, ZENDESK_API_TOKEN, DRIVE_FOLDER_ID
+#        GCP_SA_KEY  <- the full JSON content of the article-audit-runner
+#                       service account key (Drive API must be enabled on
+#                       that GCP project, and that service account must be
+#                       added as a member (Content Manager+) of the
+#                       destination Shared Drive)
+
+name: KB Backup
+
+on:
+  schedule:
+    - cron: "0 6 * * *"   # 6am UTC daily
+  workflow_dispatch: {}     # lets you trigger a run manually from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r requirements.txt
+
+      - name: Run backup (reconcile weekly, on Sundays)
+        env:
+          ZENDESK_SUBDOMAIN: ${{ secrets.ZENDESK_SUBDOMAIN }}
+          ZENDESK_EMAIL: ${{ secrets.ZENDESK_EMAIL }}
+          ZENDESK_API_TOKEN: ${{ secrets.ZENDESK_API_TOKEN }}
+        run: |
+          git config --global user.name "kb-backup-bot"
+          git config --global user.email "actions@users.noreply.github.com"
+          FLAG=""
+          if [ "$(date +%u)" -eq 7 ]; then
+            FLAG="--reconcile"
+          fi
+          python zendesk_kb_backup.py --kb-dir ./kb_snapshot $FLAG
+          python export_kb_to_docx.py --kb-dir ./kb_snapshot --out-dir ./docs_export
+          git add docs_export
+          git commit -m "Update exported .docx files" || true
+
+      - name: Push snapshot changes
+        run: git push
+
+      - name: Upload changed .docx files to Google Drive
+        env:
+          DRIVE_FOLDER_ID: ${{ secrets.DRIVE_FOLDER_ID }}
+        run: |
+          echo '${{ secrets.GCP_SA_KEY }}' > /tmp/sa-key.json
+          export GOOGLE_APPLICATION_CREDENTIALS=/tmp/sa-key.json
+          python drive_upload.py --docs-dir ./docs_export --drive-folder-id "$DRIVE_FOLDER_ID"
+          rm -f /tmp/sa-key.json
+
+      - name: Commit Drive upload manifest
+        run: |
+          git add docs_export/_drive_manifest.json
+          git commit -m "Update Drive upload manifest" || true
+          git push
