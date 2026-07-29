@@ -36,8 +36,19 @@ from pathlib import Path
 
 from google.oauth2 import service_account
 from googleapiclient.discovery import build
-from googleapiclient.errors import HttpError
+from googleapiclient.errors import HttpError, ResumableUploadError
 from googleapiclient.http import MediaFileUpload
+
+# Resumable media uploads (used here since every .docx goes through
+# media_body=...) raise ResumableUploadError from inside next_chunk() when
+# the initiating request 404s — e.g. updating a fileId that no longer
+# exists. That's a distinct path from the HttpError a normal (non-media)
+# request raises, and needs to be caught explicitly alongside it.
+DRIVE_ERRORS = (HttpError, ResumableUploadError)
+
+
+def status_of(exc: Exception) -> int | None:
+    return getattr(getattr(exc, "resp", None), "status", None)
 
 SCOPES = ["https://www.googleapis.com/auth/drive"]
 DOC_MANIFEST_NAME = "_doc_manifest.json"
@@ -106,9 +117,10 @@ def upload_or_update(service, drive_id: str, filename: str, local_path: Path, ex
                 .execute()
             )
             return result["id"]
-        except HttpError as exc:
-            if exc.resp.status != 404:
+        except DRIVE_ERRORS as exc:
+            if status_of(exc) != 404:
                 raise
+            print(f"  fileId {existing_file_id} for {filename!r} not found in Drive — recreating")
             # Someone deleted/trashed it manually in Drive — fall through and recreate.
 
     result = (
@@ -133,8 +145,8 @@ def move_to_removed(service, drive_id: str, removed_folder_id: str, file_id: str
             supportsAllDrives=True,
             fields="id, parents",
         ).execute()
-    except HttpError as exc:
-        if exc.resp.status != 404:
+    except DRIVE_ERRORS as exc:
+        if status_of(exc) != 404:
             raise
         # Already gone from Drive — nothing to move.
 
@@ -145,7 +157,7 @@ def main(docs_dir_str: str, drive_id: str) -> None:
     drive_manifest = load_json(docs_dir / DRIVE_MANIFEST_NAME)
 
     service = get_service()
-    uploaded, skipped, moved = 0, 0, 0
+    uploaded, skipped, failed = 0, 0, 0
 
     for article_id, entry in doc_manifest.items():
         prior = drive_manifest.get(article_id)
@@ -154,25 +166,44 @@ def main(docs_dir_str: str, drive_id: str) -> None:
             continue
 
         local_path = docs_dir / entry["filename"]
-        file_id = upload_or_update(
-            service, drive_id, entry["filename"], local_path, prior["drive_file_id"] if prior else None
-        )
+        try:
+            file_id = upload_or_update(
+                service, drive_id, entry["filename"], local_path, prior["drive_file_id"] if prior else None
+            )
+        except Exception as exc:  # noqa: BLE001 - one bad file shouldn't fail the whole run
+            print(f"  FAILED to upload {entry['filename']!r} (article {article_id}): {exc}")
+            failed += 1
+            continue
         drive_manifest[article_id] = {"drive_file_id": file_id, "content_hash": entry["content_hash"]}
         uploaded += 1
 
     # Articles export_kb_to_docx.py archived locally (dropped from
     # _doc_manifest.json) — move their Drive copy to _removed/ too.
     removed_folder_id = None
+    moved = 0
     for article_id in list(drive_manifest.keys()):
         if article_id not in doc_manifest:
-            if removed_folder_id is None:
-                removed_folder_id = ensure_removed_folder(service, drive_id)
-            move_to_removed(service, drive_id, removed_folder_id, drive_manifest[article_id]["drive_file_id"])
+            try:
+                if removed_folder_id is None:
+                    removed_folder_id = ensure_removed_folder(service, drive_id)
+                move_to_removed(service, drive_id, removed_folder_id, drive_manifest[article_id]["drive_file_id"])
+            except Exception as exc:  # noqa: BLE001 - same rule: don't fail the whole run
+                print(f"  FAILED to archive article {article_id} in Drive: {exc}")
+                failed += 1
+                continue
             del drive_manifest[article_id]
             moved += 1
 
     save_json(docs_dir / DRIVE_MANIFEST_NAME, drive_manifest)
-    print(f"{uploaded} uploaded/updated, {skipped} unchanged (skipped), {moved} moved to Drive _removed/")
+    print(
+        f"{uploaded} uploaded/updated, {skipped} unchanged (skipped), "
+        f"{moved} moved to Drive _removed/, {failed} failed"
+    )
+    if failed:
+        # Still exit non-zero so the Actions run shows red and you notice —
+        # partial progress is saved to the manifest either way, so a retry
+        # only has to redo the ones that actually failed.
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":
