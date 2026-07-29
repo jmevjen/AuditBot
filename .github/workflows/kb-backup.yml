@@ -33,6 +33,7 @@ permissions:
 jobs:
   backup:
     runs-on: ubuntu-latest
+    timeout-minutes: 15   # safety net — without this, a hang defaults to GitHub's 6-hour job cap
     steps:
       - uses: actions/checkout@v4
 
@@ -60,7 +61,12 @@ jobs:
           git commit -m "Update exported .docx files" || true
 
       - name: Push snapshot changes
-        run: git push
+        run: |
+          # rebase onto whatever landed on main since this job's checkout —
+          # from a concurrent run, or a local push in between — before
+          # pushing, so a stale checkout doesn't get rejected.
+          git pull --rebase origin main
+          git push
 
       - name: Upload changed .docx files to Google Drive
         env:
@@ -75,4 +81,5 @@ jobs:
         run: |
           git add docs_export/_drive_manifest.json
           git commit -m "Update Drive upload manifest" || true
+          git pull --rebase origin main
           git push
