@@ -32,6 +32,8 @@ Usage:
 import argparse
 import json
 import os
+import ssl
+import time
 from pathlib import Path
 
 from google.oauth2 import service_account
@@ -46,9 +48,41 @@ from googleapiclient.http import MediaFileUpload
 # request raises, and needs to be caught explicitly alongside it.
 DRIVE_ERRORS = (HttpError, ResumableUploadError)
 
+# Dropped connections / SSL resets during a resumable upload's PUT don't
+# come through as HttpError at all — they're raw transport-level errors.
+# At ~2,000 API calls in one run (the size of this KB), a handful of these
+# and the occasional 503 are just normal noise, not a real problem — worth
+# retrying automatically rather than failing the article and waiting for
+# the next scheduled run to pick it up.
+TRANSIENT_NETWORK_ERRORS = (ssl.SSLError, ConnectionError, TimeoutError)
+
 
 def status_of(exc: Exception) -> int | None:
     return getattr(getattr(exc, "resp", None), "status", None)
+
+
+def execute_with_retries(request, max_attempts: int = 3, base_delay: float = 2.0):
+    """Retry transient failures (5xx, dropped connections) with backoff.
+    Non-transient errors (4xx, including 404) are re-raised immediately so
+    callers' own fallback logic (e.g. upload_or_update's create-on-404) can
+    handle them instead of wasting time retrying something that won't
+    change on its own."""
+    for attempt in range(1, max_attempts + 1):
+        try:
+            return request.execute()
+        except DRIVE_ERRORS as exc:
+            status = status_of(exc)
+            if status is not None and status < 500:
+                raise
+            if attempt == max_attempts:
+                raise
+            print(f"    transient Drive error (attempt {attempt}/{max_attempts}), retrying: {exc}")
+        except TRANSIENT_NETWORK_ERRORS as exc:
+            if attempt == max_attempts:
+                raise
+            print(f"    connection error (attempt {attempt}/{max_attempts}), retrying: {exc}")
+        time.sleep(base_delay * attempt)
+
 
 SCOPES = ["https://www.googleapis.com/auth/drive"]
 DOC_MANIFEST_NAME = "_doc_manifest.json"
@@ -72,9 +106,8 @@ def save_json(path: Path, data: dict) -> None:
 
 
 def ensure_removed_folder(service, drive_id: str) -> str:
-    resp = (
-        service.files()
-        .list(
+    resp = execute_with_retries(
+        service.files().list(
             q=f"name = '_removed' and '{drive_id}' in parents and mimeType = '{FOLDER_MIME}' and trashed = false",
             corpora="drive",
             driveId=drive_id,
@@ -82,20 +115,17 @@ def ensure_removed_folder(service, drive_id: str) -> str:
             supportsAllDrives=True,
             fields="files(id, name)",
         )
-        .execute()
     )
     files = resp.get("files", [])
     if files:
         return files[0]["id"]
 
-    folder = (
-        service.files()
-        .create(
+    folder = execute_with_retries(
+        service.files().create(
             body={"name": "_removed", "mimeType": FOLDER_MIME, "parents": [drive_id]},
             supportsAllDrives=True,
             fields="id",
         )
-        .execute()
     )
     return folder["id"]
 
@@ -105,16 +135,14 @@ def upload_or_update(service, drive_id: str, filename: str, local_path: Path, ex
 
     if existing_file_id:
         try:
-            result = (
-                service.files()
-                .update(
+            result = execute_with_retries(
+                service.files().update(
                     fileId=existing_file_id,
                     body={"name": filename},
                     media_body=media,
                     supportsAllDrives=True,
                     fields="id",
                 )
-                .execute()
             )
             return result["id"]
         except DRIVE_ERRORS as exc:
@@ -123,28 +151,28 @@ def upload_or_update(service, drive_id: str, filename: str, local_path: Path, ex
             print(f"  fileId {existing_file_id} for {filename!r} not found in Drive — recreating")
             # Someone deleted/trashed it manually in Drive — fall through and recreate.
 
-    result = (
-        service.files()
-        .create(
+    result = execute_with_retries(
+        service.files().create(
             body={"name": filename, "parents": [drive_id]},
             media_body=media,
             supportsAllDrives=True,
             fields="id",
         )
-        .execute()
     )
     return result["id"]
 
 
 def move_to_removed(service, drive_id: str, removed_folder_id: str, file_id: str) -> None:
     try:
-        service.files().update(
-            fileId=file_id,
-            addParents=removed_folder_id,
-            removeParents=drive_id,
-            supportsAllDrives=True,
-            fields="id, parents",
-        ).execute()
+        execute_with_retries(
+            service.files().update(
+                fileId=file_id,
+                addParents=removed_folder_id,
+                removeParents=drive_id,
+                supportsAllDrives=True,
+                fields="id, parents",
+            )
+        )
     except DRIVE_ERRORS as exc:
         if status_of(exc) != 404:
             raise
