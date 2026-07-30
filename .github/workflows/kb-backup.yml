@@ -30,10 +30,24 @@ on:
 permissions:
   contents: write
 
+# Without this, two runs overlapping (a manual trigger while the 6am cron
+# is still running, or two manual triggers close together) race each
+# other's git push — whichever finishes second gets rejected no matter how
+# good the rebase-before-push logic is, since a truly concurrent run can
+# land a new commit in the gap between rebase and push. This forces runs
+# to queue instead of overlapping, which removes the race entirely rather
+# than just narrowing the window for it.
+concurrency:
+  group: kb-backup
+  cancel-in-progress: false
+
 jobs:
   backup:
     runs-on: ubuntu-latest
-    timeout-minutes: 15   # safety net — without this, a hang defaults to GitHub's 6-hour job cap
+    timeout-minutes: 90   # generous headroom for the one-time ~1,926-article Drive backfill;
+                           # routine runs only touch changed articles and finish in seconds,
+                           # so this being large costs nothing day to day — it's just a cap
+                           # against a genuine hang, not a target duration
     steps:
       - uses: actions/checkout@v4
 
