@@ -8787,22 +8787,22 @@
   "52686310030739": {
     "title": "Video - Disclosure Studio - Report Variables",
     "filename": "Video - Disclosure Studio - Report Variables.docx",
-    "content_hash": "9dde8c37bab11a4ab33812ac295ec2dc87e46d7f62d9c9fd1f17a151e8b8d23f"
+    "content_hash": "1ef786e406df042f1fc52261c0170c0a71bb63116ec05c9758c5fc0f21bc771e"
   },
   "52686331753363": {
     "title": "Video - Disclosure Studio - Report Variables",
     "filename": "Video - Disclosure Studio - Report Variables.docx",
-    "content_hash": "9dde8c37bab11a4ab33812ac295ec2dc87e46d7f62d9c9fd1f17a151e8b8d23f"
+    "content_hash": "1ef786e406df042f1fc52261c0170c0a71bb63116ec05c9758c5fc0f21bc771e"
   },
   "52686348678547": {
     "title": "Video - Disclosure Studio - Report Variables",
     "filename": "Video - Disclosure Studio - Report Variables.docx",
-    "content_hash": "9dde8c37bab11a4ab33812ac295ec2dc87e46d7f62d9c9fd1f17a151e8b8d23f"
+    "content_hash": "1ef786e406df042f1fc52261c0170c0a71bb63116ec05c9758c5fc0f21bc771e"
   },
   "52686357552787": {
     "title": "Video - Disclosure Studio - Report Variables",
     "filename": "Video - Disclosure Studio - Report Variables.docx",
-    "content_hash": "9dde8c37bab11a4ab33812ac295ec2dc87e46d7f62d9c9fd1f17a151e8b8d23f"
+    "content_hash": "1ef786e406df042f1fc52261c0170c0a71bb63116ec05c9758c5fc0f21bc771e"
   },
   "52686378212115": {
     "title": "Video - Gravity - Charts",
@@ -9407,7 +9407,7 @@
   "53643947514515": {
     "title": "Video - Disclosure Studio - Report Variables",
     "filename": "Video - Disclosure Studio - Report Variables.docx",
-    "content_hash": "9dde8c37bab11a4ab33812ac295ec2dc87e46d7f62d9c9fd1f17a151e8b8d23f"
+    "content_hash": "1ef786e406df042f1fc52261c0170c0a71bb63116ec05c9758c5fc0f21bc771e"
   },
   "53643954715539": {
     "title": "Video - Disclosure Studio - Charts",
@@ -9628,5 +9628,15 @@
     "title": "September 20, 2022",
     "filename": "September 20, 2022.docx",
     "content_hash": "72051109db065f02fdcfd6d10e52c916230c4313e1fa02742e2165bf3506d81f"
+  },
+  "54060209981715": {
+    "title": "Disclosure Studio - Insert Report Variables",
+    "filename": "Disclosure Studio - Insert Report Variables.docx",
+    "content_hash": "5a4d016825b47c03f86bc05cf68195a12c5fcdf0a14a7e5b94862623739af9d0"
+  },
+  "54060239042707": {
+    "title": "Disclosure Studio - Linked Numbers",
+    "filename": "Disclosure Studio - Linked Numbers.docx",
+    "content_hash": "196ef43776952282b9398fd71840f91022a3f0ae27f128bb8e7431c410412d2b"
   }
 }
