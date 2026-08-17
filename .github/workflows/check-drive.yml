@@ -1,0 +1,87 @@
+# Save to .github/workflows/check-drive.yml in the same repo as kb-backup.yml.
+# One-off diagnostic — no schedule, manual trigger only. Reuses the same
+# GCP_SA_KEY / DRIVE_FOLDER_ID secrets already set up for the real backup
+# workflow, so there's nothing new to configure.
+#
+# Run it from the Actions tab: Actions -> "Check Drive" -> Run workflow.
+# Delete this file (and the workflow) once you've root-caused the issue —
+# it's not meant to stick around.
+
+name: Check Drive
+
+on:
+  workflow_dispatch: {}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install google-api-python-client google-auth
+
+      - name: Diagnose DRIVE_FOLDER_ID
+        env:
+          DRIVE_FOLDER_ID: ${{ secrets.DRIVE_FOLDER_ID }}
+        run: |
+          echo '${{ secrets.GCP_SA_KEY }}' > /tmp/sa-key.json
+          export GOOGLE_APPLICATION_CREDENTIALS=/tmp/sa-key.json
+          python - <<'PYEOF'
+          import os
+          from google.oauth2 import service_account
+          from googleapiclient.discovery import build
+          from googleapiclient.errors import HttpError
+
+          SCOPES = ["https://www.googleapis.com/auth/drive"]
+          drive_id = os.environ["DRIVE_FOLDER_ID"]
+
+          creds = service_account.Credentials.from_service_account_file(
+              os.environ["GOOGLE_APPLICATION_CREDENTIALS"], scopes=SCOPES
+          )
+          service = build("drive", "v3", credentials=creds)
+
+          print(f"Service account: {creds.service_account_email}")
+          print(f"Checking drive_id={drive_id!r} (repr shows any stray whitespace)\n")
+
+          # 1. Does this resolve as an actual Shared Drive?
+          try:
+              drive = service.drives().get(driveId=drive_id).execute()
+              print(f"[OK]   drives().get()  -> name={drive.get('name')!r}")
+          except HttpError as exc:
+              print(f"[FAIL] drives().get()  -> {exc}")
+
+          # 2. Does it work as a plain folder target (what create/update use)?
+          try:
+              f = service.files().get(
+                  fileId=drive_id, supportsAllDrives=True, fields="id, name, mimeType"
+              ).execute()
+              print(f"[OK]   files().get()   -> name={f.get('name')!r} mimeType={f.get('mimeType')}")
+          except HttpError as exc:
+              print(f"[FAIL] files().get()   -> {exc}")
+
+          # 3. The exact call ensure_removed_folder() makes.
+          try:
+              resp = service.files().list(
+                  q=f"name = '_removed' and '{drive_id}' in parents and trashed = false",
+                  corpora="drive",
+                  driveId=drive_id,
+                  includeItemsFromAllDrives=True,
+                  supportsAllDrives=True,
+                  fields="files(id, name)",
+              ).execute()
+              print(f"[OK]   files().list(driveId=...) -> {resp.get('files', [])}")
+          except HttpError as exc:
+              print(f"[FAIL] files().list(driveId=...) -> {exc}")
+
+          # 4. Is the SA actually listed as a member (vs. just having folder access)?
+          try:
+              members = service.permissions().list(
+                  fileId=drive_id, supportsAllDrives=True, fields="permissions(emailAddress, role)"
+              ).execute()
+              print(f"[OK]   permissions().list() -> {members.get('permissions', [])}")
+          except HttpError as exc:
+              print(f"[FAIL] permissions().list() -> {exc}")
+          PYEOF
+          rm -f /tmp/sa-key.json
