@@ -20,10 +20,16 @@ the pipeline:
     by export_kb_to_docx.py) get moved to a "_removed" folder inside the
     Shared Drive too, never deleted outright.
 
-The target ID here (0AH8zpIi6nJW3Uk9PVA) is a Shared Drive ID, not a plain
-folder ID — Shared Drive IDs are always 19 characters starting with "0A".
-That's why every API call below passes supportsAllDrives=True and list
-calls also pass includeItemsFromAllDrives / corpora="drive" / driveId.
+The target ID here (0AH8zpIi6nJW3Uk9PVA) looks like a Shared Drive ID but
+is actually a regular Drive folder ("Zendesk Knowledge Base Backups")
+shared with the service account — confirmed via drives().get() 404ing
+("Shared drive not found") while files().get() resolves it fine as an
+application/vnd.google-apps.folder. Every call below passes
+supportsAllDrives=True / includeItemsFromAllDrives=True since those are
+harmless no-ops for a plain shared folder and keep this working if it's
+ever migrated to a real Shared Drive — but corpora="drive" and driveId=
+are deliberately NOT used, since those require a genuine Shared Drive
+resource and will 404 against a plain folder like this one.
 
 Usage:
     python drive_upload.py --docs-dir ./docs_export --drive-folder-id 0AH8zpIi6nJW3Uk9PVA
@@ -106,11 +112,17 @@ def save_json(path: Path, data: dict) -> None:
 
 
 def ensure_removed_folder(service, drive_id: str) -> str:
+    # drive_id here is a regular Drive folder shared with the service
+    # account (confirmed via drives().get() 404ing while files().get()
+    # succeeds) - not a genuine Shared Drive. So this must NOT pass
+    # corpora="drive"/driveId=, which require a real Shared Drive resource
+    # and 404 with "Shared drive not found" otherwise. supportsAllDrives /
+    # includeItemsFromAllDrives are left in place - harmless no-ops for a
+    # plain folder, and keep this working automatically if the folder is
+    # ever migrated to a real Shared Drive later.
     resp = execute_with_retries(
         service.files().list(
             q=f"name = '_removed' and '{drive_id}' in parents and mimeType = '{FOLDER_MIME}' and trashed = false",
-            corpora="drive",
-            driveId=drive_id,
             includeItemsFromAllDrives=True,
             supportsAllDrives=True,
             fields="files(id, name)",
