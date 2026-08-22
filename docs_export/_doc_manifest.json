@@ -7407,7 +7407,7 @@
   "51084092528787": {
     "title": "Digital Budget Book - Edit Global Table Configurations",
     "filename": "Digital Budget Book - Edit Global Table Configurations.docx",
-    "content_hash": "e45e10dd50df65d9d74d96480cd549ba3f0b3a8cc89087985caf6a47b3f78207"
+    "content_hash": "9925dcc03a0a862854d2860df1e9b7feb10eb71142133650196c0ecfb1c54f0b"
   },
   "51084232750995": {
     "title": "Document Building - Collaboration Tools - Block Status Updates",
@@ -9623,5 +9623,20 @@
     "title": "August 18, 2026",
     "filename": "August 18, 2026.docx",
     "content_hash": "096db95e8ee5412a125087f6afeed3f8b5a60e62a48c91db4a138fe238e4b79e"
+  },
+  "54677197354387": {
+    "title": "FAQ: How does the Position Count Tool display in Digital Budget Book?",
+    "filename": "FAQ How does the Position Count Tool display in Digital Budget Book.docx",
+    "content_hash": "ff12a7c60501526a9eed21d5182e69938b0214372ccf647e833207d5757791cd"
+  },
+  "54677199575187": {
+    "title": "FAQ: How does the Position Count Tool display in Digital Budget Book?",
+    "filename": "FAQ How does the Position Count Tool display in Digital Budget Book.docx",
+    "content_hash": "ff12a7c60501526a9eed21d5182e69938b0214372ccf647e833207d5757791cd"
+  },
+  "54677547370899": {
+    "title": "Digital Budget Books - Customize a Position Count Table",
+    "filename": "Digital Budget Books - Customize a Position Count Table.docx",
+    "content_hash": "3b25bf7e7ea3dbe1afd7b91de9eeffbaed544d1c83c065c03b91f3089acb11ba"
   }
 }
