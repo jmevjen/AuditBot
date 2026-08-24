@@ -1,0 +1,18 @@
+# Secrets - never commit these. Use GitHub Actions secrets instead.
+.env
+.audit-key
+sa-key.json
+*.key.json
+
+# kb_embeddings.json runs 100MB+ and changes every run - GitHub rejects
+# pushes over 100MB outright, and even under that it would bloat repo
+# history fast. Cached via GitHub Actions cache in audit.yml instead of
+# being committed.
+kb_embeddings.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Office lock files
+.~lock.*#

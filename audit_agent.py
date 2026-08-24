@@ -5,14 +5,15 @@ Stage 2 of the Article Audit Tool pipeline:
 Takes the features extracted in Stage 1 (extracted_features.json, produced
 by parse_patch_notes.py) plus the cached KB embeddings (kb_embeddings.json,
 produced by kb_embeddings.py), retrieves the most relevant existing KB
-articles for each new/changed feature, and asks Claude (Sonnet 5, on
-Vertex AI) to recommend what should happen to each candidate article:
-leave it alone, update it, flag it for removal, or note that a new article
-is needed. Claude does the reasoning here — Gemini already did the cheap
-parsing in Stage 1.
+articles for each new/changed feature, and asks Gemini 3.7 Flash to
+recommend what should happen to each candidate article: leave it alone,
+update it, flag it for removal, or note that a new article is needed.
+Gemini 3.7 Flash is the single model used across the whole pipeline now —
+Stage 1 (parse_patch_notes.py) and Stage 2 (this file) both run on it.
 
-Output is forced into a fixed JSON shape via tool use (Claude's most
-reliable structured-output mechanism today), not free-text parsing.
+Output is forced into a fixed JSON shape via response_schema (Gemini's
+structured-output mechanism — same approach parse_patch_notes.py uses for
+Stage 1), not free-text parsing.
 
 Usage:
     python audit_agent.py --features extracted_features.json \
@@ -22,64 +23,38 @@ Usage:
 import argparse
 import json
 import os
+from typing import Literal
 
 import numpy as np
-from anthropic import AnthropicVertex
 from dotenv import load_dotenv
 from google import genai
 from google.genai import types
+from pydantic import BaseModel
 
 load_dotenv()
 
-CLAUDE_MODEL = os.environ.get("CLAUDE_MODEL", "claude-sonnet-5")
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.7-flash")
 EMBEDDING_MODEL = os.environ.get("EMBEDDING_MODEL", "gemini-embedding-001")
 TOP_K = int(os.environ.get("AUDIT_TOP_K", "5"))
 
-AUDIT_TOOL = {
-    "name": "record_audit_finding",
-    "description": (
-        "Record the audit outcome for one released feature against the "
-        "knowledge base articles it might affect."
-    ),
-    "input_schema": {
-        "type": "object",
-        "properties": {
-            "feature_name": {"type": "string"},
-            "findings": {
-                "type": "array",
-                "items": {
-                    "type": "object",
-                    "properties": {
-                        "article_id": {
-                            "type": ["string", "null"],
-                            "description": "Existing KB article id, or null if recommending a new article.",
-                        },
-                        "article_title": {"type": "string"},
-                        "recommended_action": {
-                            "type": "string",
-                            "enum": [
-                                "no_change",
-                                "update",
-                                "flag_for_removal",
-                                "create_new_article",
-                            ],
-                        },
-                        "reasoning": {
-                            "type": "string",
-                            "description": "Why this action, citing specifics from the feature and the article.",
-                        },
-                        "suggested_edit": {
-                            "type": ["string", "null"],
-                            "description": "Concrete edit text if recommended_action is 'update' or 'create_new_article'.",
-                        },
-                    },
-                    "required": ["article_id", "article_title", "recommended_action", "reasoning"],
-                },
-            },
-        },
-        "required": ["feature_name", "findings"],
-    },
-}
+
+class Finding(BaseModel):
+    """One audit outcome for a single candidate article against one feature."""
+
+    article_id: str | None
+    article_title: str
+    recommended_action: Literal["no_change", "update", "flag_for_removal", "create_new_article"]
+    reasoning: str
+    suggested_edit: str | None = None
+
+
+class AuditResult(BaseModel):
+    """Record the audit outcome for one released feature against the
+    knowledge base articles it might affect."""
+
+    feature_name: str
+    findings: list[Finding]
+
 
 SYSTEM_PROMPT = """You are auditing a customer-facing knowledge base against \
 a product's release notes. For each feature you're given, and the candidate \
@@ -121,7 +96,7 @@ def retrieve_candidates(query_vec: np.ndarray, kb_entries: list[dict], top_k: in
     return [entry for entry, _score in ranked[:top_k]]
 
 
-def audit_feature(claude: AnthropicVertex, feature: dict, candidates: list[dict]) -> dict:
+def audit_feature(client: genai.Client, feature: dict, candidates: list[dict]) -> dict:
     candidate_text = "\n\n".join(
         f"[article_id: {c['article_id']}] {c['title']}\n{c['text'][:2000]}" for c in candidates
     )
@@ -130,19 +105,21 @@ def audit_feature(claude: AnthropicVertex, feature: dict, candidates: list[dict]
         f"Candidate KB articles (top {len(candidates)} by similarity):\n{candidate_text}"
     )
 
-    response = claude.messages.create(
-        model=CLAUDE_MODEL,
-        max_tokens=2048,
-        system=SYSTEM_PROMPT,
-        tools=[AUDIT_TOOL],
-        tool_choice={"type": "tool", "name": "record_audit_finding"},
-        messages=[{"role": "user", "content": user_message}],
+    response = client.models.generate_content(
+        model=GEMINI_MODEL,
+        contents=user_message,
+        config=types.GenerateContentConfig(
+            system_instruction=SYSTEM_PROMPT,
+            response_mime_type="application/json",
+            response_schema=AuditResult,
+        ),
     )
 
-    for block in response.content:
-        if block.type == "tool_use" and block.name == "record_audit_finding":
-            return block.input
-    raise RuntimeError(f"Claude did not return the expected tool call: {response.content}")
+    # response.parsed is an AuditResult instance when response_schema is a
+    # Pydantic model; fall back to manual parsing just in case.
+    if response.parsed is not None:
+        return response.parsed.model_dump()
+    return json.loads(response.text)
 
 
 def main(features_path: str, kb_embeddings_path: str, out_path: str) -> None:
@@ -154,20 +131,20 @@ def main(features_path: str, kb_embeddings_path: str, out_path: str) -> None:
     if not kb_entries:
         raise SystemExit("kb_embeddings.json is empty — run kb_embeddings.py first")
 
-    gemini_client = genai.Client()  # for embedding the query text
-    claude = AnthropicVertex(
-        project_id=os.environ["GOOGLE_CLOUD_PROJECT"],
-        region=os.environ.get("CLAUDE_VERTEX_REGION", "global"),
-    )
+    # One client for both the embedding calls and the audit reasoning calls —
+    # both are Gemini on Vertex AI now, configured entirely from environment
+    # variables (GOOGLE_CLOUD_PROJECT, GOOGLE_CLOUD_LOCATION,
+    # GOOGLE_GENAI_USE_VERTEXAI), same as parse_patch_notes.py's get_client().
+    client = genai.Client()
 
     report = []
     for i, feature in enumerate(features, start=1):
         print(f"[{i}/{len(features)}] auditing '{feature.get('feature_name')}'...")
         query_text = f"{feature.get('feature_name')}: {feature.get('description')}"
-        query_vec = embed_query(gemini_client, query_text)
+        query_vec = embed_query(client, query_text)
         candidates = retrieve_candidates(query_vec, kb_entries, TOP_K)
         try:
-            finding = audit_feature(claude, feature, candidates)
+            finding = audit_feature(client, feature, candidates)
             report.append(finding)
         except Exception as exc:  # noqa: BLE001 - log and keep going
             print(f"  FAILED: {exc}")

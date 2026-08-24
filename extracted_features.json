@@ -1,0 +1,74 @@
+[
+  {
+    "feature_name": "Data Connections: ERP",
+    "module": "Other",
+    "change_type": "New Feature",
+    "audience": "Internal Only",
+    "impact_tier": "Shiny Rock",
+    "description": "Data Connections: ERP provides users with an automated data flow to get General Ledger financials from an ERP system and integrate it seamlessly into ClearGov as an automated update.",
+    "pain_points_solved": [
+      "Eliminates manual import/export",
+      "manual data transformations to meet ClearGov import structure requirements",
+      "Financial values being outdated",
+      "Waiting for new accounts to be added"
+    ],
+    "benefits": [
+      "Set it and forget it data automation",
+      "Keeps financials current",
+      "Inherent security, monitoring, and data validation",
+      "User can map their own accounts from within the product, as well as manually add new accounts in a simple workflow"
+    ],
+    "external_description": "Data Connections: ERP pulls your financial data from your accounting system into ClearGov automatically, on a schedule you set. Your budget-to-actuals, dashboards, transparency portals, and ACFR data stay current without anyone having to export or upload files."
+  },
+  {
+    "feature_name": "Justification Type & Details in Detailed Reports",
+    "module": "Operational Budgeting",
+    "change_type": "Update to Existing Feature",
+    "audience": "External - Share with Clients",
+    "impact_tier": "Pebble",
+    "description": "Adds Justification Types and Justification Details as selectable columns in the Account Detail Report (under \"Additional Info\"), plus the ability to group the report by Justification Type. The data already exists on accounts via the Account Form's \"Justification & Rules\" section, this exposes it in the report builder.",
+    "pain_points_solved": [
+      "Admins couldn't see or group budget dollars by the Justification data attached to each account, so there was no way to show how spend maps to strategic initiatives without manual work."
+    ],
+    "benefits": [
+      "See how budget dollars roll up against each strategic initiative, including accounts tied to multiple initiatives."
+    ],
+    "external_description": "You can now add Justification Types and Justification Details as columns in an Account Detail Report and group the report by Justification Type. This makes it easier to report on how your budget supports your strategic goals."
+  },
+  {
+    "feature_name": "PDF Generation Splitting",
+    "module": "Disclosure Studio",
+    "change_type": "Update to Existing Feature",
+    "audience": "External - Share with Clients",
+    "impact_tier": "Rock",
+    "description": "Review process for ACFR is easier now with the ability to export specific sections of the report. Report PDF Generation can be now split up into multiple Sections using From & To ranges to create a smaller chip of the final report. Enables users to quickly create smaller sections that can be sent for review and/or exported.",
+    "pain_points_solved": [
+      "ACFR PDF Generation currently is a time-consuming process owing to the number of pages (easily from 100 to 800).",
+      "Review Process is cumbersome, as they cannot generate specific sections or pages as an exported file."
+    ],
+    "benefits": [
+      "Time Saver for generating reports.",
+      "Faster Review Process."
+    ],
+    "external_description": "You can now generate smaller, targeted sections of a Disclosure Studio PDF by selecting a page range, making it easier to review, share, and export only the content you need. This update helps teams work more efficiently when handling large reports and supports faster collaboration during the review process."
+  },
+  {
+    "feature_name": "Report Sections Workflow Management with Bulk Updates",
+    "module": "Disclosure Studio",
+    "change_type": "New Feature",
+    "audience": "External - Share with Clients",
+    "impact_tier": "Shiny Rock",
+    "description": "Every report has a Workflow Dashboard to review the status, next steps & section-wise split of the multiple workflows associated. Users can quickly take actions based on the Workflow Status dashboard chart. In a single place, users can bulk update specific Workflows to the next stage as needed. In a single place, users can review the status across all the 50+ or more sections & assign new workflows if required.",
+    "pain_points_solved": [
+      "Workflow status is only visible by clicking 3-4 times into every section.",
+      "Workflow Next Stage updates has to be done individually for a section, which deters teams of 2-3 members creating the report as there are no bulk update options.",
+      "Workflow Assignment to a section is done individually which is time-consuming.",
+      "Manual, time-consuming management for complex report structures, associated with multiple workflows for every section."
+    ],
+    "benefits": [
+      "Enabling faster review process from a single place for every report.",
+      "Ease of updation for workflow status changes and bulk assigning workflows to every section."
+    ],
+    "external_description": "Introducing a new workflow dashboard for report sections that gives users a centralized view of section status, next steps, and assigned workflows in one place. Teams can review progress faster, take action more efficiently, and apply bulk workflow updates across sections to streamline report preparation."
+  }
+]

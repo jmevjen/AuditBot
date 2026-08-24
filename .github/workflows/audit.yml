@@ -1,0 +1,151 @@
+# Save to .github/workflows/audit.yml (alongside kb-backup.yml).
+#
+# Automates the Article Audit Tool pipeline end to end:
+#   Release Notes (Google Doc) -> parse_patch_notes.py -> kb_embeddings.py
+#   -> audit_agent.py -> Google Sheet
+#
+# Runs weekly rather than truly biweekly - cron has no native fortnightly
+# schedule. fetch_release_notes.py's manifest guard makes every run a safe
+# no-op except the first one after a genuinely new release notes doc
+# lands, so the extra weekly checks cost nothing and nothing is missed if
+# the notes land a few days early or late.
+#
+# Depends on kb_snapshot/ already being current in this repo - it relies
+# entirely on kb-backup.yml's nightly commits for that, and does not
+# re-run the Zendesk pull itself.
+#
+# One-time setup, in addition to what kb-backup.yml already needs (same
+# GCP_SA_KEY service account is reused here):
+#   1. Repo Settings > Secrets and variables > Actions, add:
+#        RELEASE_NOTES_FOLDER_ID  <- Drive folder ID containing the biweekly
+#                                    release notes Google Doc
+#        AUDIT_SHEET_ID           <- target Google Sheet's ID (the long id
+#                                    in its URL, between /d/ and /edit)
+#   2. Give the service account access to wherever the release notes
+#      folder actually lives:
+#        - If it's a folder in someone's My Drive: right-click the folder
+#          > Share > add article-audit-runner@<project>.iam.gserviceaccount.com
+#          as Viewer.
+#        - If it's inside a Shared Drive (this is the case if the folder
+#          was created under "Shared drives" in the sidebar): go to the
+#          Shared Drive itself > Manage members > add
+#          article-audit-runner@<project>.iam.gserviceaccount.com as at
+#          least Viewer. Sharing just the subfolder isn't enough here -
+#          Shared Drive access is granted at the drive level (same
+#          Content Manager membership pattern kb-backup.yml already uses
+#          for the KB Shared Drive).
+#   3. Share the target Google Sheet with that same service account as
+#      Editor (so it can clear/write values), and make sure it has a tab
+#      named "Audit Report" (or pass --tab to match whatever you name it).
+#   4. Enable the Google Sheets API on the same GCP project the Drive API
+#      is already enabled on (APIs & Services > Enable APIs > Google Sheets API).
+
+name: Article Audit
+
+on:
+  schedule:
+    - cron: "0 13 * * 1"   # Mondays, 1pm UTC
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: article-audit
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GOOGLE_CLOUD_PROJECT: electric-folio-503213-j6
+      GOOGLE_CLOUD_LOCATION: global
+      GOOGLE_GENAI_USE_VERTEXAI: "True"
+      GEMINI_MODEL: gemini-3.7-flash
+      EMBEDDING_MODEL: gemini-embedding-001
+      AUDIT_TOP_K: "5"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r requirements.txt
+
+      - name: Write service account key
+        run: |
+          echo '${{ secrets.GCP_SA_KEY }}' > /tmp/sa-key.json
+          echo "GOOGLE_APPLICATION_CREDENTIALS=/tmp/sa-key.json" >> "$GITHUB_ENV"
+
+      - name: Fetch latest release notes
+        id: fetch
+        env:
+          RELEASE_NOTES_FOLDER_ID: ${{ secrets.RELEASE_NOTES_FOLDER_ID }}
+        run: |
+          set +e
+          python fetch_release_notes.py --folder-id "$RELEASE_NOTES_FOLDER_ID" --out release_notes.md
+          code=$?
+          set -e
+          if [ "$code" -eq 3 ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          elif [ "$code" -ne 0 ]; then
+            exit "$code"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Parse release notes (Stage 1)
+        if: steps.fetch.outputs.skip != 'true'
+        run: python parse_patch_notes.py release_notes.md
+
+      # kb_embeddings.json runs 100MB+ (one vector per KB article) - too big
+      # for git (GitHub rejects pushes over 100MB outright), so it's cached
+      # via Actions cache instead of committed. restore-keys falls back to
+      # the most recent prior cache; a fresh key is always saved at the end
+      # so kb_embeddings.py's own content-hash diffing still only re-embeds
+      # articles that actually changed, same as if this were committed.
+      - name: Restore KB embeddings cache
+        if: steps.fetch.outputs.skip != 'true'
+        uses: actions/cache@v4
+        with:
+          path: kb_embeddings.json
+          key: kb-embeddings-${{ github.run_id }}
+          restore-keys: |
+            kb-embeddings-
+
+      - name: Refresh KB embeddings
+        if: steps.fetch.outputs.skip != 'true'
+        run: python kb_embeddings.py --kb-dir ./kb_snapshot --out kb_embeddings.json
+
+      - name: Run audit (Stage 2)
+        if: steps.fetch.outputs.skip != 'true'
+        run: |
+          python audit_agent.py --features extracted_features.json \
+            --kb-embeddings kb_embeddings.json --out audit_report.json
+
+      - name: Push results to Google Sheet
+        if: steps.fetch.outputs.skip != 'true'
+        env:
+          AUDIT_SHEET_ID: ${{ secrets.AUDIT_SHEET_ID }}
+        run: python push_audit_to_sheet.py --report audit_report.json --sheet-id "$AUDIT_SHEET_ID"
+
+      - name: Archive this run's outputs and commit
+        if: steps.fetch.outputs.skip != 'true'
+        run: |
+          git config --global user.name "article-audit-bot"
+          git config --global user.email "actions@users.noreply.github.com"
+          RUN_DATE=$(date +%F)
+          mkdir -p runs
+          cp release_notes.md "runs/${RUN_DATE}_release_notes.md"
+          cp extracted_features.json "runs/${RUN_DATE}_extracted_features.json"
+          cp audit_report.json "runs/${RUN_DATE}_audit_report.json"
+          git add runs/ extracted_features.json audit_report.json _release_notes_manifest.json
+          git commit -m "Audit run ${RUN_DATE}" || true
+          git pull --rebase origin main
+          git push
+
+      - name: Clean up service account key
+        if: always()
+        run: rm -f /tmp/sa-key.json

@@ -5,11 +5,11 @@ Stage 1 of the Article Audit Tool pipeline:
 This script takes the raw "Internal Release Notes" doc, splits it into one
 chunk per feature (each feature is a "## Feature Name" section in the doc),
 and uses Gemini on Vertex AI to pull out normalized, structured fields from
-each chunk. Gemini 3.1 Flash-Lite is the cheapest current model, which fits
-Stage 1's job: fast, high-volume, low-complexity extraction. The audit
-reasoning (Stage 2, comparing extracted features against the KB) is a
-separate step meant for a stronger model (e.g. Claude Sonnet) — don't do
-that here.
+each chunk. Gemini 3.7 Flash is the single model used across the whole
+pipeline now — this stage just does fast, high-volume, low-complexity
+extraction; the audit reasoning (Stage 2, comparing extracted features
+against the KB) is a separate step with a different job, not a different
+model — don't do that here.
 
 Usage:
     python parse_patch_notes.py path/to/release_notes.md
@@ -85,7 +85,7 @@ def extract_feature(client: genai.Client, model: str, chunk: str) -> dict:
 
 
 def main(path: str) -> None:
-    model = os.environ.get("GEMINI_MODEL", "gemini-3.1-flash-lite")
+    model = os.environ.get("GEMINI_MODEL", "gemini-3.7-flash")
     client = get_client()
 
     with open(path, "r", encoding="utf-8") as f:
