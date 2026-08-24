@@ -44,7 +44,7 @@ name: Article Audit
 
 on:
   schedule:
-    - cron: "0 13 * * 1"   # Mondays, 1pm UTC
+    - cron: "0 13 * * 3"   # Wednesdays, 1pm UTC
   workflow_dispatch: {}
 
 permissions:
