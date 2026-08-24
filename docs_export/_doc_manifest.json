@@ -7369,21 +7369,6 @@
     "filename": "FAQ How can I break up long text in Disclosure Studio with headers and text.docx",
     "content_hash": "e23b5da231ffe1d87397733307b08e19e300fd212af54f6d18f5aab520dcc62e"
   },
-  "50998031711123": {
-    "title": "FAQ: How do I format my tables and spreadsheets in Disclosure studio?",
-    "filename": "FAQ How do I format my tables and spreadsheets in Disclosure studio.docx",
-    "content_hash": "cd42deff0f783436dcdecea734fc66a08ad23b85a7d0b57df26b6b2486f8816d"
-  },
-  "50998139377683": {
-    "title": "FAQ: How can I break up long text in Disclosure Studio with headers and text?",
-    "filename": "FAQ How can I break up long text in Disclosure Studio with headers and text.docx",
-    "content_hash": "e23b5da231ffe1d87397733307b08e19e300fd212af54f6d18f5aab520dcc62e"
-  },
-  "50998143167635": {
-    "title": "FAQ: How do I change my Report Theme in Disclosure Studio?",
-    "filename": "FAQ How do I change my Report Theme in Disclosure Studio.docx",
-    "content_hash": "78b2561feadfe1b20d6e732365e199a0de78b28179b8b18caf0f05dfc0a01624"
-  },
   "50998144847507": {
     "title": "FAQ: How do I format my tables and spreadsheets in Disclosure studio?",
     "filename": "FAQ How do I format my tables and spreadsheets in Disclosure studio.docx",
@@ -7407,7 +7392,7 @@
   "51084092528787": {
     "title": "Digital Budget Book - Edit Global Table Configurations",
     "filename": "Digital Budget Book - Edit Global Table Configurations.docx",
-    "content_hash": "e45e10dd50df65d9d74d96480cd549ba3f0b3a8cc89087985caf6a47b3f78207"
+    "content_hash": "9925dcc03a0a862854d2860df1e9b7feb10eb71142133650196c0ecfb1c54f0b"
   },
   "51084232750995": {
     "title": "Document Building - Collaboration Tools - Block Status Updates",
@@ -7439,35 +7424,10 @@
     "filename": "Video Disclosure Studio - Managing Sections.docx",
     "content_hash": "36101ed3e262896317ad217bf57e9fb402750d4484c104235df794667c6ebe16"
   },
-  "51215092989715": {
-    "title": "Video: Disclosure Studio - Managing Sections",
-    "filename": "Video Disclosure Studio - Managing Sections.docx",
-    "content_hash": "36101ed3e262896317ad217bf57e9fb402750d4484c104235df794667c6ebe16"
-  },
-  "51215092991251": {
-    "title": "Video: Disclosure Studio - Managing Sections",
-    "filename": "Video Disclosure Studio - Managing Sections.docx",
-    "content_hash": "36101ed3e262896317ad217bf57e9fb402750d4484c104235df794667c6ebe16"
-  },
   "51215094369299": {
     "title": "Video: Disclosure Studio - Navigating Disclosure Studio",
     "filename": "Video Disclosure Studio - Navigating Disclosure Studio.docx",
     "content_hash": "d758dc18aba0256639c5e2f8a6b77cc08cc20d33ab8442ef3ac2544c2e197c24"
-  },
-  "51215122162323": {
-    "title": "Video: Disclosure Studio - Managing Sections",
-    "filename": "Video Disclosure Studio - Managing Sections.docx",
-    "content_hash": "36101ed3e262896317ad217bf57e9fb402750d4484c104235df794667c6ebe16"
-  },
-  "51215133083027": {
-    "title": "Video: Disclosure Studio - Managing Sections",
-    "filename": "Video Disclosure Studio - Managing Sections.docx",
-    "content_hash": "36101ed3e262896317ad217bf57e9fb402750d4484c104235df794667c6ebe16"
-  },
-  "51215183640083": {
-    "title": "Video: Disclosure Studio - User Management",
-    "filename": "Video Disclosure Studio - User Management.docx",
-    "content_hash": "674a4d4aa3f4a4fc647e7ae6740ba6272893bdee069cac28773d35ff6642a613"
   },
   "51218335106067": {
     "title": "Disclosure Studio - MDFM - What is a Model",
@@ -7488,11 +7448,6 @@
     "title": "Capital Budgeting - Reports for Collaborators",
     "filename": "Capital Budgeting - Reports for Collaborators.docx",
     "content_hash": "0c8bd88a4b75739a39a61e99f59475785ad6d2d97ccfed7210c2f07f7879b7fd"
-  },
-  "51442513186195": {
-    "title": "Video: Disclosure Studio - Local Rules Menu Overview",
-    "filename": "Video Disclosure Studio - Local Rules Menu Overview.docx",
-    "content_hash": "85e347452eb061eed5553ed63593bb43b9686ca3af7b6853a7dfbba0a34847e6"
   },
   "51515487423123": {
     "title": "FAQ: What happens to a Funding Package if the user who created it is no longer here?",
@@ -7649,20 +7604,10 @@
     "filename": "FAQ I am unable to archive a project in Capital Budgeting because the data is used in Digital Budget Book. How do I arch.docx",
     "content_hash": "c94fc144087cd53c375856056167fc39a103064da4ee5cb351c19fa472e28807"
   },
-  "51819717845139": {
-    "title": "Engagement Website -  Section Blocks and Widgets",
-    "filename": "Engagement Website - Section Blocks and Widgets.docx",
-    "content_hash": "ea98e5836d3907eaaaf1ee6809aff3639bb3a28c32bffbb1e2760c0208fa7a39"
-  },
   "51819743948435": {
     "title": "Engagement Website -  Section Blocks and Widgets",
     "filename": "Engagement Website - Section Blocks and Widgets.docx",
     "content_hash": "ea98e5836d3907eaaaf1ee6809aff3639bb3a28c32bffbb1e2760c0208fa7a39"
-  },
-  "51819824937619": {
-    "title": "Engagement Website - Timeline Settings",
-    "filename": "Engagement Website - Timeline Settings.docx",
-    "content_hash": "6696f09c4c83110eff13bbe3e50978ad24e7493d169a1f3fe4a7d9aeb3c25683"
   },
   "51819829877011": {
     "title": "Engagement Website - Timeline Settings",
@@ -7674,22 +7619,7 @@
     "filename": "Engagement Website - Publish.docx",
     "content_hash": "657cd54fac9a283c8fdaee4150fafaea9da7d4b0a00ce190e3a5acd706c7b53a"
   },
-  "51819896779283": {
-    "title": "Engagement Website - Publish",
-    "filename": "Engagement Website - Publish.docx",
-    "content_hash": "657cd54fac9a283c8fdaee4150fafaea9da7d4b0a00ce190e3a5acd706c7b53a"
-  },
   "51819944938387": {
-    "title": "Engagement Website - Manage Comments and Responses",
-    "filename": "Engagement Website - Manage Comments and Responses.docx",
-    "content_hash": "13f4f521a111edff4013d2076704c24ff80781b59108dc58021fee0234b76f4f"
-  },
-  "51819971217299": {
-    "title": "Engagement Website - Public Benefits",
-    "filename": "Engagement Website - Public Benefits.docx",
-    "content_hash": "e12deef172688f82dc6a1f0dcd0fb5116b3f64136d64977272c64be418248ade"
-  },
-  "51819971666963": {
     "title": "Engagement Website - Manage Comments and Responses",
     "filename": "Engagement Website - Manage Comments and Responses.docx",
     "content_hash": "13f4f521a111edff4013d2076704c24ff80781b59108dc58021fee0234b76f4f"
@@ -7704,11 +7634,6 @@
     "filename": "Engagement Website - Moderation Policy and Community Guidelines.docx",
     "content_hash": "8fe687406d9802ac0aab7b4c787d690042ed496f9bc4878af5a0df1b025f7fc1"
   },
-  "51820194915859": {
-    "title": "Engagement Website - Moderation Policy and Community Guidelines",
-    "filename": "Engagement Website - Moderation Policy and Community Guidelines.docx",
-    "content_hash": "8fe687406d9802ac0aab7b4c787d690042ed496f9bc4878af5a0df1b025f7fc1"
-  },
   "51852628338451": {
     "title": "Demographics - Manage Special District Demographic Data Visibility",
     "filename": "Demographics - Manage Special District Demographic Data Visibility.docx",
@@ -7718,11 +7643,6 @@
     "title": "Demographics - Manage Special District Demographic Data Visibility",
     "filename": "Demographics - Manage Special District Demographic Data Visibility.docx",
     "content_hash": "78d3a50c8fd41ffa5a35257b973f608982063ff5c0713ef77d72fbf4af17e3b1"
-  },
-  "51857667755155": {
-    "title": "Engagement Website - Form Responses",
-    "filename": "Engagement Website - Form Responses.docx",
-    "content_hash": "d35b2e460af28c92330cf425c5500b500b7eebe761a0aea98df67c3ece46c61c"
   },
   "51857667833491": {
     "title": "Engagement Website - Form Responses",
@@ -7754,17 +7674,7 @@
     "filename": "Engagement Website - Add Users.docx",
     "content_hash": "df85b344356c51e2437bdfc539743f9ed44b42cea51e6cfcb836c5e5ce3cd531"
   },
-  "51876739049235": {
-    "title": "Engagement Website - Add Users",
-    "filename": "Engagement Website - Add Users.docx",
-    "content_hash": "df85b344356c51e2437bdfc539743f9ed44b42cea51e6cfcb836c5e5ce3cd531"
-  },
   "51877567792019": {
-    "title": "Engagement Website - Creating a New Page",
-    "filename": "Engagement Website - Creating a New Page.docx",
-    "content_hash": "ad74285c6b4929fdc2b50a137a179f4dc43b2bf058db5a5e2440681f58a1693e"
-  },
-  "51877593909011": {
     "title": "Engagement Website - Creating a New Page",
     "filename": "Engagement Website - Creating a New Page.docx",
     "content_hash": "ad74285c6b4929fdc2b50a137a179f4dc43b2bf058db5a5e2440681f58a1693e"
@@ -7773,16 +7683,6 @@
     "title": "Engagement Website - Add Images",
     "filename": "Engagement Website - Add Images.docx",
     "content_hash": "08185ede79d441be109177a07a38ec767fdc27ca048d7c7d8ccd00d0dd3c4365"
-  },
-  "51878910711443": {
-    "title": "Engagement Website - Add Images",
-    "filename": "Engagement Website - Add Images.docx",
-    "content_hash": "08185ede79d441be109177a07a38ec767fdc27ca048d7c7d8ccd00d0dd3c4365"
-  },
-  "51879165444115": {
-    "title": "Engagement Website - Analytics",
-    "filename": "Engagement Website - Analytics.docx",
-    "content_hash": "9992555616e1bf6d3bd42586c3ba2e7e204628f7367c81d2af2b570c2962d766"
   },
   "51879175472147": {
     "title": "Engagement Website - Analytics",
@@ -7794,21 +7694,6 @@
     "filename": "Video Introduction to Financial Engagement.docx",
     "content_hash": "1621ee766ee77156d0a1465c5abbe5e41abf16a7351e671ca6602b4392d0cc56"
   },
-  "51879837480083": {
-    "title": "Financial Engagement FAQ: How do I update Financial Data?",
-    "filename": "Financial Engagement FAQ How do I update Financial Data.docx",
-    "content_hash": "f1670b774fa0dc7c62a739e8dcf158264135f68a8361cd0565fadb7589aa16a2"
-  },
-  "51879844084755": {
-    "title": "Financial Engagement FAQ: How do I update Financial Data?",
-    "filename": "Financial Engagement FAQ How do I update Financial Data.docx",
-    "content_hash": "f1670b774fa0dc7c62a739e8dcf158264135f68a8361cd0565fadb7589aa16a2"
-  },
-  "51879965131155": {
-    "title": "Engagement Website FAQ: How do I re-order widgets?",
-    "filename": "Engagement Website FAQ How do I re-order widgets.docx",
-    "content_hash": "6b4b29275d8c0a036aba70dfea27dd4d3eed90ffe35ed210582d3941a7000451"
-  },
   "51879968763411": {
     "title": "Engagement Website FAQ: How do I re-order widgets?",
     "filename": "Engagement Website FAQ How do I re-order widgets.docx",
@@ -7819,25 +7704,10 @@
     "filename": "Engagement Website FAQ What are pro tips for sorting and filtering comments.docx",
     "content_hash": "2a86a3b8593d9d4cf49c6ccefae6c4a04d41fb63cd132ba7671503c36169f649"
   },
-  "51880043427347": {
-    "title": "Engagement Website FAQ: What are pro tips for sorting and filtering comments?",
-    "filename": "Engagement Website FAQ What are pro tips for sorting and filtering comments.docx",
-    "content_hash": "2a86a3b8593d9d4cf49c6ccefae6c4a04d41fb63cd132ba7671503c36169f649"
-  },
-  "51880414301075": {
-    "title": "Engagement Website - Style Settings",
-    "filename": "Engagement Website - Style Settings.docx",
-    "content_hash": "0374ad15ad1949c105a818466daa36985ba8a7b96b1e4630c3c8deb07f250215"
-  },
   "51880414373523": {
     "title": "Engagement Website - Style Settings",
     "filename": "Engagement Website - Style Settings.docx",
     "content_hash": "0374ad15ad1949c105a818466daa36985ba8a7b96b1e4630c3c8deb07f250215"
-  },
-  "51880435889043": {
-    "title": "Engagement Website - Feedback Question Management",
-    "filename": "Engagement Website - Feedback Question Management.docx",
-    "content_hash": "45159760a9d817cf21e326be3260f2d0bef7790e37d3004c0dc5f2b2ca12ec83"
   },
   "51880480182163": {
     "title": "Engagement Website - Feedback Question Management",
@@ -7869,21 +7739,6 @@
     "filename": "Engagement Website - Feedback Widget.docx",
     "content_hash": "6eab3f81c473b1a2ae8e14def1a4cbef7c2a8efbfdb68a07dee15e266570de40"
   },
-  "51884194385683": {
-    "title": "Engagement Website - Feedback Widget",
-    "filename": "Engagement Website - Feedback Widget.docx",
-    "content_hash": "6eab3f81c473b1a2ae8e14def1a4cbef7c2a8efbfdb68a07dee15e266570de40"
-  },
-  "51884210305939": {
-    "title": "Engagement Website - Feedback Widget",
-    "filename": "Engagement Website - Feedback Widget.docx",
-    "content_hash": "6eab3f81c473b1a2ae8e14def1a4cbef7c2a8efbfdb68a07dee15e266570de40"
-  },
-  "51884210311187": {
-    "title": "Engagement Website - Feedback Widget",
-    "filename": "Engagement Website - Feedback Widget.docx",
-    "content_hash": "6eab3f81c473b1a2ae8e14def1a4cbef7c2a8efbfdb68a07dee15e266570de40"
-  },
   "51886500398355": {
     "title": "FAQ: I edited charts and tables individually in my financial pages. How do I revert and go back to universal settings?",
     "filename": "FAQ I edited charts and tables individually in my financial pages. How do I revert and go back to universal settings.docx",
@@ -7893,11 +7748,6 @@
     "title": "FAQ: I edited charts and tables individually in my financial pages. How do I revert and go back to universal settings?",
     "filename": "FAQ I edited charts and tables individually in my financial pages. How do I revert and go back to universal settings.docx",
     "content_hash": "006315eb097dc81272beff15435567f398875859234b3fc771e588f9b6b8e4b6"
-  },
-  "51886683265939": {
-    "title": "Video: Introduction to Community Engagement",
-    "filename": "Video Introduction to Community Engagement.docx",
-    "content_hash": "d54f1ee31ecb4b1e7335cf1971102cb62826b90ad06ad5b1fd6fe1ec8d9f6108"
   },
   "51887857418771": {
     "title": "Checklist: Getting Started with Financial Engagement",
@@ -7919,11 +7769,6 @@
     "filename": "Video Engagement Website - Analytics.docx",
     "content_hash": "2e6d738063b9907ebebfb360d853c4adbf3194b271d1346301bf7882882b8016"
   },
-  "51891754914579": {
-    "title": "Checklist: Getting Started with Community Engagement",
-    "filename": "Checklist Getting Started with Community Engagement.docx",
-    "content_hash": "5fd03d9fe2a72dd853b7a6fe577fbf6010d71f1112096c1f2370855e80668130"
-  },
   "51895557150099": {
     "title": "Personnel Budgeting - Sandbox Templates",
     "filename": "Personnel Budgeting - Sandbox Templates.docx",
@@ -7944,21 +7789,6 @@
     "filename": "FAQ How do I hide my Capital Projects from the public in my Digital Budget Book.docx",
     "content_hash": "325c9420942e91889f762559258315356cf56800058520d29c7434ab13b1f72e"
   },
-  "51920965678995": {
-    "title": "Video: Engagement Website - All About Widgets",
-    "filename": "Video Engagement Website - All About Widgets.docx",
-    "content_hash": "2bc39fcec5622ab7a3f796f39049c43071a9d0e076260eede99600e2b7aefbbf"
-  },
-  "51920972988691": {
-    "title": "Video: Engagement Website - Analytics",
-    "filename": "Video Engagement Website - Analytics.docx",
-    "content_hash": "2e6d738063b9907ebebfb360d853c4adbf3194b271d1346301bf7882882b8016"
-  },
-  "51921041845907": {
-    "title": "Engagement Website FAQ: Why are Updates Important?",
-    "filename": "Engagement Website FAQ Why are Updates Important.docx",
-    "content_hash": "48f3a9cd532b779ca0b4475ab543faef008fb9df026136e6a30f266608b74c32"
-  },
   "51921057001491": {
     "title": "Engagement Website FAQ: Why are Updates Important?",
     "filename": "Engagement Website FAQ Why are Updates Important.docx",
@@ -7969,40 +7799,10 @@
     "filename": "Engagement Website - Updates.docx",
     "content_hash": "1556a9a1a9dabc5af963422cadbf0e03b80ac9b82a199313bad446943b0cbd79"
   },
-  "51921708670227": {
-    "title": "Engagement Website - Updates",
-    "filename": "Engagement Website - Updates.docx",
-    "content_hash": "1556a9a1a9dabc5af963422cadbf0e03b80ac9b82a199313bad446943b0cbd79"
-  },
   "51921822923411": {
     "title": "Engagement Website FAQ: First Time Logging In",
     "filename": "Engagement Website FAQ First Time Logging In.docx",
     "content_hash": "4c74561cfafa7d561a834997b7a548b8f5471d2a8bd2eefbab0b50970de64254"
-  },
-  "51921827706003": {
-    "title": "Engagement Website FAQ: First Time Logging In",
-    "filename": "Engagement Website FAQ First Time Logging In.docx",
-    "content_hash": "4c74561cfafa7d561a834997b7a548b8f5471d2a8bd2eefbab0b50970de64254"
-  },
-  "51922809227411": {
-    "title": "Video: Engagement Website - Analytics",
-    "filename": "Video Engagement Website - Analytics.docx",
-    "content_hash": "2e6d738063b9907ebebfb360d853c4adbf3194b271d1346301bf7882882b8016"
-  },
-  "51922831525523": {
-    "title": "Video: Introduction to Community Engagement",
-    "filename": "Video Introduction to Community Engagement.docx",
-    "content_hash": "d54f1ee31ecb4b1e7335cf1971102cb62826b90ad06ad5b1fd6fe1ec8d9f6108"
-  },
-  "51922883388691": {
-    "title": "Video: Engagement Website - Feedback and Responses",
-    "filename": "Video Engagement Website - Feedback and Responses.docx",
-    "content_hash": "758588ad3f9cbbae3a29770ed7dd47f5dbb16ac38c8879369c2493633a800acf"
-  },
-  "51922888117779": {
-    "title": "Video: Engagement Website - All About Widgets",
-    "filename": "Video Engagement Website - All About Widgets.docx",
-    "content_hash": "2bc39fcec5622ab7a3f796f39049c43071a9d0e076260eede99600e2b7aefbbf"
   },
   "51942273637395": {
     "title": "FAQ: I'm uploading our logo to our budget book and it is distorted and has faint lines around it, what can I do to fix it?",
@@ -8013,16 +7813,6 @@
     "title": "Operational Budgeting - Import a CSV File into the Worksheet",
     "filename": "Operational Budgeting - Import a CSV File into the Worksheet.docx",
     "content_hash": "ab5cec70b9ad6228ad3fc85224bf2e37e4e39972c7618484402bfc0d3b8f177f"
-  },
-  "52045530431635": {
-    "title": "Disclosure Studio - How to Upload Adjustments",
-    "filename": "Disclosure Studio - How to Upload Adjustments.docx",
-    "content_hash": "d0ce0916eaa28ff7662e9582aecb60917c5e72d416566fa1c02d3129f5ff0549"
-  },
-  "52068033651091": {
-    "title": "Video: Engagement Website - Feedback and Responses",
-    "filename": "Video Engagement Website - Feedback and Responses.docx",
-    "content_hash": "758588ad3f9cbbae3a29770ed7dd47f5dbb16ac38c8879369c2493633a800acf"
   },
   "52072376441491": {
     "title": "Checklist for Editors: Digital Budget Book - Carry Forward Your Legacy Digital Budget Book to the New Editor",
@@ -8679,11 +8469,6 @@
     "filename": "Video - Disclosure Studio - Charts.docx",
     "content_hash": "94a3c0524bf80d90a6a9a64fd1aea5094bbd29297d3474933023d4b194dfe061"
   },
-  "52686023790227": {
-    "title": "Video - Disclosure Studio - Charts",
-    "filename": "Video - Disclosure Studio - Charts.docx",
-    "content_hash": "94a3c0524bf80d90a6a9a64fd1aea5094bbd29297d3474933023d4b194dfe061"
-  },
   "52686034581907": {
     "title": "Video - Gravity - GASB 87 Templates",
     "filename": "Video - Gravity - GASB 87 Templates.docx",
@@ -8749,21 +8534,6 @@
     "filename": "Video - Gravity - MDFM Report Items.docx",
     "content_hash": "257758d8f9f97e7d1bcdd38c704eda433a326f60e2c826b52180e1799b93b77f"
   },
-  "52686310030739": {
-    "title": "Video - Disclosure Studio - Report Variables",
-    "filename": "Video - Disclosure Studio - Report Variables.docx",
-    "content_hash": "1ef786e406df042f1fc52261c0170c0a71bb63116ec05c9758c5fc0f21bc771e"
-  },
-  "52686331753363": {
-    "title": "Video - Disclosure Studio - Report Variables",
-    "filename": "Video - Disclosure Studio - Report Variables.docx",
-    "content_hash": "1ef786e406df042f1fc52261c0170c0a71bb63116ec05c9758c5fc0f21bc771e"
-  },
-  "52686348678547": {
-    "title": "Video - Disclosure Studio - Report Variables",
-    "filename": "Video - Disclosure Studio - Report Variables.docx",
-    "content_hash": "1ef786e406df042f1fc52261c0170c0a71bb63116ec05c9758c5fc0f21bc771e"
-  },
   "52686357552787": {
     "title": "Video - Disclosure Studio - Report Variables",
     "filename": "Video - Disclosure Studio - Report Variables.docx",
@@ -8788,16 +8558,6 @@
     "title": "FAQ: How do I make certain fields required when submitting a status update?",
     "filename": "FAQ How do I make certain fields required when submitting a status update.docx",
     "content_hash": "1339f8a0ec35a371972c6e9f4880553a790ecd2dbcac293457c3a9f7fbe82147"
-  },
-  "52718735781779": {
-    "title": "Video - Disclosure Studio - Dynamic Cross-Table References",
-    "filename": "Video - Disclosure Studio - Dynamic Cross-Table References.docx",
-    "content_hash": "f93fee57917d309f8545e87c2e5d87b8ff6a7154c3c0535508d8ccafd6e016b9"
-  },
-  "52718747411731": {
-    "title": "Video - Disclosure Studio - Dynamic Cross-Table References",
-    "filename": "Video - Disclosure Studio - Dynamic Cross-Table References.docx",
-    "content_hash": "f93fee57917d309f8545e87c2e5d87b8ff6a7154c3c0535508d8ccafd6e016b9"
   },
   "52718763617171": {
     "title": "Video - Disclosure Studio - Dynamic Cross-Table References",
@@ -8825,11 +8585,6 @@
     "content_hash": "64837bf746d03cc5d85cb07cfee88fd0717d1dbef8859af23687f4d4f5ea95ab"
   },
   "52750499482131": {
-    "title": "Disclosure Studio - Workflow Dashboard",
-    "filename": "Disclosure Studio - Workflow Dashboard.docx",
-    "content_hash": "94d869a83f5951df52a1fe6411d89ca475e5fe989a8740112111103e3ba85d8b"
-  },
-  "52750513370643": {
     "title": "Disclosure Studio - Workflow Dashboard",
     "filename": "Disclosure Studio - Workflow Dashboard.docx",
     "content_hash": "94d869a83f5951df52a1fe6411d89ca475e5fe989a8740112111103e3ba85d8b"
@@ -8919,27 +8674,7 @@
     "filename": "Video - Disclosure Studio - Import Automated Reports.docx",
     "content_hash": "f3b21025422a8dbdcf7481b3a949814c245f5a56795c31f3bf48b7f99fb9cefd"
   },
-  "52849953880851": {
-    "title": "Video - Disclosure Studio - Import Automated Reports",
-    "filename": "Video - Disclosure Studio - Import Automated Reports.docx",
-    "content_hash": "f3b21025422a8dbdcf7481b3a949814c245f5a56795c31f3bf48b7f99fb9cefd"
-  },
   "52849987911827": {
-    "title": "Video - Disclosure Studio - Manual Tables",
-    "filename": "Video - Disclosure Studio - Manual Tables.docx",
-    "content_hash": "4bc0def5361dd836d7b1af6e17ea71d068601a78c1e3c5d660e1a3831ff24d12"
-  },
-  "52850013123347": {
-    "title": "Video - Disclosure Studio - Manual Tables",
-    "filename": "Video - Disclosure Studio - Manual Tables.docx",
-    "content_hash": "4bc0def5361dd836d7b1af6e17ea71d068601a78c1e3c5d660e1a3831ff24d12"
-  },
-  "52850013190547": {
-    "title": "Video - Disclosure Studio - Manual Tables",
-    "filename": "Video - Disclosure Studio - Manual Tables.docx",
-    "content_hash": "4bc0def5361dd836d7b1af6e17ea71d068601a78c1e3c5d660e1a3831ff24d12"
-  },
-  "52850013266195": {
     "title": "Video - Disclosure Studio - Manual Tables",
     "filename": "Video - Disclosure Studio - Manual Tables.docx",
     "content_hash": "4bc0def5361dd836d7b1af6e17ea71d068601a78c1e3c5d660e1a3831ff24d12"
@@ -9259,16 +8994,6 @@
     "filename": "Disclosure Studio - Roll your QuarterlyMonthly Report Forward.docx",
     "content_hash": "80e040f94fc8ae9672dcb44809dd2a1398f76ff990a2332e3b2dc9525d2ca9a3"
   },
-  "53506804946323": {
-    "title": "Disclosure Studio - Editing and Automating Charts",
-    "filename": "Disclosure Studio - Editing and Automating Charts.docx",
-    "content_hash": "1dcf390c89ce8423761cace7365c01e3a61fe98a7ebebd72040fe181baf8b4e3"
-  },
-  "53506816655379": {
-    "title": "Disclosure Studio - Editing and Automating Charts",
-    "filename": "Disclosure Studio - Editing and Automating Charts.docx",
-    "content_hash": "1dcf390c89ce8423761cace7365c01e3a61fe98a7ebebd72040fe181baf8b4e3"
-  },
   "53506832675475": {
     "title": "Disclosure Studio - Editing and Automating Charts",
     "filename": "Disclosure Studio - Editing and Automating Charts.docx",
@@ -9359,80 +9084,10 @@
     "filename": "Disclosure Studio - Create Report Variables.docx",
     "content_hash": "391ae27c39d74789a0c58f5f7d553f93a712116e1d01e9df6f8fd2dca3c3e88f"
   },
-  "53643823137427": {
-    "title": "Disclosure Studio - Refresh your Cash Flow",
-    "filename": "Disclosure Studio - Refresh your Cash Flow.docx",
-    "content_hash": "5973defdbd9f4e3358e22500c862c379fbded7fede3f6bd778b3073af8408661"
-  },
-  "53643918817427": {
-    "title": "Video - Disclosure Studio - ACFR Overview",
-    "filename": "Video - Disclosure Studio - ACFR Overview.docx",
-    "content_hash": "d1080b3bd438e10ded2cf0de8f04fac8f7cb9576558552c998708d2730c1a117"
-  },
-  "53643947514515": {
-    "title": "Video - Disclosure Studio - Report Variables",
-    "filename": "Video - Disclosure Studio - Report Variables.docx",
-    "content_hash": "1ef786e406df042f1fc52261c0170c0a71bb63116ec05c9758c5fc0f21bc771e"
-  },
-  "53643954715539": {
-    "title": "Video - Disclosure Studio - Charts",
-    "filename": "Video - Disclosure Studio - Charts.docx",
-    "content_hash": "94a3c0524bf80d90a6a9a64fd1aea5094bbd29297d3474933023d4b194dfe061"
-  },
-  "53643971666451": {
-    "title": "Video - Disclosure Studio - Making Adjustments",
-    "filename": "Video - Disclosure Studio - Making Adjustments.docx",
-    "content_hash": "604aa1a9d36a6017aefce345b35ca5eb18c071733808159cdbfaab758ae4c59b"
-  },
-  "53643993339539": {
-    "title": "Video - Disclosure Studio - Using Linked Numbers",
-    "filename": "Video - Disclosure Studio - Using Linked Numbers.docx",
-    "content_hash": "4e49e03dee59554e52fa29ac6ff43d7147e90c99179e372f02f4ec82f5cd0347"
-  },
-  "53644018882451": {
-    "title": "Video - Disclosure Studio - Publishing your Report",
-    "filename": "Video - Disclosure Studio - Publishing your Report.docx",
-    "content_hash": "15fb01f901981386a7df88b523b4484216f9215b63f30cc82aadb9e6b4352152"
-  },
-  "53644035639699": {
-    "title": "Video - Disclosure Studio - Import Automated Reports",
-    "filename": "Video - Disclosure Studio - Import Automated Reports.docx",
-    "content_hash": "f3b21025422a8dbdcf7481b3a949814c245f5a56795c31f3bf48b7f99fb9cefd"
-  },
-  "53644049162387": {
-    "title": "Video - Disclosure Studio - Rolling Your ACFR Forward",
-    "filename": "Video - Disclosure Studio - Rolling Your ACFR Forward.docx",
-    "content_hash": "e739d95cbba165bffaf298b7613bbef5330a48337ac7933517ff34e16d9e8852"
-  },
-  "53644073302419": {
-    "title": "Video: Disclosure Studio - Navigating Disclosure Studio",
-    "filename": "Video Disclosure Studio - Navigating Disclosure Studio.docx",
-    "content_hash": "d758dc18aba0256639c5e2f8a6b77cc08cc20d33ab8442ef3ac2544c2e197c24"
-  },
-  "53644078126099": {
-    "title": "Video - Disclosure Studio - Mapping and Local Rules",
-    "filename": "Video - Disclosure Studio - Mapping and Local Rules.docx",
-    "content_hash": "902920441df617df2f6700c893a7b676b6457b72161a3b6a9ca7b9e90f6915a8"
-  },
-  "53644095352851": {
-    "title": "Video - Disclosure Studio - Dynamic Cross-Table References",
-    "filename": "Video - Disclosure Studio - Dynamic Cross-Table References.docx",
-    "content_hash": "f93fee57917d309f8545e87c2e5d87b8ff6a7154c3c0535508d8ccafd6e016b9"
-  },
-  "53644097057043": {
-    "title": "Video: Disclosure Studio - Uploading Data",
-    "filename": "Video Disclosure Studio - Uploading Data.docx",
-    "content_hash": "2602cf16c8d54f8502a2bda873933c4df14ff64b92044cee546a48d517ed77cf"
-  },
   "53644112543379": {
     "title": "Video: Disclosure Studio - User Management",
     "filename": "Video Disclosure Studio - User Management.docx",
     "content_hash": "674a4d4aa3f4a4fc647e7ae6740ba6272893bdee069cac28773d35ff6642a613"
-  },
-  "53644114009619": {
-    "title": "Video: Disclosure Studio - Managing Sections",
-    "filename": "Video Disclosure Studio - Managing Sections.docx",
-    "content_hash": "36101ed3e262896317ad217bf57e9fb402750d4484c104235df794667c6ebe16"
   },
   "53644141438611": {
     "title": "Video: Disclosure Studio - Local Rules Menu Overview",
@@ -9594,16 +9249,6 @@
     "filename": "September 20, 2022.docx",
     "content_hash": "72051109db065f02fdcfd6d10e52c916230c4313e1fa02742e2165bf3506d81f"
   },
-  "54060209981715": {
-    "title": "Disclosure Studio - Insert Report Variables",
-    "filename": "Disclosure Studio - Insert Report Variables.docx",
-    "content_hash": "5a4d016825b47c03f86bc05cf68195a12c5fcdf0a14a7e5b94862623739af9d0"
-  },
-  "54060239042707": {
-    "title": "Disclosure Studio - Linked Numbers",
-    "filename": "Disclosure Studio - Linked Numbers.docx",
-    "content_hash": "196ef43776952282b9398fd71840f91022a3f0ae27f128bb8e7431c410412d2b"
-  },
   "54120269084179": {
     "title": "August 4, 2026",
     "filename": "August 4, 2026.docx",
@@ -9613,5 +9258,25 @@
     "title": "Data Connections - ERP - Initial Onboarding Process",
     "filename": "Data Connections - ERP - Initial Onboarding Process.docx",
     "content_hash": "8d4adaa8625f86bf0ba67b32bc981dd0fcc44bd901c79695b14cb1547fd4c07e"
+  },
+  "54579810280467": {
+    "title": "August 18, 2026",
+    "filename": "August 18, 2026.docx",
+    "content_hash": "096db95e8ee5412a125087f6afeed3f8b5a60e62a48c91db4a138fe238e4b79e"
+  },
+  "54677197354387": {
+    "title": "FAQ: How does the Position Count Tool display in Digital Budget Book?",
+    "filename": "FAQ How does the Position Count Tool display in Digital Budget Book.docx",
+    "content_hash": "ff12a7c60501526a9eed21d5182e69938b0214372ccf647e833207d5757791cd"
+  },
+  "54677199575187": {
+    "title": "FAQ: How does the Position Count Tool display in Digital Budget Book?",
+    "filename": "FAQ How does the Position Count Tool display in Digital Budget Book.docx",
+    "content_hash": "ff12a7c60501526a9eed21d5182e69938b0214372ccf647e833207d5757791cd"
+  },
+  "54677547370899": {
+    "title": "Digital Budget Books - Customize a Position Count Table",
+    "filename": "Digital Budget Books - Customize a Position Count Table.docx",
+    "content_hash": "3b25bf7e7ea3dbe1afd7b91de9eeffbaed544d1c83c065c03b91f3089acb11ba"
   }
 }
