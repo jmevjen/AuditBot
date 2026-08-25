@@ -30,6 +30,13 @@ from pydantic import BaseModel, Field
 
 load_dotenv()
 
+# Matches "behind feature flag", "behind a feature flag", "feature flagged",
+# "feature-flagged", case-insensitively. Checked directly against the raw
+# release notes text rather than left to the model to notice and report -
+# a keyword match is more reliable here than relying on LLM judgment for
+# something this mechanical.
+FEATURE_FLAG_PATTERN = re.compile(r"behind\s+(?:a\s+)?feature\s*flag|feature[\s-]?flagged", re.IGNORECASE)
+
 
 class Feature(BaseModel):
     """Normalized shape for one feature entry pulled out of the patch notes."""
@@ -44,6 +51,10 @@ class Feature(BaseModel):
     benefits: list[str]
     external_description: str | None = Field(
         default=None, description="Client-facing summary, if one exists"
+    )
+    feature_flagged: bool = Field(
+        default=False,
+        description="True if the release notes text says this feature is behind a feature flag / feature-flagged.",
     )
 
 
@@ -80,8 +91,14 @@ def extract_feature(client: genai.Client, model: str, chunk: str) -> dict:
     # response.parsed is a Feature instance when response_schema is a
     # Pydantic model; fall back to manual parsing just in case.
     if response.parsed is not None:
-        return response.parsed.model_dump()
-    return json.loads(response.text)
+        result = response.parsed.model_dump()
+    else:
+        result = json.loads(response.text)
+
+    # Override rather than trust the model's own guess - deterministic
+    # keyword match against the actual source text.
+    result["feature_flagged"] = bool(FEATURE_FLAG_PATTERN.search(chunk))
+    return result
 
 
 def main(path: str) -> None:

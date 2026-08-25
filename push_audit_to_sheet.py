@@ -20,7 +20,15 @@ from google.oauth2 import service_account
 from googleapiclient.discovery import build
 
 SCOPES = ["https://www.googleapis.com/auth/spreadsheets"]
-HEADER = ["feature_name", "article_id", "article_title", "recommended_action", "reasoning", "suggested_edit"]
+HEADER = [
+    "feature_name",
+    "feature_flagged",
+    "article_id",
+    "article_title",
+    "recommended_action",
+    "reasoning",
+    "suggested_edit",
+]
 
 
 def get_service():
@@ -35,10 +43,12 @@ def flatten(report: list[dict]) -> list[list[str]]:
     rows = [HEADER]
     for entry in report:
         feature_name = entry.get("feature_name", "")
+        feature_flagged = "Yes" if entry.get("feature_flagged") else ""
         for finding in entry.get("findings", []):
             rows.append(
                 [
                     feature_name,
+                    feature_flagged,
                     finding.get("article_id") or "",
                     finding.get("article_title", ""),
                     finding.get("recommended_action", ""),

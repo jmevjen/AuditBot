@@ -53,6 +53,7 @@ class AuditResult(BaseModel):
     knowledge base articles it might affect."""
 
     feature_name: str
+    feature_flagged: bool = False
     findings: list[Finding]
 
 
@@ -71,6 +72,12 @@ that aren't present in either. If a feature is Internal Only, still record \
 a finding but lean toward no_change unless internal process docs are \
 clearly affected — internal-only features should not trigger client-facing \
 KB edits.
+
+If the feature is marked as behind a feature flag, say so explicitly in \
+the reasoning for every finding on that feature, and lean toward no_change \
+or a cautious/conditional update rather than a full public-facing rewrite \
+— the KB shouldn't describe functionality most clients can't actually see \
+yet.
 """
 
 
@@ -100,9 +107,21 @@ def audit_feature(client: genai.Client, feature: dict, candidates: list[dict]) -
     candidate_text = "\n\n".join(
         f"[article_id: {c['article_id']}] {c['title']}\n{c['text'][:2000]}" for c in candidates
     )
+    # Pulled straight from Stage 1's deterministic keyword match, not
+    # re-derived here - just surfaced to the model as context so its
+    # reasoning can reference it.
+    feature_flagged = bool(feature.get("feature_flagged", False))
+    flag_note = (
+        "\n\nNote: this feature is behind a feature flag / feature-flagged "
+        "per the release notes — call this out explicitly in your reasoning "
+        "for every finding on this feature."
+        if feature_flagged
+        else ""
+    )
     user_message = (
         f"Feature from release notes:\n{json.dumps(feature, indent=2)}\n\n"
         f"Candidate KB articles (top {len(candidates)} by similarity):\n{candidate_text}"
+        f"{flag_note}"
     )
 
     response = client.models.generate_content(
@@ -118,8 +137,14 @@ def audit_feature(client: genai.Client, feature: dict, candidates: list[dict]) -
     # response.parsed is an AuditResult instance when response_schema is a
     # Pydantic model; fall back to manual parsing just in case.
     if response.parsed is not None:
-        return response.parsed.model_dump()
-    return json.loads(response.text)
+        result = response.parsed.model_dump()
+    else:
+        result = json.loads(response.text)
+
+    # Override rather than trust the model to echo it back correctly -
+    # same deterministic pass-through as Stage 1.
+    result["feature_flagged"] = feature_flagged
+    return result
 
 
 def main(features_path: str, kb_embeddings_path: str, out_path: str) -> None:
