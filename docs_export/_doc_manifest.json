@@ -7027,7 +7027,7 @@
   "49385812387603": {
     "title": "Disclosure Studio - Create an MDFM Import",
     "filename": "Disclosure Studio - Create an MDFM Import.docx",
-    "content_hash": "7f157a8982df7a958813e5de21fa0c39c20aa604965529df52fa16dea3b1f3c8"
+    "content_hash": "baeda24e4a66c611ac36d8f4f96dfd57b8a470576395ecd47a435f3477e8c421"
   },
   "49385909554451": {
     "title": "Disclosure Studio - MDFM Tables - Create New Table Views",
@@ -7042,7 +7042,7 @@
   "49385982878611": {
     "title": "Disclosure Studio - Add Sections or Pages to the Table of Contents (TOC)",
     "filename": "Disclosure Studio - Add Sections or Pages to the Table of Contents (TOC).docx",
-    "content_hash": "6036f9f0660d9f1e25f4eeaeec22ebbb10b0c08c00bf1ae5bc8ada1b48e17fd9"
+    "content_hash": "8e74177d2600341726821994a7ac62374727608f5de1cd328ee39173b27e7bbf"
   },
   "49386001102611": {
     "title": "FAQ: How do I change my Report Theme in Disclosure Studio?",
@@ -7052,7 +7052,7 @@
   "49386009729171": {
     "title": "Disclosure Studio - Create and Utilize Page Variables",
     "filename": "Disclosure Studio - Create and Utilize Page Variables.docx",
-    "content_hash": "d4ee04d032199775ab5f4b4110c374b00c50789b844953bc44cc8812c5ab1f39"
+    "content_hash": "a7ae10f1cd393a4ba9cd1e081feb6fb2dd86f811cbab7534e55c977066f9e698"
   },
   "49386060997395": {
     "title": "Disclosure Studio - Publish your Report",
@@ -7070,9 +7070,9 @@
     "content_hash": "351096bd2e6d08c3530727b36880c9025750fafb0528f39e12a6cd03d87b8788"
   },
   "49386487834515": {
-    "title": "Disclosure Studio - User Management",
-    "filename": "Disclosure Studio - User Management.docx",
-    "content_hash": "9946b6d155d6b48b121a20993b972da4c8cc7ccc089df97d3059882092ede2e9"
+    "title": "Add and Manage Users in Disclosure Studio",
+    "filename": "Add and Manage Users in Disclosure Studio.docx",
+    "content_hash": "72aba8763f45591bf7fcf480d6e76f3c06c0c97800a792c56a4e08ae0ea7acf3"
   },
   "49386489684243": {
     "title": "Disclosure Studio - Create a Workflow",
@@ -7222,7 +7222,7 @@
   "50189318198419": {
     "title": "Disclosure Studio - Add a Content Block",
     "filename": "Disclosure Studio - Add a Content Block.docx",
-    "content_hash": "cf565f9c6bc0c0ce3729f22b2a06551e6950314a36a1b0b26449389c4e808dfb"
+    "content_hash": "ff9e2c4d60f71a9e6197b6dbaae270d1cc2ea7cfa4c372da9c70f8d72fad80f6"
   },
   "50481665176339": {
     "title": "FAQ: I need to change the number of budget years on my Capital Budget. How do I do this?",
@@ -7237,17 +7237,17 @@
   "50605692161043": {
     "title": "Disclosure Studio - MDFM - Map Fund Level Statements Accounts",
     "filename": "Disclosure Studio - MDFM - Map Fund Level Statements Accounts.docx",
-    "content_hash": "18bef2798bc45c9d240eec9c1552eaf3ba65fe38037febaa992e69c623396c77"
+    "content_hash": "8f42476ec6fd8665f2128a5b55a1992ca1473200fcbbbffa69b36769f849f2b1"
   },
   "50605996265107": {
     "title": "Disclosure Studio - MDFM - Create Government Wide Statements",
     "filename": "Disclosure Studio - MDFM - Create Government Wide Statements.docx",
-    "content_hash": "e007a276bc5c37202baa8f653618e88509685a738704737f031d88cb6be6a543"
+    "content_hash": "d97189b45ac5692d026bce0355fe3f3343a5066a92ed70163d4ea2995c1cab08"
   },
   "50606014962707": {
     "title": "Disclosure Studio - MDFM - Create Conversion Entries",
     "filename": "Disclosure Studio - MDFM - Create Conversion Entries.docx",
-    "content_hash": "06f8937579dc75ea6dc8ed05de1d5f3d60f82da061b88a7a644d671132801248"
+    "content_hash": "c0863ce6f24e971fb244c2daa29d79a0f81495944e1fe78a4d27911e647f8600"
   },
   "50606404487827": {
     "title": "Checklist: Disclosure Studio - Finalize MD&A (Management Discussion and Analysis) in your ACFR Report",
@@ -7272,22 +7272,22 @@
   "50614113646227": {
     "title": "Disclosure Studio - Upload Budgetary Data",
     "filename": "Disclosure Studio - Upload Budgetary Data.docx",
-    "content_hash": "3a30af72729f24c221e3f1a805d6e461307212dfce3c86833351cd323ea77404"
+    "content_hash": "43588eb7fa5eae098399a153e176b0e9fe331cc071ad882687b23d037f0b9a7d"
   },
   "50621444485779": {
     "title": "Disclosure Studio - Add and Automate Headers and Footers",
     "filename": "Disclosure Studio - Add and Automate Headers and Footers.docx",
-    "content_hash": "8c30a45eb9806a80a47d9b8f003a10e642c667d95c0ebb154d424db027489977"
+    "content_hash": "de860a72497fbaf85c7d1d8fff923abcf155fef1cdd29d170840846d52fb6f94"
   },
   "50621809107091": {
     "title": "Disclosure Studio - Change the Page Orientation for Wider Statements",
     "filename": "Disclosure Studio - Change the Page Orientation for Wider Statements.docx",
-    "content_hash": "0a2b75e3c91466b70fb2b9da819686dbb9c52e16a2174616ef3c0126d96f4892"
+    "content_hash": "f54c3593c7d4286ea4ec477a4baffd8c36f10a91fc827d5b3f8d90a30ee7a07a"
   },
   "50621917390099": {
     "title": "Disclosure Studio - Format Automated Tables",
     "filename": "Disclosure Studio - Format Automated Tables.docx",
-    "content_hash": "8c5f2f97f0a9d0910a8ec9ee05299694d17d0693077918b9a66e142a4038d748"
+    "content_hash": "ebf339ded915c06819ea45ef206b8ac5b8eb65be68062f135caa0ee865ddf8d9"
   },
   "50700447821459": {
     "title": "Disclosure Studio - Review Past Versions of a Report",
@@ -7345,9 +7345,9 @@
     "content_hash": "601a619311c5b85b945037d7719a7661f7244b7a28bd1a35877521626da67e2f"
   },
   "50843503291411": {
-    "title": "Disclosure Studio - Manage User Permissions",
-    "filename": "Disclosure Studio - Manage User Permissions.docx",
-    "content_hash": "b16731c3f46227dfc6a49db8a4cef72f281f667b4d131a577820daa302880ab4"
+    "title": "Navigate User Management and User Permissions in Disclosure Studio",
+    "filename": "Navigate User Management and User Permissions in Disclosure Studio.docx",
+    "content_hash": "e6575233635a6048c33014cb79dceb99de1d05004d8937d2ccff071b6c470268"
   },
   "50862185426579": {
     "title": "Disclosure Studio - Insert Report Variables",
@@ -7462,22 +7462,22 @@
   "51535694268307": {
     "title": "Document Building - Manage your Dynamic Figures",
     "filename": "Document Building - Manage your Dynamic Figures.docx",
-    "content_hash": "e407487aea7a6637f59ac65e3b3c0922ecc026592b951fcd71ef5ec050c22e3c"
+    "content_hash": "ce76cbfbc16507b27d53ec8b997d41e7c4792c7832788796aae93ce0c66427a4"
   },
   "51535705819923": {
     "title": "Document Building - Manage your Dynamic Figures",
     "filename": "Document Building - Manage your Dynamic Figures.docx",
-    "content_hash": "e407487aea7a6637f59ac65e3b3c0922ecc026592b951fcd71ef5ec050c22e3c"
+    "content_hash": "ce76cbfbc16507b27d53ec8b997d41e7c4792c7832788796aae93ce0c66427a4"
   },
   "51535717248659": {
     "title": "Document Building - Manage your Dynamic Figures",
     "filename": "Document Building - Manage your Dynamic Figures.docx",
-    "content_hash": "e407487aea7a6637f59ac65e3b3c0922ecc026592b951fcd71ef5ec050c22e3c"
+    "content_hash": "ce76cbfbc16507b27d53ec8b997d41e7c4792c7832788796aae93ce0c66427a4"
   },
   "51535733274003": {
     "title": "Document Building - Manage your Dynamic Figures",
     "filename": "Document Building - Manage your Dynamic Figures.docx",
-    "content_hash": "e407487aea7a6637f59ac65e3b3c0922ecc026592b951fcd71ef5ec050c22e3c"
+    "content_hash": "ce76cbfbc16507b27d53ec8b997d41e7c4792c7832788796aae93ce0c66427a4"
   },
   "51612324151059": {
     "title": "Disclosure Studio - MDFM - Resolve a Local Rule Conflict",
@@ -7485,9 +7485,9 @@
     "content_hash": "e412e2e15fedf9a23db281a10bdf134e4f022bcfbd4aa4422f79ead21a8975c2"
   },
   "51612956454803": {
-    "title": "Disclosure Studio - User Management - Configure a Team",
-    "filename": "Disclosure Studio - User Management - Configure a Team.docx",
-    "content_hash": "6b8f8ac3039faa43605d0a5f09c408c35b90dd362a68bf4d20cd8c05f3e678f2"
+    "title": "Create and Manage a Team in Disclosure Studio",
+    "filename": "Create and Manage a Team in Disclosure Studio.docx",
+    "content_hash": "1db782def689f79a77a0e3eb539819439b43480133ef2a986150d3a88c1233de"
   },
   "51620026242835": {
     "title": "Data Updates - Remap Your Data: What to Expect",
@@ -7502,7 +7502,7 @@
   "51635365301907": {
     "title": "Disclosure Studio - Settings - View the Status of a Data Upload",
     "filename": "Disclosure Studio - Settings - View the Status of a Data Upload.docx",
-    "content_hash": "ab5d767af5db4310203e952f33fc8f21690378b8639f21e7bec0c2a765f5aa61"
+    "content_hash": "3af34caf9bc436adf0112c7cea7ceecc8dc28a7042a6f2e9a82ddbfbec37e314"
   },
   "51646949889683": {
     "title": "Personnel Budgeting - End Position",
