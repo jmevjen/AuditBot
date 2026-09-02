@@ -9282,12 +9282,12 @@
   "54749944026003": {
     "title": "Operational Budgeting - Monthly Budgeting",
     "filename": "Operational Budgeting - Monthly Budgeting.docx",
-    "content_hash": "e532788fd7f95ef6492d68024c471a4fa01bea1207f0d724ca93f3318c6198c3"
+    "content_hash": "09274667dc28d22b486c55002533a1347315488f6569669b85c0a3db908fce58"
   },
   "54758864878099": {
     "title": "Operational Budgeting - Edit Annual Shaping Settings",
     "filename": "Operational Budgeting - Edit Annual Shaping Settings.docx",
-    "content_hash": "11195a7d5247e6448067dd44404a9c5c42dac2a4128249c19c08beb325aa15cc"
+    "content_hash": "bf36ee9950406128959e5461a75ba4b927a7edbfe49c167959a9f7f975fe2594"
   },
   "54797777096083": {
     "title": "Digital Budget Books - Edit Global Chart Configurations",
@@ -9318,5 +9318,10 @@
     "title": "Checklist for Editors: Digital Budget Books - Create and Edit Financial Pages",
     "filename": "Checklist for Editors Digital Budget Books - Create and Edit Financial Pages.docx",
     "content_hash": "be5b10ad9cdc73a4c170fc46384de7df57237cc8564b6bcc0cee877cc24d9107"
+  },
+  "55019883374483": {
+    "title": "September 1, 2026",
+    "filename": "September 1, 2026.docx",
+    "content_hash": "253d3fffe2fa6e9e97cb3f9eb589ebc67760dc9436b39ca619db826a4bb888a3"
   }
 }
