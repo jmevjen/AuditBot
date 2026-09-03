@@ -59,12 +59,31 @@ def flatten(report: list[dict]) -> list[list[str]]:
     return rows
 
 
+def ensure_tab(service, sheet_id: str, tab: str) -> None:
+    """Create the target tab if it doesn't already exist yet. A bare tab
+    name in a Sheets API range only resolves if a tab with that exact
+    title is already there - a fresh spreadsheet (default tab "Sheet1")
+    or a renamed tab would otherwise fail every run with an opaque 400
+    from values.clear/update, not a clear "tab not found" error."""
+    meta = service.spreadsheets().get(spreadsheetId=sheet_id, fields="sheets.properties.title").execute()
+    existing_titles = {s["properties"]["title"] for s in meta.get("sheets", [])}
+    if tab in existing_titles:
+        return
+    print(f"Tab {tab!r} not found in spreadsheet {sheet_id!r} — creating it.")
+    service.spreadsheets().batchUpdate(
+        spreadsheetId=sheet_id,
+        body={"requests": [{"addSheet": {"properties": {"title": tab}}}]},
+    ).execute()
+
+
 def main(report_path: str, sheet_id: str, tab: str) -> None:
     with open(report_path, "r", encoding="utf-8") as f:
         report = json.load(f)
 
     rows = flatten(report)
     service = get_service()
+
+    ensure_tab(service, sheet_id, tab)
 
     # Overwrite in place: clear whatever's there, then write the fresh set.
     service.spreadsheets().values().clear(spreadsheetId=sheet_id, range=tab).execute()
