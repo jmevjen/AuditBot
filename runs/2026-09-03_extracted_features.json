@@ -1,0 +1,20 @@
+[
+  {
+    "feature_name": "Default Additional Pay & Benefits for Vacant Positions",
+    "module": "Personnel Budgeting",
+    "change_type": "New Feature",
+    "audience": "External - Share with Clients",
+    "impact_tier": "Pebble (Tier 4)",
+    "description": "When creating new Vacant Positions item in your Personnel Budget, you can have a setting for their Default Additional Pay & Benefits.. The setting lists every additional pay and every benefit configured in the budget, grouped by type. For each one, the Editor picks how a new vacant position inherits its value: Maximum, Minimum, or a Specific option or plan. Every item defaults to Maximum, so a budget where nothing is changed behaves exactly as it does today. The default applies to vacancies added one at a time and to vacancies added by bulk upload. It does not change vacant positions that already exist. Defaults carry forward into the next budget year and are copied when a budget is cloned. If a Specific option does not exist in the new year, that item falls back to Maximum.",
+    "pain_points_solved": [
+      "A new vacant position always assumes the maximum value of every additional pay and benefit available to that job, with no way to change it. Budgets with several pay options or benefit plans overstate the cost of every vacancy and Editors had to correct each vacant position by hand."
+    ],
+    "benefits": [
+      "Vacant positions are costed at a realistic value from the moment they are created.",
+      "Removes manual correction of additional pay and benefit values on every new vacancy.",
+      "The choice is made once per budget and carries forward year to year."
+    ],
+    "external_description": "You can now set which additional pay and benefit values a new vacant position inherits. For each additional pay and each benefit, choose Maximum, Minimum, or a specific option or plan. New vacant positions use your choice instead of always assuming the maximum, whether you add them one at a time or by bulk upload.    Steps to Enable/Use the Feature: 1. Open your Personnel Budget and go to Settings. 2. Select Vacant Positions. 3. Open Default Additional Pay & Benefits. 4. For each additional pay and benefit in the list, choose Maximum, Minimum, or Specific and pick the option or plan. 5. Save. New vacant positions you create from this point inherit the values you set.",
+    "feature_flagged": false
+  }
+]

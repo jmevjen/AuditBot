@@ -1,160 +1,41 @@
 [
   {
-    "feature_name": "Data Connections: ERP",
+    "feature_name": "Default Additional Pay & Benefits for Vacant Positions",
+    "feature_flagged": false,
     "findings": [
       {
-        "article_id": "52416101866899",
-        "article_title": "FAQ: How do I export my Operational Budget to my ERP?",
-        "recommended_action": "no_change",
-        "reasoning": "This article discusses exporting Operational Budget reports from ClearGov to an ERP, whereas the new feature handles importing General Ledger financial data from an ERP into ClearGov. Furthermore, the feature is marked as Internal Only and should not alter customer-facing documentation.",
-        "suggested_edit": null
-      },
-      {
-        "article_id": "360062070093",
-        "article_title": "Data Onboarding - What Data Files should I send to ClearGov?",
-        "recommended_action": "no_change",
-        "reasoning": "This article covers customer-facing initial onboarding data export requirements. Because the 'Data Connections: ERP' feature is designated as Internal Only, no edits to client-facing knowledge base articles are required.",
-        "suggested_edit": null
-      },
-      {
-        "article_id": "51620026242835",
-        "article_title": "Data Updates - Remap Your Data: What to Expect",
-        "recommended_action": "no_change",
-        "reasoning": "This article describes the client-facing data remapping request process with the ClearGov data team. Because the feature is Internal Only, no updates to customer documentation are needed.",
-        "suggested_edit": null
-      },
-      {
-        "article_id": "30010534750355",
-        "article_title": "Financials - Managing Your Financial Data",
-        "recommended_action": "no_change",
-        "reasoning": "This article guides users on manually managing and reviewing financial data within the Financials tool. As the release note is Internal Only, client-facing documentation remains unchanged.",
-        "suggested_edit": null
-      },
-      {
-        "article_id": "51620043149203",
-        "article_title": "Data Updates - Remap Your Data: What to Expect",
-        "recommended_action": "no_change",
-        "reasoning": "This article outlines the standard remapping workflow for clients. Since the feature is Internal Only, no changes are required for customer-facing articles.",
-        "suggested_edit": null
-      }
-    ]
-  },
-  {
-    "feature_name": "Justification Type & Details in Detailed Reports",
-    "findings": [
-      {
-        "article_id": "53636702971155",
-        "article_title": "FAQ: How do I include Justification Types and Details in a Report?",
-        "recommended_action": "no_change",
-        "reasoning": "This FAQ article already accurately explains how to add Justification Type and Justification Detail columns under Additional Info in Detailed Reports, as well as how to group by Justification Type.",
-        "suggested_edit": null
-      },
-      {
-        "article_id": "53263471804051",
-        "article_title": "July 7, 2026",
-        "recommended_action": "no_change",
-        "reasoning": "This is a release notes summary article that already accurately documents the feature release.",
-        "suggested_edit": null
-      },
-      {
-        "article_id": "46057639758355",
-        "article_title": "Operational Budgeting - Edit Justifications Settings",
-        "recommended_action": "no_change",
-        "reasoning": "This article focuses specifically on configuring and managing Justification settings for Funding Packages and Account Form Views. It does not cover report building or detailed reporting columns.",
-        "suggested_edit": null
-      },
-      {
-        "article_id": "49552942543763",
-        "article_title": "Operational Budgeting - Edit Justifications Settings",
-        "recommended_action": "no_change",
-        "reasoning": "This article focuses specifically on configuring and managing Justification settings for Funding Packages and Account Form Views, not report configuration.",
-        "suggested_edit": null
-      },
-      {
-        "article_id": "37649915623315",
-        "article_title": "January 21, 2025 - All Funds Budgeting",
-        "recommended_action": "no_change",
-        "reasoning": "This is a historical release note entry regarding Justification Type settings and does not require updates.",
-        "suggested_edit": null
-      }
-    ]
-  },
-  {
-    "feature_name": "PDF Generation Splitting",
-    "findings": [
-      {
-        "article_id": "50607563424275",
-        "article_title": "Disclosure Studio - Manage Report Sections within your ACFR",
-        "recommended_action": "no_change",
-        "reasoning": "This article explains how to add, rename, reorder, and configure page breaks for sections within the report editor, not how to generate or split PDF exports.",
-        "suggested_edit": null
-      },
-      {
-        "article_id": "49386060997395",
-        "article_title": "Disclosure Studio - Publish your Report",
+        "article_id": "4407527184147",
+        "article_title": "Personnel Budgeting - Add Vacant Positions",
         "recommended_action": "update",
-        "reasoning": "This article outlines the steps for generating a PDF in Disclosure Studio, including generating 'All Sections' and partial report printing. It should be updated to explain how users can split PDF generation by defining 'From' and 'To' section/page ranges.",
-        "suggested_edit": "Update the PDF generation instructions and the 'Only want to print part of your report?' section to explain how to split the report generation using From & To range selectors to export specific sections or smaller portions for review."
+        "reasoning": "The article currently states that vacancies automatically 'inherit the maximum possible associated benefits and additional pay.' With the new feature, new vacancies inherit the configured Default Additional Pay & Benefits (Maximum, Minimum, or a Specific plan/option) defined in Budget Settings.",
+        "suggested_edit": "Update the sentence about vacancy inheritance to reflect that vacancies inherit additional pay and benefits according to the Default Additional Pay & Benefits settings configured under Settings > Vacant Positions (which default to Maximum if unchanged)."
       },
       {
-        "article_id": "38227896250643",
-        "article_title": "February 4, 2025",
-        "recommended_action": "no_change",
-        "reasoning": "This is a historical release notes log from February 2025 and is unaffected by this feature.",
-        "suggested_edit": null
-      },
-      {
-        "article_id": "53635398921619",
-        "article_title": "Disclosure Studio - ACFR Implementation Style Templates",
-        "recommended_action": "no_change",
-        "reasoning": "This article covers implementation templates and does not cover report generation or PDF export settings.",
-        "suggested_edit": null
-      },
-      {
-        "article_id": "53263471804051",
-        "article_title": "July 7, 2026",
-        "recommended_action": "no_change",
-        "reasoning": "This is the release notes publication containing the announcement itself and does not require edits.",
-        "suggested_edit": null
-      }
-    ]
-  },
-  {
-    "feature_name": "Report Sections Workflow Management with Bulk Updates",
-    "findings": [
-      {
-        "article_id": "52750499482131",
-        "article_title": "Disclosure Studio - Workflow Dashboard",
+        "article_id": "45410833995923",
+        "article_title": "FAQ: How are wages and compensation calculated for Vacant Positions?",
         "recommended_action": "update",
-        "reasoning": "The Workflow Dashboard documentation needs to be updated to reflect the new capabilities for reviewing section-wise workflow splits, performing bulk status updates to move workflows to the next stage, and assigning workflows across multiple sections directly from the dashboard.",
-        "suggested_edit": "Add details and step-by-step guidance on how to bulk update specific workflows to the next stage and how to review and assign workflows across multiple sections from the Workflow Dashboard."
+        "reasoning": "The FAQ explains that the system always adds the maximum value for additional pay and benefits because specific options cannot be known. The new feature allows Editors to set defaults per additional pay and benefit item (Maximum, Minimum, or Specific option/plan) in Settings > Vacant Positions.",
+        "suggested_edit": "Update the section on additional pay and benefits calculation to note that calculations for new vacancies are based on the budget's Default Additional Pay & Benefits settings (Maximum, Minimum, or Specific option/plan) rather than always assuming the maximum."
       },
       {
-        "article_id": "52750513370643",
-        "article_title": "Disclosure Studio - Workflow Dashboard",
+        "article_id": "46466092719379",
+        "article_title": "FAQ: How are wages and compensation calculated for Vacant Positions?",
         "recommended_action": "update",
-        "reasoning": "This duplicate/variant of the Workflow Dashboard article should also be updated to describe the section-wise split, bulk updating workflows to the next stage, and bulk workflow assignments across sections.",
-        "suggested_edit": "Update the article to detail the bulk update options for moving workflows to the next stage and assigning workflows across multiple report sections."
+        "reasoning": "This duplicate FAQ article states that the system always assumes maximum additional pay and benefits for vacancies. With the new release, defaults can be configured to Maximum, Minimum, or Specific options.",
+        "suggested_edit": "Update the additional pay and benefits explanation to reflect that values depend on the Default Additional Pay & Benefits settings configured in Personnel Budgeting Settings."
       },
       {
-        "article_id": "53440899045139",
-        "article_title": "How to Change the Workflow Status for an Entire Report",
+        "article_id": "46067616627347",
+        "article_title": "Personnel Budgeting - Manage Existing Vacancies",
         "recommended_action": "no_change",
-        "reasoning": "This article describes updating the workflow status across the entire report using the existing Assign Workflow menu and remains accurate for that specific function.",
+        "reasoning": "This article covers managing existing vacancies. The release notes explicitly specify that the new default settings do not alter existing vacant positions.",
         "suggested_edit": null
       },
       {
-        "article_id": "49705226495379",
-        "article_title": "Disclosure Studio - Apply a Workflow",
-        "recommended_action": "update",
-        "reasoning": "The article currently only outlines applying a workflow section by section via section Properties in the table of contents. It should mention or reference the Workflow Dashboard as an alternative way to review and assign workflows across multiple sections in bulk.",
-        "suggested_edit": "Include a note or section mentioning that workflows can also be reviewed and assigned across multiple sections in bulk via the Workflow Dashboard."
-      },
-      {
-        "article_id": "52346898733587",
-        "article_title": "Gravity - Workflow Operations",
+        "article_id": "46067683615891",
+        "article_title": "Personnel Budgeting - Navigate the Vacancy Details Page",
         "recommended_action": "no_change",
-        "reasoning": "This article covers administrative workflow template management (copying, renaming, modifying, and deleting workflow templates under Settings) and is not affected by section-level workflow management or bulk updates within reports.",
+        "reasoning": "This article covers navigating and managing fields on individual vacancy detail pages, which remains unchanged by the introduction of budget-level vacancy creation defaults.",
         "suggested_edit": null
       }
     ]

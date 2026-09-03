@@ -1,63 +1,46 @@
-# **Internal Release Notes - July 7, 2026**
+# **Document Content**
 
-# **Data Connections**
+# **Internal Product Release Notes** 
 
-## **Data Connections: ERP**
+## **Release Date:** September 1, 2026
 
-|  |  |
-| :-: | :-: |
-| **🚀Feature Name** | **Data Connections: ERP** |
-| **Internal vs External** Is this enhancement internal only, or should it be shared with clients? | Internal Only |
-| **💻Module** | Other |
-| **🆕Type** | NEW Feature |
-| **⚖️Impact** (Tier/Rock Type) | Shiny Rock |
-| **📝Description** | Data Connections: ERP provides users with an automated data flow to get General Ledger financials from an ERP system and integrate it seamlessly into ClearGov as an automated update. |
-| **🩹Pain points it solves** | Eliminates manual import/export, as well as manual data transformations to meet ClearGov import structure requirements. Financial values being outdated. Waiting for new accounts to be added. |
-| **✅Benefits** | Set it and forget it data automation. Keeps financials current. Inherent security, monitoring, and data validation. User can map their own accounts from within the product, as well as manually add new accounts in a simple workflow. |
-| **External Description:** | Data Connections: ERP pulls your financial data from your accounting system into ClearGov automatically, on a schedule you set. Your budget-to-actuals, dashboards, transparency portals, and ACFR data stay current without anyone having to export or upload files. |
+# 
+
+# **MODULES**
+
+# Personnel Budgeting
+
+| 🚀Feature Name | Default Additional Pay & Benefits for Vacant Positions |
+| :---- | :---- |
+| **Internal vs External** Is this enhancement internal only, or should it be shared with clients?  | External \- Share with Clients***Internal** \= Internal release notes only.**External** \= Release notes are published for clients*   |
+| **💻Module** | Personnel Budgeting |
+| **📄Type** | NEW Feature |
+| **⚖️Impact** (Tier/Rock Type) | Pebble (Tier 4\) |
+| INTERNAL NOTES |  |
+| **📊Description** | When creating new **Vacant Positions** item in your Personnel Budget, you can have a setting for their **Default Additional Pay & Benefits.**. The setting lists every additional pay and every benefit configured in the budget, grouped by type. For each one, the Editor picks how a new vacant position inherits its value: Maximum, Minimum, or a Specific option or plan. Every item defaults to Maximum, so a budget where nothing is changed behaves exactly as it does today. The default applies to vacancies added one at a time and to vacancies added by bulk upload. It does not change vacant positions that already exist. Defaults carry forward into the next budget year and are copied when a budget is cloned. If a Specific option does not exist in the new year, that item falls back to Maximum. |
+| **💊Pain points it solves** | A new vacant position always assumes the maximum value of every additional pay and benefit available to that job, with no way to change it. Budgets with several pay options or benefit plans overstate the cost of every vacancy and Editors had to correct each vacant position by hand. |
+| **✅Benefits** | Vacant positions are costed at a realistic value from the moment they are created. Removes manual correction of additional pay and benefit values on every new vacancy. The choice is made once per budget and carries forward year to year. |
+| **📹Walkthrough Video** | [ClearGov Admin - 1 September 2026](https://www.loom.com/share/f475fe6374c74599ad589dc54345d1b2) |
+| EXTERNAL NOTES \- SEE BELOW |  |
+| **📊 External Description:** You can now set which additional pay and benefit values a new vacant position inherits. For each additional pay and each benefit, choose Maximum, Minimum, or a specific option or plan. New vacant positions use your choice instead of always assuming the maximum, whether you add them one at a time or by bulk upload.   **💡Steps to Enable/Use the Feature:** 1\. Open your Personnel Budget and go to Settings. 2\. Select **Vacant Positions**. 3\. Open **Default Additional Pay & Benefits**. 4\. For each additional pay and benefit in the list, choose **Maximum**, **Minimum**, or **Specific** and pick the option or plan. 5\. Save. New vacant positions you create from this point inherit the values you set.  |  |
 
 # **Operational Budgeting**
 
-## **Justification Type & Details in Detailed Reports**
+ 
 
-|  |  |
-| :-: | :-: |
-| **🚀Feature Name** | **Justification Type & Details in Detailed Reports** |
-| **Internal vs External** Is this enhancement internal only, or should it be shared with clients? | External - Share with Clients |
+| 🚀Feature Name | Dashboard and Reports Permissions for Contributors and Reviewers |
+| :---- | :---- |
+| **Internal vs External** Is this enhancement internal only, or should it be shared with clients?  | External \- Share with Clients***Internal** \= Internal release notes only.**External** \= Release notes are published for clients*   |
 | **💻Module** | Operational Budgeting |
-| **🆕Type** | Update to Existing Feature |
-| **⚖️Impact** (Tier/Rock Type) | Pebble |
-| **📝Description** | Adds Justification Types and Justification Details as selectable columns in the Account Detail Report (under "Additional Info"), plus the ability to group the report by Justification Type. The data already exists on accounts via the Account Form's "Justification & Rules" section, this exposes it in the report builder. |
-| **🩹Pain points it solves** | Admins couldn't see or group budget dollars by the Justification data attached to each account, so there was no way to show how spend maps to strategic initiatives without manual work. |
-| **✅Benefits** | See how budget dollars roll up against each strategic initiative, including accounts tied to multiple initiatives. |
-| **External Description:** | You can now add Justification Types and Justification Details as columns in an Account Detail Report and group the report by Justification Type. This makes it easier to report on how your budget supports your strategic goals. |
+| **📄Type** | NEW Feature |
+| **⚖️Impact** (Tier/Rock Type) | Pebble (Tier 4\) |
+| INTERNAL NOTES |  |
+| **📊Description** | Two new per-user permissions in the Contributor and Reviewer permission set: **Dashboard** and **Reports**. They sit alongside the existing toggles (Comments, Notes, Attachments, Fund Balance Details, and the rest). Both are available everywhere the other collaborator permissions are set: the add/invite flow, the individual user row in Assigned Collaborators, and bulk Edit Permissions. Both default to on, so existing Contributors and Reviewers keep the access they have today. Access is blocked, not just hidden. With a permission off, the tab is not shown and the user cannot reach the Dashboard or a report by direct link. |
+| **💊Pain points it solves** | Any Contributor or Reviewer with access to a budget could open the Dashboard and see information that may not be relevant to them. Any Contributor or Reviewer could open the Reports tab and run reports, exposing output that needs explanation from the Finance team. Editors had no way to limit either one; the only control was to not invite the person into the budget at all. |
+| **✅Benefits** | Editors can invite department contributors into a budget without worrying about information that may not be relevant for them to see. |
+| **📹Walkthrough Video** | [ClearGov Admin - 1 September 2026](https://www.loom.com/share/f0239c6021824cdf9211b8297d2e3e78) |
+| EXTERNAL NOTES \- SEE BELOW |  |
+| **📊 External Description:** Editors can now control whether a Contributor or Reviewer can open the Dashboard and the Reports tab in a budget. Both permissions are on by default, so nothing changes for your current collaborators until you turn them off. Turn the Dashboard off and that user enters the budget on the Worksheet and cannot see any dashboard details. Turn Reports off and that user cannot see or open any report.    **💡Steps to Enable/Use the Feature:** 1\. Open your budget and go to **Assigned Collaborators**. 2\. To set permissions for one user, open their permission row. To set them for several users, select the users and choose **Edit Permissions**. The toggles are also on the add/invite screen. 3\. Turn **Dashboard** and **Reports** on or off for the user. 4\. Save. Note that turning Dashboard off also turns off See Fund Balance Details for that user. |  |
 
-# **Disclosure Studio & MDFM**
+# 
 
-## **PDF Generation Splitting**
-
-|  |  |
-| :-: | :-: |
-| **🚀Feature Name** | **PDF Generation Splitting** |
-| **Internal vs External** Is this enhancement internal only, or should it be shared with clients? | External - Share with Clients |
-| **💻Module** | Disclosure Studio |
-| **🆕Type** | Update to Existing Feature |
-| **⚖️Impact** (Tier/Rock Type) | Rock |
-| **📝Description** | Review process for ACFR is easier now with the ability to export specific sections of the report. Report PDF Generation can be now split up into multiple Sections using From & To ranges to create a smaller chip of the final report. Enables users to quickly create smaller sections that can be sent for review and/or exported. |
-| **🩹Pain points it solves** | ACFR PDF Generation currently is a time-consuming process owing to the number of pages (easily from 100 to 800). Review Process is cumbersome, as they cannot generate specific sections or pages as an exported file. |
-| **✅Benefits** | Time Saver for generating reports. Faster Review Process. |
-| **External Description:** | You can now generate smaller, targeted sections of a Disclosure Studio PDF by selecting a page range, making it easier to review, share, and export only the content you need. This update helps teams work more efficiently when handling large reports and supports faster collaboration during the review process. |
-
-## **Report Sections Workflow Management with Bulk Updates**
-
-|  |  |
-| :-: | :-: |
-| **🚀Feature Name** | **Report Sections Workflow Management with Bulk Updates** |
-| **Internal vs External** Is this enhancement internal only, or should it be shared with clients? | External - Share with Clients |
-| **💻Module** | Disclosure Studio |
-| **🆕Type** | NEW Feature |
-| **⚖️Impact** (Tier/Rock Type) | Shiny Rock |
-| **📝Description** | Every report has a Workflow Dashboard to review the status, next steps & section-wise split of the multiple workflows associated. Users can quickly take actions based on the Workflow Status dashboard chart. In a single place, users can bulk update specific Workflows to the next stage as needed. In a single place, users can review the status across all the 50+ or more sections & assign new workflows if required. |
-| **🩹Pain points it solves** | Workflow status is only visible by clicking 3-4 times into every section. Workflow Next Stage updates has to be done individually for a section, which deters teams of 2-3 members creating the report as there are no bulk update options. Workflow Assignment to a section is done individually which is time-consuming. Manual, time-consuming management for complex report structures, associated with multiple workflows for every section. |
-| **✅Benefits** | Enabling faster review process from a single place for every report. Ease of updation for workflow status changes and bulk assigning workflows to every section. |
-| **External Description:** | Introducing a new workflow dashboard for report sections that gives users a centralized view of section status, next steps, and assigned workflows in one place. Teams can review progress faster, take action more efficiently, and apply bulk workflow updates across sections to streamline report preparation. |

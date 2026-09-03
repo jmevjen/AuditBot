@@ -1,0 +1,43 @@
+[
+  {
+    "feature_name": "Default Additional Pay & Benefits for Vacant Positions",
+    "feature_flagged": false,
+    "findings": [
+      {
+        "article_id": "4407527184147",
+        "article_title": "Personnel Budgeting - Add Vacant Positions",
+        "recommended_action": "update",
+        "reasoning": "The article currently states that vacancies automatically 'inherit the maximum possible associated benefits and additional pay.' With the new feature, new vacancies inherit the configured Default Additional Pay & Benefits (Maximum, Minimum, or a Specific plan/option) defined in Budget Settings.",
+        "suggested_edit": "Update the sentence about vacancy inheritance to reflect that vacancies inherit additional pay and benefits according to the Default Additional Pay & Benefits settings configured under Settings > Vacant Positions (which default to Maximum if unchanged)."
+      },
+      {
+        "article_id": "45410833995923",
+        "article_title": "FAQ: How are wages and compensation calculated for Vacant Positions?",
+        "recommended_action": "update",
+        "reasoning": "The FAQ explains that the system always adds the maximum value for additional pay and benefits because specific options cannot be known. The new feature allows Editors to set defaults per additional pay and benefit item (Maximum, Minimum, or Specific option/plan) in Settings > Vacant Positions.",
+        "suggested_edit": "Update the section on additional pay and benefits calculation to note that calculations for new vacancies are based on the budget's Default Additional Pay & Benefits settings (Maximum, Minimum, or Specific option/plan) rather than always assuming the maximum."
+      },
+      {
+        "article_id": "46466092719379",
+        "article_title": "FAQ: How are wages and compensation calculated for Vacant Positions?",
+        "recommended_action": "update",
+        "reasoning": "This duplicate FAQ article states that the system always assumes maximum additional pay and benefits for vacancies. With the new release, defaults can be configured to Maximum, Minimum, or Specific options.",
+        "suggested_edit": "Update the additional pay and benefits explanation to reflect that values depend on the Default Additional Pay & Benefits settings configured in Personnel Budgeting Settings."
+      },
+      {
+        "article_id": "46067616627347",
+        "article_title": "Personnel Budgeting - Manage Existing Vacancies",
+        "recommended_action": "no_change",
+        "reasoning": "This article covers managing existing vacancies. The release notes explicitly specify that the new default settings do not alter existing vacant positions.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "46067683615891",
+        "article_title": "Personnel Budgeting - Navigate the Vacancy Details Page",
+        "recommended_action": "no_change",
+        "reasoning": "This article covers navigating and managing fields on individual vacancy detail pages, which remains unchanged by the introduction of budget-level vacancy creation defaults.",
+        "suggested_edit": null
+      }
+    ]
+  }
+]
