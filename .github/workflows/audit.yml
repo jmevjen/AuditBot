@@ -141,7 +141,7 @@ jobs:
           cp release_notes.md "runs/${RUN_DATE}_release_notes.md"
           cp extracted_features.json "runs/${RUN_DATE}_extracted_features.json"
           cp audit_report.json "runs/${RUN_DATE}_audit_report.json"
-          git add runs/ extracted_features.json audit_report.json _release_notes_manifest.json
+          git add runs/ release_notes.md extracted_features.json audit_report.json _release_notes_manifest.json
           git commit -m "Audit run ${RUN_DATE}" || true
           git pull --rebase origin main
           git push
