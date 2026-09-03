@@ -7040,9 +7040,9 @@
     "content_hash": "1a65666eaf2a7ebd907a547086c4b9f306f81dd3703353cd474ba7a8debce8e7"
   },
   "49385982878611": {
-    "title": "Disclosure Studio - Add Sections or Pages to the Table of Contents (TOC)",
-    "filename": "Disclosure Studio - Add Sections or Pages to the Table of Contents (TOC).docx",
-    "content_hash": "8e74177d2600341726821994a7ac62374727608f5de1cd328ee39173b27e7bbf"
+    "title": "Build and Manage a Table of Contents in Disclosure Studio",
+    "filename": "Build and Manage a Table of Contents in Disclosure Studio.docx",
+    "content_hash": "38ce34bf21f571a0a604c6a32895a8404c3104769c31679afae1f26a014dfbb9"
   },
   "49386001102611": {
     "title": "FAQ: How do I change my Report Theme in Disclosure Studio?",
@@ -9323,5 +9323,10 @@
     "title": "September 1, 2026",
     "filename": "September 1, 2026.docx",
     "content_hash": "253d3fffe2fa6e9e97cb3f9eb589ebc67760dc9436b39ca619db826a4bb888a3"
+  },
+  "55039118469011": {
+    "title": "Insert Table Cell Variables into Text",
+    "filename": "Insert Table Cell Variables into Text.docx",
+    "content_hash": "a1c1d8ed8fc19c0be56a012553402471553d079f9f19195d909a9e8637db2b95"
   }
 }
