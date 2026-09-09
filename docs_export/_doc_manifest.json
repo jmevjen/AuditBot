@@ -9255,9 +9255,9 @@
     "content_hash": "4fa578f0b6d92efd97be91cfcf4f28e3d41e0bad1d2eefc8ca0abf1c681050b8"
   },
   "54433607235219": {
-    "title": "Data Connections - ERP - Initial Onboarding Process",
-    "filename": "Data Connections - ERP - Initial Onboarding Process.docx",
-    "content_hash": "8d4adaa8625f86bf0ba67b32bc981dd0fcc44bd901c79695b14cb1547fd4c07e"
+    "title": "Video - Data Connections - ERP - Initial Onboarding Process",
+    "filename": "Video - Data Connections - ERP - Initial Onboarding Process.docx",
+    "content_hash": "546459750602b32ba073ec811d1c2b57e0d8c33ff89dd2a738b726ac17ef8c01"
   },
   "54579810280467": {
     "title": "August 18, 2026",
@@ -9328,5 +9328,25 @@
     "title": "Insert Table Cell Variables into Text",
     "filename": "Insert Table Cell Variables into Text.docx",
     "content_hash": "a1c1d8ed8fc19c0be56a012553402471553d079f9f19195d909a9e8637db2b95"
+  },
+  "55227495609491": {
+    "title": "Data Connections - ERP - Initial Onboarding Process",
+    "filename": "Data Connections - ERP - Initial Onboarding Process.docx",
+    "content_hash": "ed955a02ebe63a81a30716ba32cd49f4519768b9ff456f93ef08557ca0a2f929"
+  },
+  "55227542830739": {
+    "title": "Data Connections - ERP - Initial Onboarding Process",
+    "filename": "Data Connections - ERP - Initial Onboarding Process.docx",
+    "content_hash": "ed955a02ebe63a81a30716ba32cd49f4519768b9ff456f93ef08557ca0a2f929"
+  },
+  "55227989224851": {
+    "title": "Financials - Map and Validate New Accounts",
+    "filename": "Financials - Map and Validate New Accounts.docx",
+    "content_hash": "015413da212b36d7b0621cadbe4c8e95bf0ad5be85faaa652054ac33d363da8f"
+  },
+  "55228208196371": {
+    "title": "FAQ: Who can I talk to about my ERP Data Connection?",
+    "filename": "FAQ Who can I talk to about my ERP Data Connection.docx",
+    "content_hash": "80d5adf7b32fe875e45cb26577971bfb8e1834d07e83ed515cbbed429ce3b3be"
   }
 }
