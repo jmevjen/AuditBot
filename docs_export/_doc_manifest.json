@@ -780,9 +780,9 @@
     "content_hash": "09814505f70481640458886f8a520bd8ad6ddc50de6ec28962b62e2397e17a0b"
   },
   "30010534750355": {
-    "title": "Financials - Managing Your Financial Data",
-    "filename": "Financials - Managing Your Financial Data.docx",
-    "content_hash": "493686e7c14216de2973925c7be50c5976cf52d96363591f75e7d9b288331cc8"
+    "title": "Financials - Manage Your Financial Data",
+    "filename": "Financials - Manage Your Financial Data.docx",
+    "content_hash": "b57e62fd0ce42de555de29d63aa1972efd093dd2064af2ed33350d14b912d9dc"
   },
   "30230391488147": {
     "title": "June 14, 2024",
@@ -7617,7 +7617,7 @@
   "51819881965203": {
     "title": "Engagement Website - Publish",
     "filename": "Engagement Website - Publish.docx",
-    "content_hash": "657cd54fac9a283c8fdaee4150fafaea9da7d4b0a00ce190e3a5acd706c7b53a"
+    "content_hash": "710852cf6bd2cd278339adb28add01d396417c2be3307e884b175a65f4f1a56e"
   },
   "51819944938387": {
     "title": "Engagement Website - Manage Comments and Responses",
@@ -9348,5 +9348,25 @@
     "title": "FAQ: Who can I talk to about my ERP Data Connection?",
     "filename": "FAQ Who can I talk to about my ERP Data Connection.docx",
     "content_hash": "80d5adf7b32fe875e45cb26577971bfb8e1834d07e83ed515cbbed429ce3b3be"
+  },
+  "55251932794131": {
+    "title": "Financial Engagement - AI Chatbot",
+    "filename": "Financial Engagement - AI Chatbot.docx",
+    "content_hash": "ac67797c672dfc0b5df42ca9295c185a89076b602a0d74326a7050c45bd704a8"
+  },
+  "55251959844115": {
+    "title": "Financials - Add New Accounts",
+    "filename": "Financials - Add New Accounts.docx",
+    "content_hash": "a912fdd118022143083d769d74ef5e98fc28ef01167a865b80c8e5dce7b54fd0"
+  },
+  "55252383127059": {
+    "title": "Engagement Website - Soft Launch",
+    "filename": "Engagement Website - Soft Launch.docx",
+    "content_hash": "0ff701f7de88d0c3a555262e772b694fd5a80b6f1d51ca0648387d4432e6ab89"
+  },
+  "55262703157139": {
+    "title": "FAQ: How do I access Disclosure Studio once logged into ClearGov?",
+    "filename": "FAQ How do I access Disclosure Studio once logged into ClearGov.docx",
+    "content_hash": "32d547c86ab0ab2e78c3ca56003338a26a46fdc07bea0fa76b60e36993804930"
   }
 }
