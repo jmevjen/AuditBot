@@ -9357,7 +9357,7 @@
   "55251959844115": {
     "title": "Financials - Add New Accounts",
     "filename": "Financials - Add New Accounts.docx",
-    "content_hash": "a912fdd118022143083d769d74ef5e98fc28ef01167a865b80c8e5dce7b54fd0"
+    "content_hash": "4b2984d06ac897ec2b30d1b056953a64f1c61347c6904309d96826688a48b850"
   },
   "55252383127059": {
     "title": "Engagement Website - Soft Launch",
@@ -9368,5 +9368,15 @@
     "title": "FAQ: How do I access Disclosure Studio once logged into ClearGov?",
     "filename": "FAQ How do I access Disclosure Studio once logged into ClearGov.docx",
     "content_hash": "32d547c86ab0ab2e78c3ca56003338a26a46fdc07bea0fa76b60e36993804930"
+  },
+  "55296917614227": {
+    "title": "FAQ: What if I select the wrong option when assigning dimensions to my unmapped accounts?",
+    "filename": "FAQ What if I select the wrong option when assigning dimensions to my unmapped accounts.docx",
+    "content_hash": "fd2bc57f7f26470bceca4b464b26c75e38fc36485d17675ee2eb55e927b8967c"
+  },
+  "55301312152083": {
+    "title": "Add and Edit Text in a Text Block in Disclosure Studio",
+    "filename": "Add and Edit Text in a Text Block in Disclosure Studio.docx",
+    "content_hash": "feb3e013c131c1d7f5d279abd6f8fd5a18a6919846fdabae9d487b81a865c18e"
   }
 }
