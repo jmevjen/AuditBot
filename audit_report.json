@@ -1,41 +1,574 @@
 [
   {
+    "feature_name": "Personnel Budgeting",
+    "feature_flagged": false,
+    "findings": [
+      {
+        "article_id": "48152179635219",
+        "article_title": "Resource: Personnel Budgeting - Prepare for Your First Personnel Budget in ClearGov",
+        "recommended_action": "no_change",
+        "reasoning": "The feature is designated as Internal Only with no specific public functionality changes described. Internal-only items should not trigger updates to customer-facing documentation.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "48280060006035",
+        "article_title": "Resource: Personnel Budgeting - Prepare for Your First Personnel Budget in ClearGov",
+        "recommended_action": "no_change",
+        "reasoning": "The feature is designated as Internal Only with no specific public functionality changes described. Internal-only items should not trigger updates to customer-facing documentation.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "4407508373651",
+        "article_title": "Personnel Budgeting - Create and Manage a Personnel Budget",
+        "recommended_action": "no_change",
+        "reasoning": "The feature is marked as Internal Only and provides no customer-facing details or modifications to existing workflows. Therefore, no edits are required for this article.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "48246466066963",
+        "article_title": "Resource: Personnel Budgeting - Data Flow and Data Connection Points",
+        "recommended_action": "no_change",
+        "reasoning": "The release note entry is marked Internal Only and contains no external description or functionality change requiring updates to client-facing documentation.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "48248296985619",
+        "article_title": "Resource: Personnel Budgeting - Data Flow and Data Connection Points",
+        "recommended_action": "no_change",
+        "reasoning": "The release note entry is marked Internal Only and contains no external description or functionality change requiring updates to client-facing documentation.",
+        "suggested_edit": null
+      }
+    ]
+  },
+  {
     "feature_name": "Default Additional Pay & Benefits for Vacant Positions",
     "feature_flagged": false,
     "findings": [
       {
-        "article_id": "4407527184147",
-        "article_title": "Personnel Budgeting - Add Vacant Positions",
-        "recommended_action": "update",
-        "reasoning": "The article currently states that vacancies automatically 'inherit the maximum possible associated benefits and additional pay.' With the new feature, new vacancies inherit the configured Default Additional Pay & Benefits (Maximum, Minimum, or a Specific plan/option) defined in Budget Settings.",
-        "suggested_edit": "Update the sentence about vacancy inheritance to reflect that vacancies inherit additional pay and benefits according to the Default Additional Pay & Benefits settings configured under Settings > Vacant Positions (which default to Maximum if unchanged)."
-      },
-      {
         "article_id": "45410833995923",
         "article_title": "FAQ: How are wages and compensation calculated for Vacant Positions?",
-        "recommended_action": "update",
-        "reasoning": "The FAQ explains that the system always adds the maximum value for additional pay and benefits because specific options cannot be known. The new feature allows Editors to set defaults per additional pay and benefit item (Maximum, Minimum, or Specific option/plan) in Settings > Vacant Positions.",
-        "suggested_edit": "Update the section on additional pay and benefits calculation to note that calculations for new vacancies are based on the budget's Default Additional Pay & Benefits settings (Maximum, Minimum, or Specific option/plan) rather than always assuming the maximum."
+        "recommended_action": "no_change",
+        "reasoning": "The article already accurately describes how additional pay and benefits default settings work (Settings > Vacant Positions, Maximum, Minimum, and Specific choices) and how values are applied to vacant positions upon creation.",
+        "suggested_edit": null
       },
       {
         "article_id": "46466092719379",
         "article_title": "FAQ: How are wages and compensation calculated for Vacant Positions?",
-        "recommended_action": "update",
-        "reasoning": "This duplicate FAQ article states that the system always assumes maximum additional pay and benefits for vacancies. With the new release, defaults can be configured to Maximum, Minimum, or Specific options.",
-        "suggested_edit": "Update the additional pay and benefits explanation to reflect that values depend on the Default Additional Pay & Benefits settings configured in Personnel Budgeting Settings."
+        "recommended_action": "no_change",
+        "reasoning": "The article already includes comprehensive coverage of the Default Additional Pay & Benefits settings and calculation behavior.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "4407527184147",
+        "article_title": "Personnel Budgeting - Add Vacant Positions",
+        "recommended_action": "no_change",
+        "reasoning": "The article already includes complete procedural steps for configuring Default Additional Pay & Benefits under Settings > Vacant Positions, including details on cloning and year-to-year roll forward.",
+        "suggested_edit": null
       },
       {
         "article_id": "46067616627347",
         "article_title": "Personnel Budgeting - Manage Existing Vacancies",
         "recommended_action": "no_change",
-        "reasoning": "This article covers managing existing vacancies. The release notes explicitly specify that the new default settings do not alter existing vacant positions.",
+        "reasoning": "The feature only applies to new vacancies when created and does not alter existing vacant positions or the workflow for managing existing vacancies.",
         "suggested_edit": null
       },
       {
         "article_id": "46067683615891",
         "article_title": "Personnel Budgeting - Navigate the Vacancy Details Page",
         "recommended_action": "no_change",
-        "reasoning": "This article covers navigating and managing fields on individual vacancy detail pages, which remains unchanged by the introduction of budget-level vacancy creation defaults.",
+        "reasoning": "This article covers navigation and fields within individual Vacancy Details pages, which are unaffected by the budget-level default configuration settings.",
+        "suggested_edit": null
+      }
+    ]
+  },
+  {
+    "feature_name": "Dashboard & Report Permissions",
+    "feature_flagged": false,
+    "findings": [
+      {
+        "article_id": "46056130870675",
+        "article_title": "Operational Budgeting - Contributor Permissions",
+        "recommended_action": "update",
+        "reasoning": "The article already lists the Dashboard and Reports permissions, but it should be updated to clarify that turning these permissions off blocks direct URL/link access (not just hiding the tab) and that these permissions are enabled by default across individual user settings, bulk edits, and the invite flow.",
+        "suggested_edit": "Update the descriptions for 'Dashboard' and 'Reports' to specify that disabling the permission blocks access to the Dashboard and Reports (including direct link access) and defaults to on."
+      },
+      {
+        "article_id": "40773414054419",
+        "article_title": "April 29, 2025: All Funds Budgeting",
+        "recommended_action": "no_change",
+        "reasoning": "This is a historical release note entry for past updates and does not need to be modified for this new feature release.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "43757214986643",
+        "article_title": "Document Building - Collaborator Permissions",
+        "recommended_action": "no_change",
+        "reasoning": "This article pertains to the Document Building module, whereas the release feature applies specifically to Operational Budgeting.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "43757214993427",
+        "article_title": "Document Building - Collaborator Permissions",
+        "recommended_action": "no_change",
+        "reasoning": "This article pertains to the Document Building module, whereas the release feature applies specifically to Operational Budgeting.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "43757227243027",
+        "article_title": "Document Building - Collaborator Permissions",
+        "recommended_action": "no_change",
+        "reasoning": "This article pertains to the Document Building module, whereas the release feature applies specifically to Operational Budgeting.",
+        "suggested_edit": null
+      }
+    ]
+  },
+  {
+    "feature_name": "Overwriting Saved Versions",
+    "feature_flagged": false,
+    "findings": [
+      {
+        "article_id": "38096387236499",
+        "article_title": "Operational Budgeting - Save a Version of the Budget in the Worksheet",
+        "recommended_action": "update",
+        "reasoning": "The article details the step-by-step process of saving a version in the Worksheet. With the release of this feature, 'Save Version' provides two options in a dropdown: 'Save a New Version' and 'Replace an Existing Version'. The article needs to be updated to document both options and describe the workflow for replacing/overwriting an existing saved version.",
+        "suggested_edit": "Update the 'Save a Version' section to explain the two dropdown choices: 1) 'Save a New Version' (to create a new version name and column as before) and 2) 'Replace an Existing Version' (which opens the 'Replace an Existing Budget Version' modal defaulting to the most recently saved version, allowing users to overwrite existing values without adding a new column/version)."
+      },
+      {
+        "article_id": "47136323598867",
+        "article_title": "Operational Budgeting - Understand Versions within an Operational Budget",
+        "recommended_action": "no_change",
+        "reasoning": "This article provides a conceptual overview of what versions are and the types of versions available in the Worksheet. It does not go into step-by-step instructions for saving or overwriting versions, and the conceptual descriptions remain accurate.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "42427184010771",
+        "article_title": "Statements - Update Dynamic Figures",
+        "recommended_action": "no_change",
+        "reasoning": "This article applies to the Statements module and dynamic figure versions, which is unaffected by the Operational Budgeting version overwriting feature.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "45164215371283",
+        "article_title": "Statements - Update Dynamic Figures",
+        "recommended_action": "no_change",
+        "reasoning": "This article is for the Statements module and is not impacted by changes to Operational Budgeting version saving.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "48758892885907",
+        "article_title": "FAQ: I imported itemizations in an Open Request Round, can I save a version?",
+        "recommended_action": "no_change",
+        "reasoning": "This FAQ explains the behavior of imported itemizations and closing request rounds. The overarching guidance remains valid without requiring updates.",
+        "suggested_edit": null
+      }
+    ]
+  },
+  {
+    "feature_name": "Monthly Budgeting Improvements",
+    "feature_flagged": false,
+    "findings": [
+      {
+        "article_id": "54749944026003",
+        "article_title": "Operational Budgeting - Monthly Budgeting",
+        "recommended_action": "no_change",
+        "reasoning": "This feature is marked as Internal Only. Per instructions, internal-only features should not trigger client-facing knowledge base edits unless internal process documentation is explicitly affected.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "54758864878099",
+        "article_title": "Operational Budgeting - Edit Annual Shaping Settings",
+        "recommended_action": "no_change",
+        "reasoning": "This feature is marked as Internal Only and does not require updates to client-facing documentation.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "34878200437651",
+        "article_title": "October 29, 2024: All Funds Budgeting",
+        "recommended_action": "no_change",
+        "reasoning": "This is a historical release note article from October 2024 and does not require updates.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "40773414054419",
+        "article_title": "April 29, 2025: All Funds Budgeting",
+        "recommended_action": "no_change",
+        "reasoning": "This is a historical release note article from April 2025 and does not require updates.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "9707585974419",
+        "article_title": "September 20, 2022",
+        "recommended_action": "no_change",
+        "reasoning": "This is a historical release note article from September 2022 and does not require updates.",
+        "suggested_edit": null
+      }
+    ]
+  },
+  {
+    "feature_name": "Automated MDFM Table Import into ACFR Report Sections (ENG-23834)",
+    "feature_flagged": false,
+    "findings": [
+      {
+        "article_id": "52849953579283",
+        "article_title": "Video - Disclosure Studio - Import Automated Reports",
+        "recommended_action": "no_change",
+        "reasoning": "This video landing page links to guides on pulling MDFM financial data into report statements and does not provide detailed manual step-by-step procedures that conflict with the new automatic import feature.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "49385812387603",
+        "article_title": "Disclosure Studio - Create an MDFM Import",
+        "recommended_action": "update",
+        "reasoning": "This article outlines the manual step-by-step workflow for inserting MDFM tables into ACFR reports one by one. With the release of automated table import into matching ACFR sections, this guide should be updated to explain the automatic import capability and clarify when manual table insertion is still required.",
+        "suggested_edit": "Add a note or dedicated section explaining that configured MDFM tables now automatically populate into their corresponding ACFR report sections, and retain the manual steps as an alternative method for custom placements."
+      },
+      {
+        "article_id": "50621917390099",
+        "article_title": "Disclosure Studio - Format Automated Tables",
+        "recommended_action": "no_change",
+        "reasoning": "This article covers formatting imported statement tables (headers, footers, row suppression, number formats), which remains unaffected by how tables are imported into sections.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "49385706734611",
+        "article_title": "Checklist: MDFM - Prepare Financial Statements for an ACFR Report",
+        "recommended_action": "no_change",
+        "reasoning": "This checklist focuses on trial balance data prep, fund statements, cash flows, and government-wide mapping within MDFM prior to reporting, and does not instruct on the section import step.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "50712417082259",
+        "article_title": "Checklist: MDFM - Prepare Financial Statements for an ACFR Report",
+        "recommended_action": "no_change",
+        "reasoning": "This checklist focuses on data preparation and statement mapping in MDFM, which is not modified by the automatic section import enhancement.",
+        "suggested_edit": null
+      }
+    ]
+  },
+  {
+    "feature_name": "Bulk Workflow Assignment (ENG-24364)",
+    "feature_flagged": false,
+    "findings": [
+      {
+        "article_id": "49705226495379",
+        "article_title": "Disclosure Studio - Apply a Workflow",
+        "recommended_action": "update",
+        "reasoning": "The article currently describes applying a workflow template to a single section at a time via the table of contents. It should be updated to describe how users can select multiple sections and apply workflow assignments to all of them at once in Disclosure Studio.",
+        "suggested_edit": "Add instructions explaining how to multi-select sections in the table of contents to apply a workflow template across multiple sections simultaneously."
+      },
+      {
+        "article_id": "52750499482131",
+        "article_title": "Disclosure Studio - Workflow Dashboard",
+        "recommended_action": "no_change",
+        "reasoning": "This article covers monitoring workflow progress and updating workflow steps across a report via the Workflow Dashboard, which is separate from the section-level bulk workflow assignment capability.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "49386489684243",
+        "article_title": "Disclosure Studio - Create a Workflow",
+        "recommended_action": "no_change",
+        "reasoning": "This article focuses on configuring and creating workflow templates in Settings, not applying them to sections in reports.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "53440899045139",
+        "article_title": "How to Change the Workflow Status for an Entire Report",
+        "recommended_action": "no_change",
+        "reasoning": "This article covers updating workflow status across an entire report in the general platform rather than bulk assigning workflows to selected sections within Disclosure Studio.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "51215092932499",
+        "article_title": "Video: Disclosure Studio - Managing Sections",
+        "recommended_action": "no_change",
+        "reasoning": "This video covers reordering pages and managing section order, which is unrelated to assigning workflows.",
+        "suggested_edit": null
+      }
+    ]
+  },
+  {
+    "feature_name": "Footnotes in Manual Tables (ENG-26093)",
+    "feature_flagged": false,
+    "findings": [
+      {
+        "article_id": "49386372216211",
+        "article_title": "Disclosure Studio - Create and Format a Manual Table",
+        "recommended_action": "update",
+        "reasoning": "This guide covers creating and formatting manual tables in Disclosure Studio. It should be updated to document that footnotes can now be added directly to cells in manual tables and will carry through to generated PDFs.",
+        "suggested_edit": "Add instructions under table formatting explaining how to insert footnote references directly into manual table cells and confirming that they will render properly formatted in the exported PDF."
+      },
+      {
+        "article_id": "45895349154707",
+        "article_title": "FAQ: How can I add footnotes to a Spreadsheet in my document?",
+        "recommended_action": "update",
+        "reasoning": "This FAQ article outlines a multi-block workaround using a text block below a spreadsheet block to simulate footnotes. With native footnote support in manual tables, this FAQ should be updated to instruct users on adding footnotes directly into spreadsheet/manual table cells.",
+        "suggested_edit": "Update the answer to explain that footnotes are now natively supported in manual tables/spreadsheets and can be inserted directly into table cells, rendering automatically in the generated PDF without needing a separate text block workaround."
+      },
+      {
+        "article_id": "45895349200659",
+        "article_title": "FAQ: How can I add footnotes to a Spreadsheet in my document?",
+        "recommended_action": "update",
+        "reasoning": "This FAQ describes the previous workaround of using a separate text block below a spreadsheet. It should be updated to describe native footnote support in manual tables.",
+        "suggested_edit": "Update instructions to show how to insert footnote references directly into table cells rather than using a multi-row content block workaround."
+      },
+      {
+        "article_id": "45895390108435",
+        "article_title": "FAQ: How can I add footnotes to a Spreadsheet in my document?",
+        "recommended_action": "update",
+        "reasoning": "This FAQ describes the previous workaround of using a separate text block below a spreadsheet. It should be updated to describe native footnote support in manual tables.",
+        "suggested_edit": "Update instructions to show how to insert footnote references directly into table cells rather than using a multi-row content block workaround."
+      },
+      {
+        "article_id": "45895400492051",
+        "article_title": "FAQ: How can I add footnotes to a Spreadsheet in my document?",
+        "recommended_action": "update",
+        "reasoning": "This FAQ describes the previous workaround of using a separate text block below a spreadsheet. It should be updated to describe native footnote support in manual tables.",
+        "suggested_edit": "Update instructions to show how to insert footnote references directly into table cells rather than using a multi-row content block workaround."
+      }
+    ]
+  },
+  {
+    "feature_name": "\"Start on New Page\" Block Property (ENG-27457)",
+    "feature_flagged": false,
+    "findings": [
+      {
+        "article_id": "46036227400851",
+        "article_title": "Document Building - Add New Content Blocks",
+        "recommended_action": "update",
+        "reasoning": "The article details adding content blocks and managing block pagination options. It should be updated to describe the dedicated Page Break block available when adding blocks, as well as the 'Start On New Page' toggle property for section content and blocks.",
+        "suggested_edit": "Update the block selection section to include the 'Page Break' block type. Under block options/properties, add details for enabling the 'Start On New Page' toggle so that blocks reliably start on a new page in generated documents."
+      },
+      {
+        "article_id": "46036227440787",
+        "article_title": "Document Building - Add New Content Blocks",
+        "recommended_action": "update",
+        "reasoning": "The article details adding content blocks and managing block pagination options. It should be updated to describe the dedicated Page Break block available when adding blocks, as well as the 'Start On New Page' toggle property for section content and blocks.",
+        "suggested_edit": "Update the block selection section to include the 'Page Break' block type. Under block options/properties, add details for enabling the 'Start On New Page' toggle so that blocks reliably start on a new page in generated documents."
+      },
+      {
+        "article_id": "46036234611347",
+        "article_title": "Document Building - Add New Content Blocks",
+        "recommended_action": "update",
+        "reasoning": "The article details adding content blocks and managing block pagination options. It should be updated to describe the dedicated Page Break block available when adding blocks, as well as the 'Start On New Page' toggle property for section content and blocks.",
+        "suggested_edit": "Update the block selection section to include the 'Page Break' block type. Under block options/properties, add details for enabling the 'Start On New Page' toggle so that blocks reliably start on a new page in generated documents."
+      },
+      {
+        "article_id": "46036240872211",
+        "article_title": "Document Building - Add New Content Blocks",
+        "recommended_action": "update",
+        "reasoning": "The article details adding content blocks and managing block pagination options. It should be updated to describe the dedicated Page Break block available when adding blocks, as well as the 'Start On New Page' toggle property for section content and blocks.",
+        "suggested_edit": "Update the block selection section to include the 'Page Break' block type. Under block options/properties, add details for enabling the 'Start On New Page' toggle so that blocks reliably start on a new page in generated documents."
+      },
+      {
+        "article_id": "45256938422547",
+        "article_title": "FAQ: There is a lot of white space in my document. How do I decrease the white space?",
+        "recommended_action": "no_change",
+        "reasoning": "This FAQ specifically addresses decreasing white space by adjusting block spacing (padding) above and below blocks. It is not impacted by the addition of the 'Start on New Page' toggle or the Page Break block.",
+        "suggested_edit": null
+      }
+    ]
+  },
+  {
+    "feature_name": "Custom Cell Formats Dialog with Saved Formats (ENG-14595)",
+    "feature_flagged": false,
+    "findings": [
+      {
+        "article_id": "54120269084179",
+        "article_title": "August 4, 2026",
+        "recommended_action": "no_change",
+        "reasoning": "This is a historical release notes article covering other specific product updates. It does not require changes for this feature.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "49386372216211",
+        "article_title": "Disclosure Studio - Create and Format a Manual Table",
+        "recommended_action": "update",
+        "reasoning": "This article provides instructions for creating and formatting manual tables in Disclosure Studio. It should be updated to document the new custom cell formats dialog, including how to define custom format types, reuse previously used custom formats, and use the Clear Format action.",
+        "suggested_edit": "Add a new section under table formatting detailing how to use the Cell Format dialog: 1) Select target cell(s) and open the formatting dialog, 2) Choose the Custom category to enter a custom format string (e.g., $ #,##0;-$ #,##0;-), 3) Select previously used custom formats from the 'Previously Used Custom Formats' section to reapply with one click, and 4) Use the 'Clear Format' option to reset cells back to default."
+      },
+      {
+        "article_id": "50998144847507",
+        "article_title": "FAQ: How do I format my tables and spreadsheets in Disclosure studio?",
+        "recommended_action": "update",
+        "reasoning": "This FAQ answers general table and cell formatting questions in Disclosure Studio. It should be updated to mention the new custom cell formatting capabilities alongside existing formatting tools.",
+        "suggested_edit": "Add a section or tip explaining how to apply custom cell formatting to manual tables using the cell format dialog, including how to access previously used custom formats and how to use Clear Format to reset cell formatting."
+      },
+      {
+        "article_id": "51084092528787",
+        "article_title": "Digital Budget Book - Edit Global Table Configurations",
+        "recommended_action": "no_change",
+        "reasoning": "This article pertains specifically to Digital Budget Book table configurations and is not affected by the Disclosure Studio manual table custom cell format update.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "45225223754771",
+        "article_title": "October 1, 2025",
+        "recommended_action": "no_change",
+        "reasoning": "This is a historical release notes entry covering spreadsheet table centering and is unrelated to this Disclosure Studio custom format feature.",
+        "suggested_edit": null
+      }
+    ]
+  },
+  {
+    "feature_name": "Copy & Paste Dimension Groups with Full Child Structure (MDFM)",
+    "feature_flagged": false,
+    "findings": [
+      {
+        "article_id": "52346788809235",
+        "article_title": "Gravity - MDFM Overview & Configuration",
+        "recommended_action": "update",
+        "reasoning": "The article explains how to manage Dimensions and add line items in MDFM Administration. It should be updated to include the new Copy and Paste capability for dimension groups and line items, allowing users to duplicate full nested hierarchies rather than manually recreating each line item.",
+        "suggested_edit": "In the Administration > Dimensions subsection, add instructions for duplicating dimension groups: users can right-click a group or line item and select Copy, then Paste to duplicate the group as a sibling with its full child structure, preserving hierarchy and item order while automatically generating unique codes."
+      },
+      {
+        "article_id": "32080006590355",
+        "article_title": "August 6, 2024: All Funds Budgeting",
+        "recommended_action": "no_change",
+        "reasoning": "This is a historical release note covering personnel imports and Detailed Report column options in All Funds Budgeting, which is unrelated to MDFM dimension copy/paste functionality.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "51880983767699",
+        "article_title": "Spring Release: May 20, 2026",
+        "recommended_action": "no_change",
+        "reasoning": "This is a historical release note covering Strategic Planning, Digital Budget Book, and Personnel Budgeting enhancements. It does not cover MDFM dimension management.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "54579810280467",
+        "article_title": "August 18, 2026",
+        "recommended_action": "no_change",
+        "reasoning": "This is a historical release note covering Operational Budgeting comments and Digital Budget Book chart settings, unrelated to MDFM dimension hierarchies.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "38639392354963",
+        "article_title": "February 18, 2025",
+        "recommended_action": "no_change",
+        "reasoning": "This is a historical release note covering Capital Budgeting archive requests, ClearPlans sharing options, and Digital Financial Reporting, unrelated to MDFM dimension group copying.",
+        "suggested_edit": null
+      }
+    ]
+  },
+  {
+    "feature_name": "Delete Unused Metrics from Dataset Admin (Internal) (ENG-31009)",
+    "feature_flagged": false,
+    "findings": [
+      {
+        "article_id": "29788745105939",
+        "article_title": "May 28, 2024",
+        "recommended_action": "no_change",
+        "reasoning": "This is a historical release note. Additionally, the feature is internal-only and applies to Dataset Admin, so no client-facing KB updates are required.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "38227896250643",
+        "article_title": "February 4, 2025",
+        "recommended_action": "no_change",
+        "reasoning": "This is a historical release note covering unrelated features. Furthermore, this internal-only feature does not warrant changes to client-facing documentation.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "19574469287955",
+        "article_title": "August 15, 2023",
+        "recommended_action": "no_change",
+        "reasoning": "This is a historical release note covering unrelated ClearForms and Personnel Budgeting updates. No updates are required.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "19653671305747",
+        "article_title": "Getting to Know the Metrics Dashboard",
+        "recommended_action": "no_change",
+        "reasoning": "This article discusses the ClearForms metrics dashboard for customer admins, which is unrelated to the internal Dataset Admin metric deletion capability.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "46093428589331",
+        "article_title": "Charts - Take Action on Charts",
+        "recommended_action": "no_change",
+        "reasoning": "This article covers chart management and actions in the client-facing Charts module, which is unrelated to internal Dataset Admin metrics.",
+        "suggested_edit": null
+      }
+    ]
+  },
+  {
+    "feature_name": "MDFM Admin Permissions \u2014 Internal vs External Views (Data Sets & Danger Zone)   (ENG-29242, ENG-29239)",
+    "feature_flagged": false,
+    "findings": [
+      {
+        "article_id": "52346955705619",
+        "article_title": "Gravity - Application Level Permission Descriptions",
+        "recommended_action": "no_change",
+        "reasoning": "This feature is internal only, separating internal and external visibility for sensitive Data Sets and Danger Zone admin operations in MDFM. It does not alter customer-facing permission descriptions or workflows.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "52346858043155",
+        "article_title": "Gravity - User Permission Management",
+        "recommended_action": "no_change",
+        "reasoning": "This feature is internal only and does not affect customer-facing user permission management procedures.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "52752026118291",
+        "article_title": "Video - Gravity - Admin Permissions",
+        "recommended_action": "no_change",
+        "reasoning": "This video hub article covers general administrative permissions. Since this feature is internal only, no customer-facing updates are required.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "50843503291411",
+        "article_title": "Navigate User Management and User Permissions in Disclosure Studio",
+        "recommended_action": "no_change",
+        "reasoning": "This feature is an internal-only change for MDFM Data Sets and Danger Zone views and does not affect Disclosure Studio customer documentation.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "52686269877779",
+        "article_title": "Video - Gravity - MDFM Report Items",
+        "recommended_action": "no_change",
+        "reasoning": "This video article focuses on MDFM report items and line items, which is unrelated to this internal-only administrative permissions update.",
+        "suggested_edit": null
+      }
+    ]
+  },
+  {
+    "feature_name": "AI Chatbot Analytics Release & Enhancements",
+    "feature_flagged": false,
+    "findings": [
+      {
+        "article_id": "55251932794131",
+        "article_title": "Financial Engagement - AI Chatbot",
+        "recommended_action": "update",
+        "reasoning": "This article covers the Financial Engagement AI Chatbot and needs to be updated with the enhanced model capabilities (improved handling of charts and tables, faster response times, and better contextual answers) as well as the new chatbot analytics reporting that lets client admins review the specific questions residents are asking.",
+        "suggested_edit": "Update the description of the AI Chatbot capabilities to mention its improved ability to interpret charts and tables accurately within uploaded PDFs. Add or expand the 'Review Chat Bot Activity' section to detail the new chatbot analytics report, explaining how administrators can view resident questions and use those insights to create updates or FAQs."
+      },
+      {
+        "article_id": "49256909312659",
+        "article_title": "Document Building - Enable Document Chat",
+        "recommended_action": "no_change",
+        "reasoning": "This article applies to Document Building / Document Chat rather than the Financial Engagement module AI Chatbot.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "50082907196563",
+        "article_title": "Document Building - Enable Document Chat",
+        "recommended_action": "no_change",
+        "reasoning": "This article applies to Document Building rather than the Financial Engagement AI Chatbot feature.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "50082955934867",
+        "article_title": "Document Building - Enable Document Chat",
+        "recommended_action": "no_change",
+        "reasoning": "This article applies to Document Building rather than the Financial Engagement AI Chatbot feature.",
+        "suggested_edit": null
+      },
+      {
+        "article_id": "49230119414035",
+        "article_title": "Winter Release: February 18, 2026",
+        "recommended_action": "no_change",
+        "reasoning": "This is a past release notes summary article and should not be modified for subsequent feature updates.",
         "suggested_edit": null
       }
     ]

@@ -1,11 +1,23 @@
 [
   {
+    "feature_name": "Personnel Budgeting",
+    "module": "Personnel Budgeting",
+    "change_type": "New Feature",
+    "audience": "Internal Only",
+    "impact_tier": "",
+    "description": "",
+    "pain_points_solved": [],
+    "benefits": [],
+    "external_description": null,
+    "feature_flagged": false
+  },
+  {
     "feature_name": "Default Additional Pay & Benefits for Vacant Positions",
     "module": "Personnel Budgeting",
     "change_type": "New Feature",
     "audience": "External - Share with Clients",
     "impact_tier": "Pebble (Tier 4)",
-    "description": "When creating new Vacant Positions item in your Personnel Budget, you can have a setting for their Default Additional Pay & Benefits.. The setting lists every additional pay and every benefit configured in the budget, grouped by type. For each one, the Editor picks how a new vacant position inherits its value: Maximum, Minimum, or a Specific option or plan. Every item defaults to Maximum, so a budget where nothing is changed behaves exactly as it does today. The default applies to vacancies added one at a time and to vacancies added by bulk upload. It does not change vacant positions that already exist. Defaults carry forward into the next budget year and are copied when a budget is cloned. If a Specific option does not exist in the new year, that item falls back to Maximum.",
+    "description": "When creating new Vacant Positions item in your Personnel Budget, you can have a setting for their Default Additional Pay & Benefits. The setting lists every additional pay and every benefit configured in the budget, grouped by type. For each one, the Editor picks how a new vacant position inherits its value: Maximum, Minimum, or a Specific option or plan. Every item defaults to Maximum, so a budget where nothing is changed behaves exactly as it does today. The default applies to vacancies added one at a time and to vacancies added by bulk upload. It does not change vacant positions that already exist. Defaults carry forward into the next budget year and are copied when a budget is cloned. If a Specific option does not exist in the new year, that item falls back to Maximum.",
     "pain_points_solved": [
       "A new vacant position always assumes the maximum value of every additional pay and benefit available to that job, with no way to change it. Budgets with several pay options or benefit plans overstate the cost of every vacancy and Editors had to correct each vacant position by hand."
     ],
@@ -14,7 +26,214 @@
       "Removes manual correction of additional pay and benefit values on every new vacancy.",
       "The choice is made once per budget and carries forward year to year."
     ],
-    "external_description": "You can now set which additional pay and benefit values a new vacant position inherits. For each additional pay and each benefit, choose Maximum, Minimum, or a specific option or plan. New vacant positions use your choice instead of always assuming the maximum, whether you add them one at a time or by bulk upload.    Steps to Enable/Use the Feature: 1. Open your Personnel Budget and go to Settings. 2. Select Vacant Positions. 3. Open Default Additional Pay & Benefits. 4. For each additional pay and benefit in the list, choose Maximum, Minimum, or Specific and pick the option or plan. 5. Save. New vacant positions you create from this point inherit the values you set.",
+    "external_description": "Personnel Budgeting now gives you more control over how additional pay and benefits are calculated for new vacant positions. Previously, new vacancies automatically used the maximum value available for each additional pay and benefit, which could overstate projected personnel costs and require manual adjustments. With this update, you can set default values for each additional pay and benefit using the maximum, minimum, or a specific option or plan. These defaults apply automatically to new vacancies created individually or through bulk upload, helping produce more realistic vacancy costs from the start and reducing manual adjustments.   Steps to Enable/Use the Feature: To set default additional pay and benefit values for new vacant positions: Open your Personnel Budget and navigate to \u201cSettings.\u201d Select \u201cVacant Positions,\u201d then open \u201cDefault Additional Pay & Benefits.\u201d For each additional pay and benefit, select \u201cMaximum,\u201d \u201cMinimum,\u201d or \u201cSpecific.\u201d If you select \u201cSpecific,\u201d choose the applicable option or plan. Save your changes. The selected defaults will automatically apply to new vacant positions created going forward.",
+    "feature_flagged": false
+  },
+  {
+    "feature_name": "Dashboard & Report Permissions",
+    "module": "Operational Budgeting",
+    "change_type": "Update to Existing Feature",
+    "audience": "External - Share with Clients",
+    "impact_tier": "Pebble (Tier 4)",
+    "description": "Two new per-user permissions in the Contributor and Reviewer permission set: Dashboard and Reports. They sit alongside the existing toggles (Comments, Notes, Attachments, Fund Balance Details, and the rest). Both are available everywhere the other collaborator permissions are set: the add/invite flow, the individual user row in Assigned Collaborators, and bulk Edit Permissions. Both default to on, so existing Contributors and Reviewers keep the access they have today. Access is blocked, not just hidden. With a permission off, the tab is not shown and the user cannot reach the Dashboard or a report by direct link.",
+    "pain_points_solved": [
+      "Any Contributor or Reviewer with access to a budget could open the Dashboard and see information that may not be relevant to them.",
+      "Any Contributor or Reviewer could open the Reports tab and run reports, exposing output that needs explanation from the Finance team.",
+      "Editors had no way to limit either one; the only control was to not invite the person into the budget at all."
+    ],
+    "benefits": [
+      "Editors can invite department contributors into a budget without worrying about information that may not be relevant for them to see."
+    ],
+    "external_description": "Editors now have greater control over what Contributors and Reviewers can access within an Operational Budget. Previously, anyone invited to a budget as a Contributor or Reviewer could access the Dashboard and Reports, even when that information wasn\u2019t relevant to their role. New \u201cDashboard\u201d and \u201cReports\u201d permissions allow Editors to manage access for each collaborator individually or for multiple collaborators at once. Both permissions are enabled by default, so existing collaborators maintain their current access unless their permissions are changed.    \ud83d\udca1Steps to Enable/Use the Feature:  To manage Dashboard and Reports access: Open your budget and navigate to \u201cAssigned Collaborators.\u201d Select an individual collaborator to update their permissions, or select multiple collaborators and choose \u201cEdit Permissions\u201d to make changes in bulk. The toggles are also on the add/invite screen. Turn \u201cDashboard\u201d and \u201cReports\u201d on or off as needed. Save your changes. (Note that turning Dashboard off also turns off \u201cSee Fund Balance Details\u201d for that user.)  ![][image2]",
+    "feature_flagged": false
+  },
+  {
+    "feature_name": "Overwriting Saved Versions",
+    "module": "Operational Budgeting",
+    "change_type": "New Feature",
+    "audience": "External - Share with Clients",
+    "impact_tier": "Pebble (Tier 4)",
+    "description": "The Save button becomes Save Version, a dropdown with two options: Save a New Version, which keeps the current behavior, and Replace an Existing Version. Replace an Existing Version opens a modal to pick which saved version to overwrite. The most recently saved version is selected by default. Overwriting publishes the new values against the existing version instead of adding another one.",
+    "pain_points_solved": [
+      "Users save new versions with the same name just to start the publish process and get In Progress values into other products. For large clients this stores a large amount of data that is no longer needed. Clients can delete saved versions, but often do not. Every published version is processed during OB synchronization, so the pile of unneeded versions makes the sync slower."
+    ],
+    "benefits": [
+      "Publish updated values without adding a new saved version, resulting in fewer saved versions to keep track of, particularly for large clients. Less data processed during OB synchronization, which shortens sync time over the long term."
+    ],
+    "external_description": "The updated \u201cSave Version\u201d menu gives you two options for saving your budget: \u201cSave a New Version\u201d or \u201cReplace an Existing Version.\u201d Previously, publishing updated values required creating a new saved version, even when you didn\u2019t need to keep another version. With \u201cReplace an Existing Version,\u201d you can overwrite a previously saved version with your latest values, helping keep your saved versions organized and reducing unnecessary duplicates.   \ud83d\udca1Steps to Enable/Use the Feature: To replace an existing saved version with your latest budget Select \u201cSave Version.\u201d Choose \u201cSave a New Version\u201d to keep the current behavior, or choose \u201cReplace an Existing Version.\u201d In the \u201cReplace an Existing Budget Version\u201d window, select the version you want to overwrite. The most recently saved version is selected by default. Confirm your selection. The selected version is replaced with the current values instead of creating a new version. ![][image3]",
+    "feature_flagged": false
+  },
+  {
+    "feature_name": "Monthly Budgeting Improvements",
+    "module": "Operational Budgeting",
+    "change_type": "Update to Existing Feature",
+    "audience": "Internal Only",
+    "impact_tier": "Pebble (Tier 4)",
+    "description": "The shape editor has a dollar / percent toggle, on an account and on an itemization. In percent mode each month shows its share of the annual total and the user types a percent; the untouched months rebalance to hold the total. Dragging on the shape graph moves values more gradually. Variance is renamed Difference, matching the worksheet.",
+    "pain_points_solved": [
+      "The shape editor only accepted dollar amounts. A user who thinks in percentages had to work out the dollars elsewhere first \u2014 Clallam built the percentages in Excel, applied them to their annual total, then hand-keyed all 12 dollar amounts back into ClearGov.",
+      "The shape graph reacted too strongly to dragging, making it hard to land on a value.",
+      "The monthly report always compared against another version and always showed variance, with no way to turn it off.",
+      "The report said Variance while the worksheet said Difference for the same idea."
+    ],
+    "benefits": [
+      "Monthly distributions can be entered the way finance teams already describe them, with no math outside ClearGov.",
+      "Users can tell which shape a row is using without opening the picker.",
+      "The monthly report shows just the In Progress values rather than a comparison at all times."
+    ],
+    "external_description": null,
+    "feature_flagged": false
+  },
+  {
+    "feature_name": "Automated MDFM Table Import into ACFR Report Sections (ENG-23834)",
+    "module": "MDFM / Disclosure Studio",
+    "change_type": "New Feature",
+    "audience": "External - Share with Clients",
+    "impact_tier": "Shiny Rock (Tier 2)",
+    "description": "MDFM tables can now be imported into their respective ACFR report sections automatically, instead of inserting each table into each section by hand. Part of the MDFM onboarding automation effort.",
+    "pain_points_solved": [
+      "Placing every MDFM table into the right ACFR section was a repetitive, manual, error-prone step during report setup. Once MDFM data was set up, users still had to manually connect it to the report \u2014 now the data simply appears there."
+    ],
+    "benefits": [
+      "Faster ACFR report setup and onboarding. Tables land in the correct sections consistently."
+    ],
+    "external_description": "Setting up your ACFR just got faster. Once your MDFM tables are configured, they now import into their matching ACFR report sections automatically. No more inserting each table into each section one by one.",
+    "feature_flagged": false
+  },
+  {
+    "feature_name": "Bulk Workflow Assignment (ENG-24364)",
+    "module": "Disclosure Studio (All Reports)",
+    "change_type": "Update to Existing Feature",
+    "audience": "External - Share with Clients",
+    "impact_tier": "Rock (Tier 3)",
+    "description": "Workflow assignments can now be applied to multiple sections at once instead of one section at a time. Available for all reports within Disclosure Studio.",
+    "pain_points_solved": [
+      "Assigning workflow (owners, reviewers, due dates) section-by-section across large reports was slow and repetitive."
+    ],
+    "benefits": [
+      "Large reports get workflow coverage in minutes instead of hours.",
+      "Consistent assignments across related sections."
+    ],
+    "external_description": "Assigning workflow across your report is now a bulk operation. Select multiple sections and apply workflow assignments to all of them at once, across all report types in Disclosure Studio.",
+    "feature_flagged": false
+  },
+  {
+    "feature_name": "Footnotes in Manual Tables (ENG-26093)",
+    "module": "Disclosure Studio",
+    "change_type": "Update to Existing Feature",
+    "audience": "External - Share with Clients",
+    "impact_tier": "Rock (Tier 3)",
+    "description": "Footnotes are now supported in manual (J-Spreadsheet) tables. Footnote references in table cells carry through to the generated PDF with proper formatting.",
+    "pain_points_solved": [
+      "Financial tables commonly require footnotes, but manual tables had no footnote support \u2014 users resorted to workarounds outside the table."
+    ],
+    "benefits": [
+      "Tables can carry the annotations financial statements require.",
+      "Consistent footnote formatting between tables and the rest of the document."
+    ],
+    "external_description": "Manual tables now support footnotes. Add footnote references directly to your table cells, and they carry through to your generated PDF with proper formatting, just like footnotes in the rest of your document.",
+    "feature_flagged": false
+  },
+  {
+    "feature_name": "\"Start on New Page\" Block Property (ENG-27457)",
+    "module": "Disclosure Studio",
+    "change_type": "Update to Existing Feature",
+    "audience": "External - Share with Clients",
+    "impact_tier": "Rock (Tier 3)",
+    "description": "Users can now control pagination inside a section in two ways: a \"Start On New Page\" toggle on the section content, and a new Page Break block that can be added between blocks. A Page Break is added like any other block \u2014 click the + within the section and select Page Break \u2014 and the content after it always begins on a fresh page in the generated document.",
+    "pain_points_solved": [
+      "No way to guarantee a statement or section starts on its own page \u2014 users adjusted spacing manually and re-fixed it after every content change."
+    ],
+    "benefits": [
+      "Reliable page placement for statements that must stand alone.",
+      "Less manual pagination cleanup before publishing."
+    ],
+    "external_description": "You now have two ways to control pagination in your report. Turn on the \"Start on New Page\" property for any block, and it always begins at the top of a fresh page in your generated document, no matter how surrounding content changes. Or, insert a Page Break block between any two blocks in a section to force everything after it onto a new page.",
+    "feature_flagged": false
+  },
+  {
+    "feature_name": "Custom Cell Formats Dialog with Saved Formats (ENG-14595)",
+    "module": "Disclosure Studio",
+    "change_type": "Update to Existing Feature",
+    "audience": "External - Share with Clients",
+    "impact_tier": "Rock (Tier 3)",
+    "description": "New cell format dialog in manual tables with a Custom category: define a format type (e.g., $ #,##0;-$ #,##0;-) and apply it to the selected cells. A \"Previously Used Custom Formats\" section saves every custom format you\u2019ve used, so it can be reapplied with one click. Includes a Clear Format action to reset cells back to default.",
+    "pain_points_solved": [
+      "Cell formatting was limited to built-in options, and custom formats had to be recreated every time."
+    ],
+    "benefits": [
+      "Precise control over how table values display.",
+      "Reusable saved formats keep tables consistent with less effort."
+    ],
+    "external_description": "Formatting table cells is now more powerful. A new custom formats dialog lets you define exactly how values display in manual tables, and the formats you create are saved so you can reapply them anywhere with one click. Need to start over? Clear Format resets cells back to default in one step.",
+    "feature_flagged": false
+  },
+  {
+    "feature_name": "Copy & Paste Dimension Groups with Full Child Structure (MDFM)",
+    "module": "MDFM",
+    "change_type": "Update to Existing Feature",
+    "audience": "External - Share with Clients",
+    "impact_tier": "Shiny Rock (Tier 2)",
+    "description": "New Copy / Paste actions on dimension groups and line items: duplicate a group together with all of its children and nested descendants in one action. The copy is created as a sibling under the same parent, preserving the original hierarchy and item order, with valid unique codes generated automatically. The copy is fully editable and independent of the original. Primary use case: Budget & Actual \u2014 General Fund statements, where the same nested structure (e.g., Debt service > Principal/Interest, Capital outlay, Contingency, Transfers out) is recreated per fund. Relevant to ~40-50% of clients, including most Tier 3-4 implementations. Keeps the dimension structure simple \u2014 supports statement hierarchy and indentation without introducing a 4th dimension into the MDFM model.",
+    "pain_points_solved": [
+      "Creating a new fund that follows an existing statement structure meant manually recreating every group and account in the hierarchy \u2014 repetitive, slow, and prone to missed items or inconsistent structures. The alternative (adding an extra dimension just for presentation) made models more complicated and confusing for clients."
+    ],
+    "benefits": [
+      "Saves ~2-4 hours of setup effort per applicable client \u2014 for clients and Implementation alike. Consistent structures with no missed items, and a simpler MDFM configuration that\u2019s easier to understand and maintain."
+    ],
+    "external_description": "Building fund structures in MDFM no longer means recreating every group and account by hand. Copy any dimension group, including all of its children and nested items, and paste it as a new group with the same hierarchy and ordering. Build a statement structure once, like your Budget & Actual expenditure hierarchy, and duplicate it for each fund, then rename and adjust. Unique codes are generated automatically, and the original is never touched. Steps to Enable/Use the Feature: Open your dimension in MDFM. Right-click the group (or line item) you want to duplicate and select Copy. Select Paste. The group is created as a sibling with its full child structure, unique codes, and original ordering. Rename and adjust the new group as needed.",
+    "feature_flagged": false
+  },
+  {
+    "feature_name": "Delete Unused Metrics from Dataset Admin (Internal) (ENG-31009)",
+    "module": "MDFM (Dataset Admin)",
+    "change_type": "Update to Existing Feature",
+    "audience": "Internal Only",
+    "impact_tier": "Pebble (Tier 4)",
+    "description": "Internal users can now delete unused metrics directly from Dataset Admin. Only metrics not in use can be removed, keeping datasets safe.",
+    "pain_points_solved": [
+      "Unused metrics accumulated in datasets with no self-serve way to clean them up."
+    ],
+    "benefits": [
+      "Cleaner datasets and easier administration without engineering involvement."
+    ],
+    "external_description": null,
+    "feature_flagged": false
+  },
+  {
+    "feature_name": "MDFM Admin Permissions \u2014 Internal vs External Views (Data Sets & Danger Zone)   (ENG-29242, ENG-29239)",
+    "module": "MDFM (Permissions)",
+    "change_type": "Update to Existing Feature",
+    "audience": "Internal Only",
+    "impact_tier": "Pebble (Tier 4)",
+    "description": "Data Sets and Danger Zone admin areas now distinguish between internal and external users. Sensitive admin capabilities are visible/available to internal users only.",
+    "pain_points_solved": [
+      "Admin areas exposed the same view to everyone, risking external users accessing destructive or internal-only operations."
+    ],
+    "benefits": [
+      "Safer separation between internal operations and client-facing admin. Groundwork for the broader MDFM permissions model (ENG-24359)."
+    ],
+    "external_description": null,
+    "feature_flagged": false
+  },
+  {
+    "feature_name": "AI Chatbot Analytics Release & Enhancements",
+    "module": "Financial Engagement",
+    "change_type": "Update to Existing Feature",
+    "audience": "External - Share with Clients",
+    "impact_tier": "Shiny Rock (Tier 2)",
+    "description": "Updated in-house AI chatbot (trained on client PDFs \u2014 most commonly the budget book, but works with any PDF)  New chatbot analytics reporting that gives client admins visibility into the actual questions residents are asking.",
+    "pain_points_solved": [
+      "Clients have no visibility into what residents want to know about the budget/finances, so there's no way to close the feedback loop",
+      "Standard chatbots struggle to read charts and tables accurately \u2014 a real limitation for budget-heavy PDFs",
+      "Slower response times and weaker narrative context in the prior chatbot experience"
+    ],
+    "benefits": [
+      "Client admins can see real resident questions and use them to add website content or post Updates that address recurring gaps",
+      "Faster, more accurate answers build resident trust in the tool",
+      "Improved UX should drive higher chatbot engagement"
+    ],
+    "external_description": "We've upgraded the AI chatbot on your site with a faster, smarter model that's better at reading budget documents, including charts and tables,  and gives clearer, more contextual answers to resident questions. Alongside this, you now have access to chatbot analytics: a new report showing what questions residents are actually asking. Use these insights to spot gaps in your website content and publish Updates or FAQs on the topics residents care about most.",
     "feature_flagged": false
   }
 ]
