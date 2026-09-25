@@ -5437,7 +5437,7 @@
   "46605017491859": {
     "title": "Capital Budgeting - Build a Scenario",
     "filename": "Capital Budgeting - Build a Scenario.docx",
-    "content_hash": "d2d187669f457c2d8cbeb06bdcc260bfd0ae68bd7d6f3f20b75e04fe4425ef89"
+    "content_hash": "676291dee31edeb8fc582624d0deb7e846908c05ac702e2c36b07705c3080c0b"
   },
   "46605345613843": {
     "title": "Capital Budgeting - Finalize a Scenario",
@@ -9393,5 +9393,10 @@
     "title": "Map Funds with Shared Rules in the MDFM",
     "filename": "Map Funds with Shared Rules in the MDFM.docx",
     "content_hash": "9fef5bd29008902813e742d8260aa9e1dfe0a928a80a185fade647b1f4a7afd7"
+  },
+  "55748912211219": {
+    "title": "FAQ: What do Contributor Statuses mean on the Collaborators tab?",
+    "filename": "FAQ What do Contributor Statuses mean on the Collaborators tab.docx",
+    "content_hash": "29927c6fa1ad5c59a0ca1eea79b2790707c1c69bdd8c05fbb3d654bafeb257f8"
   }
 }
