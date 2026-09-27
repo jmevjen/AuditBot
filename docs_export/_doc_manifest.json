@@ -7045,9 +7045,9 @@
     "content_hash": "38ce34bf21f571a0a604c6a32895a8404c3104769c31679afae1f26a014dfbb9"
   },
   "49386001102611": {
-    "title": "FAQ: How do I change my Report Theme in Disclosure Studio?",
-    "filename": "FAQ How do I change my Report Theme in Disclosure Studio.docx",
-    "content_hash": "78b2561feadfe1b20d6e732365e199a0de78b28179b8b18caf0f05dfc0a01624"
+    "title": "Manage the Report Theme and Brand Colors in Report Settings",
+    "filename": "Manage the Report Theme and Brand Colors in Report Settings.docx",
+    "content_hash": "88574e764684c836dc029ab2f9b8a03c0cd7e7a47e134c8158fa6d850e2a0c6c"
   },
   "49386009729171": {
     "title": "Disclosure Studio - Create and Utilize Page Variables",
@@ -7055,9 +7055,9 @@
     "content_hash": "a7ae10f1cd393a4ba9cd1e081feb6fb2dd86f811cbab7534e55c977066f9e698"
   },
   "49386060997395": {
-    "title": "Disclosure Studio - Publish your Report",
-    "filename": "Disclosure Studio - Publish your Report.docx",
-    "content_hash": "a10cca9f58ed4533593567ae4838c95d592c337685506fedf00d4017b31903f5"
+    "title": "Generate a PDF of your Report in Disclosure Studio",
+    "filename": "Generate a PDF of your Report in Disclosure Studio.docx",
+    "content_hash": "04e3df1340913e877e874a577e2dc9a1983447b1880f42b58511b4dad0defd0c"
   },
   "49386372216211": {
     "title": "Disclosure Studio - Create and Format a Manual Table",
@@ -7170,9 +7170,9 @@
     "content_hash": "d1b732b8acc37820b7a20d8eedea153fc26fd1a7b80492bf2e44a01becca21c2"
   },
   "49705226495379": {
-    "title": "Disclosure Studio - Apply a Workflow",
-    "filename": "Disclosure Studio - Apply a Workflow.docx",
-    "content_hash": "d1d207ab07246db9435db852d38891fdb4f44133643019e77dfb8445f4a27da4"
+    "title": "Apply Workflows to Report Sections",
+    "filename": "Apply Workflows to Report Sections.docx",
+    "content_hash": "b4c2d91c3968aecd68315c354d9f2ccd6919d2401cc350cdc643fe64fc47f488"
   },
   "49706040830739": {
     "title": "ClearForms - Add A Form Identifier Field",
@@ -7825,14 +7825,14 @@
     "content_hash": "fc24c50a45ff58200cd3a2491011b61d05518cd5363424946d9ea6ed1dc78810"
   },
   "52103048738195": {
-    "title": "ADA Readiness in ClearGov Products",
-    "filename": "ADA Readiness in ClearGov Products.docx",
-    "content_hash": "279897db4699ade94b522c61b9b38a2a93e5974f255e0b94a55ef768f586429e"
+    "title": "Review your Report or Budget Book for Accessibility",
+    "filename": "Review your Report or Budget Book for Accessibility.docx",
+    "content_hash": "b80a3446237b8df3f9726e5c3f78c861aa6d07da782bab6178ecce168c2e1c05"
   },
   "52103048806291": {
-    "title": "ADA Readiness in ClearGov Products",
-    "filename": "ADA Readiness in ClearGov Products.docx",
-    "content_hash": "279897db4699ade94b522c61b9b38a2a93e5974f255e0b94a55ef768f586429e"
+    "title": "Review your Report or Budget Book for Accessibility",
+    "filename": "Review your Report or Budget Book for Accessibility.docx",
+    "content_hash": "b80a3446237b8df3f9726e5c3f78c861aa6d07da782bab6178ecce168c2e1c05"
   },
   "52104457339667": {
     "title": "INTERNAL ONLY - ADA Readiness in ClearGov's Disclosure Products",
@@ -8585,9 +8585,9 @@
     "content_hash": "64837bf746d03cc5d85cb07cfee88fd0717d1dbef8859af23687f4d4f5ea95ab"
   },
   "52750499482131": {
-    "title": "Disclosure Studio - Workflow Dashboard",
-    "filename": "Disclosure Studio - Workflow Dashboard.docx",
-    "content_hash": "94d869a83f5951df52a1fe6411d89ca475e5fe989a8740112111103e3ba85d8b"
+    "title": "Navigate a Report\u2019s Workflow Dashboard",
+    "filename": "Navigate a Report\u2019s Workflow Dashboard.docx",
+    "content_hash": "0ca13ae9f67b82d02420fbf439e7e527bdb4ea4a54ade485ab5ab0cf51f396c7"
   },
   "52752017144595": {
     "title": "Video - Gravity - Workflows",
@@ -8703,11 +8703,6 @@
     "title": "Video - Gravity - O&M Roll Forward",
     "filename": "Video - Gravity - O&M Roll Forward.docx",
     "content_hash": "7d81affd7914c8be37b8d1c76be0a8f83e2bf0aaebb10ee1cf7f46996285e60d"
-  },
-  "52850311916179": {
-    "title": "Video - Disclosure Studio - Publishing your Report",
-    "filename": "Video - Disclosure Studio - Publishing your Report.docx",
-    "content_hash": "15fb01f901981386a7df88b523b4484216f9215b63f30cc82aadb9e6b4352152"
   },
   "52850331005587": {
     "title": "Video - Gravity - Utilizing Eclipse",
@@ -8975,9 +8970,9 @@
     "content_hash": "dd52fbc0bb88cc72ae6786aa985d667dc31534c8a27858eb503c765a4ef278ea"
   },
   "53440899045139": {
-    "title": "How to Change the Workflow Status for an Entire Report",
-    "filename": "How to Change the Workflow Status for an Entire Report.docx",
-    "content_hash": "4cf9f96928fe5445903245b5e9b928cc5560e12f783d6394a0e3aa17ec3a76a5"
+    "title": "Change a Workflow's Step for a Report or a Specific Report Section",
+    "filename": "Change a Workflow's Step for a Report or a Specific Report Section.docx",
+    "content_hash": "37b3e91882ed7c88b50b2ca5945f57af8e036277310d9e81de2d2938be16e5b7"
   },
   "53440907662483": {
     "title": "Disclosure Studio - Configure Rollover Rules",
@@ -9160,9 +9155,9 @@
     "content_hash": "610e5c0ffff45a82de20e8efbc4fae3de7c81ab7ee999fe6039c908c32f54edf"
   },
   "53873894859155": {
-    "title": "Disclosure Studio - Create a New Report",
-    "filename": "Disclosure Studio - Create a New Report.docx",
-    "content_hash": "dd62b720fbd7bb0840005c38cc46a1e06fc702b4242e479960be94a84b1dbc3f"
+    "title": "Create a Report in Disclosure Studio",
+    "filename": "Create a Report in Disclosure Studio.docx",
+    "content_hash": "dcca08651a1277c70558a3749c7cb15a6e559407dd25f9d88c5c146143e14d04"
   },
   "5468963015187": {
     "title": "April 12, 2022",
@@ -9408,5 +9403,20 @@
     "title": "Financial Engagement - Checkbook",
     "filename": "Financial Engagement - Checkbook.docx",
     "content_hash": "9e99ea0214152d8e7be46b6fdded30235097bb94e2448bead0061c1778d05960"
+  },
+  "55814518087059": {
+    "title": "Archive and Restore a Report in Disclosure Studio",
+    "filename": "Archive and Restore a Report in Disclosure Studio.docx",
+    "content_hash": "fb6dca02762c02a720b59562f71966b05478388f3b81dba8b48c82505c06365b"
+  },
+  "55814673331603": {
+    "title": "Manage Report (Text or Image) Variables in Report Settings",
+    "filename": "Manage Report (Text or Image) Variables in Report Settings.docx",
+    "content_hash": "2d82d52c1d382e572d2824039a19689c51749fec3b165dbf8a50ff9abaa97a47"
+  },
+  "55815298949395": {
+    "title": "Review a Report\u2019s Activity Log in Report Settings",
+    "filename": "Review a Report\u2019s Activity Log in Report Settings.docx",
+    "content_hash": "4e2f5f88c027d9b4db634d677d77b3a77aba3238736e7b4a2adc54d57966eb0d"
   }
 }
