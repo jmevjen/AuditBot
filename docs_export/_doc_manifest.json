@@ -7020,14 +7020,14 @@
     "content_hash": "0a271913c6173beff1a8b523e085a6b1fef377cccf8c1c11ac1a937967038055"
   },
   "49385743295251": {
-    "title": "Disclosure Studio - Linked Numbers",
-    "filename": "Disclosure Studio - Linked Numbers.docx",
-    "content_hash": "196ef43776952282b9398fd71840f91022a3f0ae27f128bb8e7431c410412d2b"
+    "title": "Reference a Number from an MDFM Pivot Table",
+    "filename": "Reference a Number from an MDFM Pivot Table.docx",
+    "content_hash": "5c4d021b3274e33a1f49485f237321120743f382f4cdd343dfc7186a6b7ad7c3"
   },
   "49385812387603": {
-    "title": "Disclosure Studio - Create an MDFM Import",
-    "filename": "Disclosure Studio - Create an MDFM Import.docx",
-    "content_hash": "baeda24e4a66c611ac36d8f4f96dfd57b8a470576395ecd47a435f3477e8c421"
+    "title": "Add and Manage Automated MDFM Tables in a Report",
+    "filename": "Add and Manage Automated MDFM Tables in a Report.docx",
+    "content_hash": "ad75ae4f6537de11e91b73f209dde1bdd006b1f6a4f0c1e08c04298dae463117"
   },
   "49385909554451": {
     "title": "Disclosure Studio - MDFM Tables - Create New Table Views",
@@ -7042,7 +7042,7 @@
   "49385982878611": {
     "title": "Build and Manage a Table of Contents in Disclosure Studio",
     "filename": "Build and Manage a Table of Contents in Disclosure Studio.docx",
-    "content_hash": "38ce34bf21f571a0a604c6a32895a8404c3104769c31679afae1f26a014dfbb9"
+    "content_hash": "e303818945b5ae572b3a84b8a01f8c767c014a2d35ba37fff5a4de22a9f7ecd6"
   },
   "49386001102611": {
     "title": "Manage the Report Theme and Brand Colors in Report Settings",
@@ -7050,9 +7050,9 @@
     "content_hash": "88574e764684c836dc029ab2f9b8a03c0cd7e7a47e134c8158fa6d850e2a0c6c"
   },
   "49386009729171": {
-    "title": "Disclosure Studio - Create and Utilize Page Variables",
-    "filename": "Disclosure Studio - Create and Utilize Page Variables.docx",
-    "content_hash": "a7ae10f1cd393a4ba9cd1e081feb6fb2dd86f811cbab7534e55c977066f9e698"
+    "title": "Reference a Page Number for Specific Content within Narrative Text",
+    "filename": "Reference a Page Number for Specific Content within Narrative Text.docx",
+    "content_hash": "b8f2746fe8aac22bdab539521636429f014a9e2e5bfaf23df4d322c8e93ce466"
   },
   "49386060997395": {
     "title": "Generate a PDF of your Report in Disclosure Studio",
@@ -7060,9 +7060,9 @@
     "content_hash": "04e3df1340913e877e874a577e2dc9a1983447b1880f42b58511b4dad0defd0c"
   },
   "49386372216211": {
-    "title": "Disclosure Studio - Create and Format a Manual Table",
-    "filename": "Disclosure Studio - Create and Format a Manual Table.docx",
-    "content_hash": "2e1f3a3f71ad78ce53813c1dcf34ecb828427c11e5dba390e2885f53928c2039"
+    "title": "Create and Format Manual Tables in a Report",
+    "filename": "Create and Format Manual Tables in a Report.docx",
+    "content_hash": "aa35bcdc56c26bbc3867bf8ce87fee85a678bbda04fa5ed179e60556f836e861"
   },
   "49386413947155": {
     "title": "Disclosure Studio - Navigate the MDFM",
@@ -7080,9 +7080,9 @@
     "content_hash": "b552b9f1f33e0f80358fe5762b3203df2b5691cd2039b57ac70b7a0051c01d94"
   },
   "49386507947795": {
-    "title": "Disclosure Studio - Automated Note Number Synchronization",
-    "filename": "Disclosure Studio - Automated Note Number Synchronization.docx",
-    "content_hash": "87cae3f5d23eada024ee5510b8e7aea1aa76af50f5873976e55321087eed79f2"
+    "title": "Reference Notes in Narrative Text",
+    "filename": "Reference Notes in Narrative Text.docx",
+    "content_hash": "79f3606d9fb84548acc47342544365895d71263f7344451079698a22122bf82e"
   },
   "49469219086355": {
     "title": "Test 2",
@@ -7275,14 +7275,14 @@
     "content_hash": "43588eb7fa5eae098399a153e176b0e9fe331cc071ad882687b23d037f0b9a7d"
   },
   "50621444485779": {
-    "title": "Disclosure Studio - Add and Automate Headers and Footers",
-    "filename": "Disclosure Studio - Add and Automate Headers and Footers.docx",
-    "content_hash": "de860a72497fbaf85c7d1d8fff923abcf155fef1cdd29d170840846d52fb6f94"
+    "title": "Add and Manage a Header in a Report",
+    "filename": "Add and Manage a Header in a Report.docx",
+    "content_hash": "aa4d0219e9ba879e8543bd1b5c867077c397a27f298a9c8c948597bc436c1e3e"
   },
   "50621809107091": {
-    "title": "Disclosure Studio - Change the Page Orientation for Wider Statements",
-    "filename": "Disclosure Studio - Change the Page Orientation for Wider Statements.docx",
-    "content_hash": "f54c3593c7d4286ea4ec477a4baffd8c36f10a91fc827d5b3f8d90a30ee7a07a"
+    "title": "Change a Section\u2019s Layout and Orientation in a Report",
+    "filename": "Change a Section\u2019s Layout and Orientation in a Report.docx",
+    "content_hash": "2933327fd2e3665a9c6c56d987f41457b792a41f33497f48b2fb57757db6cd76"
   },
   "50621917390099": {
     "title": "Disclosure Studio - Format Automated Tables",
@@ -7355,9 +7355,9 @@
     "content_hash": "5a4d016825b47c03f86bc05cf68195a12c5fcdf0a14a7e5b94862623739af9d0"
   },
   "50862596780435": {
-    "title": "Disclosure Studio - Calculated Variables",
-    "filename": "Disclosure Studio - Calculated Variables.docx",
-    "content_hash": "0c8ea7fbc86944c222f68f21dc13ddb58031d00d4db38219122e296216c23e4c"
+    "title": "Create Calculated Variables from Financial Data in the MDFM",
+    "filename": "Create Calculated Variables from Financial Data in the MDFM.docx",
+    "content_hash": "4e0bdc70af12aaff25a9f736ced9e34da5fa1e32abe2a6c28da9cfe9900e8e32"
   },
   "50923221303187": {
     "title": "RESOURCE: Article Review & Updates Checklist",
@@ -7365,9 +7365,9 @@
     "content_hash": "08bb89e784f1d44163e0c7d557a841de54a64ade5b264eec0fbdaab975c3bedd"
   },
   "50997037460115": {
-    "title": "FAQ: How can I break up long text in Disclosure Studio with headers and text?",
-    "filename": "FAQ How can I break up long text in Disclosure Studio with headers and text.docx",
-    "content_hash": "e23b5da231ffe1d87397733307b08e19e300fd212af54f6d18f5aab520dcc62e"
+    "title": "Break Up Content Blocks in a Report Section",
+    "filename": "Break Up Content Blocks in a Report Section.docx",
+    "content_hash": "dfc1b13f55df8d2c4fb1e8b8a0002dee4925cbcbf5ff9677cf669384eacbe6ef"
   },
   "50998144847507": {
     "title": "FAQ: How do I format my tables and spreadsheets in Disclosure studio?",
@@ -8990,14 +8990,14 @@
     "content_hash": "80e040f94fc8ae9672dcb44809dd2a1398f76ff990a2332e3b2dc9525d2ca9a3"
   },
   "53506832675475": {
-    "title": "Disclosure Studio - Editing and Automating Charts",
-    "filename": "Disclosure Studio - Editing and Automating Charts.docx",
-    "content_hash": "1dcf390c89ce8423761cace7365c01e3a61fe98a7ebebd72040fe181baf8b4e3"
+    "title": "Create and Customize Charts in a Report",
+    "filename": "Create and Customize Charts in a Report.docx",
+    "content_hash": "d5c7e720995ec9b4b8ac935e0633e048b7568125bbdbb0696a954084ee7c7271"
   },
   "53507299156499": {
-    "title": "Disclosure Studio - Create a Group Content Block",
-    "filename": "Disclosure Studio - Create a Group Content Block.docx",
-    "content_hash": "22823bcc6130060e0a4f60065fd87186cfc84353f3e044768f916a74d0b0db70"
+    "title": "Build and Manage Group Content Blocks in a Report",
+    "filename": "Build and Manage Group Content Blocks in a Report.docx",
+    "content_hash": "16fa843eae585dc7249b504b66de80c3de34dd0063bd35f81126111211f55dbd"
   },
   "53508137565715": {
     "title": "Disclosure Studio - Divider Page",
@@ -9075,9 +9075,9 @@
     "content_hash": "103ca5fc997fbb8d0df20f8808626d7490a33c0466d76da65f74ebcaaf04432e"
   },
   "53643802949267": {
-    "title": "Disclosure Studio - Create Report Variables",
-    "filename": "Disclosure Studio - Create Report Variables.docx",
-    "content_hash": "391ae27c39d74789a0c58f5f7d553f93a712116e1d01e9df6f8fd2dca3c3e88f"
+    "title": "Reference Common Text and Images with Report Variables",
+    "filename": "Reference Common Text and Images with Report Variables.docx",
+    "content_hash": "0595de2b9cc27bb25c699267d11f55aae9159dd2c129eb4d4bad6c24a1a5db1b"
   },
   "53644112543379": {
     "title": "Video: Disclosure Studio - User Management",
@@ -9320,9 +9320,9 @@
     "content_hash": "253d3fffe2fa6e9e97cb3f9eb589ebc67760dc9436b39ca619db826a4bb888a3"
   },
   "55039118469011": {
-    "title": "Insert Table Cell Variables into Text",
-    "filename": "Insert Table Cell Variables into Text.docx",
-    "content_hash": "a1c1d8ed8fc19c0be56a012553402471553d079f9f19195d909a9e8637db2b95"
+    "title": "Reference a Number from a Manual Table in Narrative Text",
+    "filename": "Reference a Number from a Manual Table in Narrative Text.docx",
+    "content_hash": "089e5b9fb6fdb6bcadb62e5ce711e3437c2f30b4eed85a07409efdecad07445d"
   },
   "55227495609491": {
     "title": "Data Connections - ERP - Initial Onboarding Process",
@@ -9372,7 +9372,7 @@
   "55301312152083": {
     "title": "Add and Edit Text in a Text Block in Disclosure Studio",
     "filename": "Add and Edit Text in a Text Block in Disclosure Studio.docx",
-    "content_hash": "feb3e013c131c1d7f5d279abd6f8fd5a18a6919846fdabae9d487b81a865c18e"
+    "content_hash": "696aca84a7e1b1e65570bd118981b75405acf25dcec12358406db2bfed52d614"
   },
   "55378660458899": {
     "title": "Capital Project Tracking - Audit Trail",
@@ -9433,5 +9433,50 @@
     "title": "Change a Section\u2019s Layout and Orientation in a Report",
     "filename": "Change a Section\u2019s Layout and Orientation in a Report.docx",
     "content_hash": "0abca7879bc663404ab55137cd9113ee4ddf5af037f57e4b6871eefae450d28a"
+  },
+  "55856448496019": {
+    "title": "Add and Manage an Image in a Report",
+    "filename": "Add and Manage an Image in a Report.docx",
+    "content_hash": "38b45f591effda15122c4a8f76cde3db406b50fa63581dced85dff9de9c26007"
+  },
+  "55858170143763": {
+    "title": "Add and Manage an Excel File in a Report",
+    "filename": "Add and Manage an Excel File in a Report.docx",
+    "content_hash": "3d1b3d0140563f882a2e7b8ec0f1d87a2ce6320a5172d151f7f77ed42946532c"
+  },
+  "55858671390099": {
+    "title": "Navigate the Table Editor for Manual Tables and Charts in a Report",
+    "filename": "Navigate the Table Editor for Manual Tables and Charts in a Report.docx",
+    "content_hash": "f3a48d656b76519545504fb2011ea55c3d7999a38741a3a6e62d9fa03473a966"
+  },
+  "55859309168019": {
+    "title": "Add a Page Break Block to a Report Section",
+    "filename": "Add a Page Break Block to a Report Section.docx",
+    "content_hash": "7a04acb5c1fa5e426a6dffc9d74a63336ce9f96c9b9ac3c9e03ee544ee01d88c"
+  },
+  "55860316655891": {
+    "title": "Manage a Chart in the Report Section",
+    "filename": "Manage a Chart in the Report Section.docx",
+    "content_hash": "5104a8a804c9d906caf46cc476537b72c498673dc03d041ae0676ba59bbee088"
+  },
+  "55860589913747": {
+    "title": "Manage Manual and Excel Tables in a Report Section",
+    "filename": "Manage Manual and Excel Tables in a Report Section.docx",
+    "content_hash": "3520b7022a6d42251711888d89e8ed848fe86b6541de3a2dba8bd5f2c2bde563"
+  },
+  "55866420576915": {
+    "title": "Build Dynamic Manual Tables and Charts in Disclosure Studio",
+    "filename": "Build Dynamic Manual Tables and Charts in Disclosure Studio.docx",
+    "content_hash": "4bb8b28898e4ab3fac128a96b335b6582dde30f3190c542e99be2f973f29d513"
+  },
+  "55866613962771": {
+    "title": "Variable Types in Disclosure Studio",
+    "filename": "Variable Types in Disclosure Studio.docx",
+    "content_hash": "d2b2e002e2a539b9dc32368b7cb965326af686acb0348e014827e77aebe57f5a"
+  },
+  "55878345478803": {
+    "title": "Create Rollover Rules within Manual Tables or Charts",
+    "filename": "Create Rollover Rules within Manual Tables or Charts.docx",
+    "content_hash": "a57dd384abb506dba41dc20423d1b20e40abff3ddaed4686adedb42acd5e80c5"
   }
 }
