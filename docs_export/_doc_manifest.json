@@ -587,7 +587,7 @@
   "20452608603923": {
     "title": "Operational Budgeting - Save a Standard Report as a Custom Report",
     "filename": "Operational Budgeting - Save a Standard Report as a Custom Report.docx",
-    "content_hash": "ac008d61fbb0ca4d0518341bf0e4b4fb350f848bacd31c738e9cb5d9d073e18b"
+    "content_hash": "ff752d37886033d0ecf57aed0c1b0d6fb1cae8197a8236604830e2c7bd589cf1"
   },
   "20491652726035": {
     "title": "ESRI ArcGIS Entities in ClearForms",
@@ -4012,7 +4012,7 @@
   "46055080478995": {
     "title": "Operational Budgeting - Export a Report",
     "filename": "Operational Budgeting - Export a Report.docx",
-    "content_hash": "f2c796b9c3e486fd74be9cbb0c514cd5a1654c1b1e88d1476d2b2fe8c780be2b"
+    "content_hash": "8798b27110a88c55ad5a468539f62238903a9d9e5f9820e45367e40ac6dfaffd"
   },
   "46055453582099": {
     "title": "Operational Budgeting - Report Types",
@@ -5182,7 +5182,7 @@
   "46413447545235": {
     "title": "Operational Budgeting - Customize a Report",
     "filename": "Operational Budgeting - Customize a Report.docx",
-    "content_hash": "d386154208fb8941855074f97c6cd33cebad653168679fdb5cea0aac33d3f441"
+    "content_hash": "10a02d5272d214636aad8589a05285b72c58c205e9b9ef2b5f9f8e939a20fdae"
   },
   "46414825827603": {
     "title": "FAQ: Where do I add updates and project details to my Capital Projects?",
@@ -6787,7 +6787,7 @@
   "48647628748563": {
     "title": "Operational Budgeting - Create a Budget Rule",
     "filename": "Operational Budgeting - Create a Budget Rule.docx",
-    "content_hash": "bddde905154ae9dbe86f548ec4e41bdc7a3c264b8c7701283b7b7b7a56956316"
+    "content_hash": "a0c046d5113fc1b8f41aef9696112e00f3bb61ca644397192b021c9fb5462b06"
   },
   "48648223873427": {
     "title": "Operational Budgeting - Edit a Request Deadline for Collaborators",
@@ -7027,7 +7027,7 @@
   "49385812387603": {
     "title": "Add and Manage Automated MDFM Tables in a Report",
     "filename": "Add and Manage Automated MDFM Tables in a Report.docx",
-    "content_hash": "ad75ae4f6537de11e91b73f209dde1bdd006b1f6a4f0c1e08c04298dae463117"
+    "content_hash": "8dc71f712b9518839b033ca5ec3d509a36d35b29cfeade009db1c0d6f7732fec"
   },
   "49385909554451": {
     "title": "Disclosure Studio - MDFM Tables - Create New Table Views",
@@ -7357,7 +7357,7 @@
   "50862596780435": {
     "title": "Create Calculated Variables from Financial Data in the MDFM",
     "filename": "Create Calculated Variables from Financial Data in the MDFM.docx",
-    "content_hash": "4e0bdc70af12aaff25a9f736ced9e34da5fa1e32abe2a6c28da9cfe9900e8e32"
+    "content_hash": "cc8e5ff20da81d6463adbfde7ad7507241873f02cb0b2bafa10a8bfa26afb6a6"
   },
   "50923221303187": {
     "title": "RESOURCE: Article Review & Updates Checklist",
@@ -9462,7 +9462,7 @@
   "55860589913747": {
     "title": "Manage Manual and Excel Tables in a Report Section",
     "filename": "Manage Manual and Excel Tables in a Report Section.docx",
-    "content_hash": "3520b7022a6d42251711888d89e8ed848fe86b6541de3a2dba8bd5f2c2bde563"
+    "content_hash": "ab3a4985fe1d5ddbb74714379daf04d9710f173b08d722771b7f6167affec3dd"
   },
   "55866420576915": {
     "title": "Build Dynamic Manual Tables and Charts in Disclosure Studio",
@@ -9477,6 +9477,11 @@
   "55878345478803": {
     "title": "Create Rollover Rules within Manual Tables or Charts",
     "filename": "Create Rollover Rules within Manual Tables or Charts.docx",
-    "content_hash": "a57dd384abb506dba41dc20423d1b20e40abff3ddaed4686adedb42acd5e80c5"
+    "content_hash": "971fe10eecf3b6f1a45ae615b24cb9b6d4d57c9316d0683c6946d1e25a526ec4"
+  },
+  "55911224502163": {
+    "title": "September 29, 2026",
+    "filename": "September 29, 2026.docx",
+    "content_hash": "186c2eb7928452f1978db926dc79427c474593f0988d40dfa0f653542f98cec7"
   }
 }
