@@ -3337,22 +3337,22 @@
   "46016006964499": {
     "title": "Operational Budgeting - Import a Personnel Budgeting Scenario",
     "filename": "Operational Budgeting - Import a Personnel Budgeting Scenario.docx",
-    "content_hash": "091fe24de06607c7202102f615c52479514e2e488f0620e490288af855b675ec"
+    "content_hash": "d99e33d2e431578c0b7ec947dd0b0b720e2a716bf9698e75b0eca3c83fe76cec"
   },
   "46016045618451": {
     "title": "Operational Budgeting - Import a Personnel Budgeting Scenario",
     "filename": "Operational Budgeting - Import a Personnel Budgeting Scenario.docx",
-    "content_hash": "091fe24de06607c7202102f615c52479514e2e488f0620e490288af855b675ec"
+    "content_hash": "d99e33d2e431578c0b7ec947dd0b0b720e2a716bf9698e75b0eca3c83fe76cec"
   },
   "46016066536339": {
     "title": "Operational Budgeting - Import a Capital Budgeting Scenario",
     "filename": "Operational Budgeting - Import a Capital Budgeting Scenario.docx",
-    "content_hash": "7e1a4e110d51986853dc6af25dcfd6eb9096a12b5d18283b37fd89b4926a5cce"
+    "content_hash": "519484c81441919ab83a802cd77ab7165e7bc477956640add2708ed9561b0f6c"
   },
   "46016080286355": {
     "title": "Operational Budgeting - Import a Capital Budgeting Scenario",
     "filename": "Operational Budgeting - Import a Capital Budgeting Scenario.docx",
-    "content_hash": "7e1a4e110d51986853dc6af25dcfd6eb9096a12b5d18283b37fd89b4926a5cce"
+    "content_hash": "519484c81441919ab83a802cd77ab7165e7bc477956640add2708ed9561b0f6c"
   },
   "46016119596947": {
     "title": "CIP Document - Review Capital Requests in a CIP Document",
@@ -9488,5 +9488,15 @@
     "title": "Evaluate Major and Non Major-Fund Classifications against GASB 34 Thresholds",
     "filename": "Evaluate Major and Non Major-Fund Classifications against GASB 34 Thresholds.docx",
     "content_hash": "e7893e26d0e55e63e56974789504966e90a3e49000a908024c9bd21b155e4610"
+  },
+  "56001722776083": {
+    "title": "Financials - Import Checkbook Data",
+    "filename": "Financials - Import Checkbook Data.docx",
+    "content_hash": "02933c8887d70489b708b9573c8d7f913e7624e2c9a9197eac90feb6084db8ad"
+  },
+  "56001785600147": {
+    "title": "Financials - Import Checkbook Data",
+    "filename": "Financials - Import Checkbook Data.docx",
+    "content_hash": "02933c8887d70489b708b9573c8d7f913e7624e2c9a9197eac90feb6084db8ad"
   }
 }
