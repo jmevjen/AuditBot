@@ -7184,11 +7184,6 @@
     "filename": "ClearForms - Add an Information Collection Step.docx",
     "content_hash": "7ccaea05b5a0e99ce620c3834fdca7dd5264c5c95585c432594cb1b68ffaa054"
   },
-  "49772307148819": {
-    "title": "Disclosure Studio - Create a Note",
-    "filename": "Disclosure Studio - Create a Note.docx",
-    "content_hash": "2ce95cd99e982bff45b344ddd1961f615eac0f2d132b54e4aaedd9eeb54efb37"
-  },
   "50013120799251": {
     "title": "Disclosure Studio - Change Your Password",
     "filename": "Disclosure Studio - Change Your Password.docx",
@@ -7218,11 +7213,6 @@
     "title": "Personnel Budgeting - Filled Position Detail Report",
     "filename": "Personnel Budgeting - Filled Position Detail Report.docx",
     "content_hash": "816ce841748b6ec5a796d8a985a3dd1def7a151bdb51ac2acfac935b69a32daa"
-  },
-  "50189318198419": {
-    "title": "Disclosure Studio - Add a Content Block",
-    "filename": "Disclosure Studio - Add a Content Block.docx",
-    "content_hash": "ff9e2c4d60f71a9e6197b6dbaae270d1cc2ea7cfa4c372da9c70f8d72fad80f6"
   },
   "50481665176339": {
     "title": "FAQ: I need to change the number of budget years on my Capital Budget. How do I do this?",
@@ -7284,11 +7274,6 @@
     "filename": "Change a Section\u2019s Layout and Orientation in a Report.docx",
     "content_hash": "2933327fd2e3665a9c6c56d987f41457b792a41f33497f48b2fb57757db6cd76"
   },
-  "50621917390099": {
-    "title": "Disclosure Studio - Format Automated Tables",
-    "filename": "Disclosure Studio - Format Automated Tables.docx",
-    "content_hash": "ebf339ded915c06819ea45ef206b8ac5b8eb65be68062f135caa0ee865ddf8d9"
-  },
   "50700447821459": {
     "title": "Disclosure Studio - Review Past Versions of a Report",
     "filename": "Disclosure Studio - Review Past Versions of a Report.docx",
@@ -7349,11 +7334,6 @@
     "filename": "Navigate User Management and User Permissions in Disclosure Studio.docx",
     "content_hash": "df63a514e491d279f1111cf30040f2211e4e35baca477930eafe13fcf049d6cd"
   },
-  "50862185426579": {
-    "title": "Disclosure Studio - Insert Report Variables",
-    "filename": "Disclosure Studio - Insert Report Variables.docx",
-    "content_hash": "5a4d016825b47c03f86bc05cf68195a12c5fcdf0a14a7e5b94862623739af9d0"
-  },
   "50862596780435": {
     "title": "Create Calculated Variables from Financial Data in the MDFM",
     "filename": "Create Calculated Variables from Financial Data in the MDFM.docx",
@@ -7368,11 +7348,6 @@
     "title": "Break Up Content Blocks in a Report Section",
     "filename": "Break Up Content Blocks in a Report Section.docx",
     "content_hash": "dfc1b13f55df8d2c4fb1e8b8a0002dee4925cbcbf5ff9677cf669384eacbe6ef"
-  },
-  "50998144847507": {
-    "title": "FAQ: How do I format my tables and spreadsheets in Disclosure studio?",
-    "filename": "FAQ How do I format my tables and spreadsheets in Disclosure studio.docx",
-    "content_hash": "cd42deff0f783436dcdecea734fc66a08ad23b85a7d0b57df26b6b2486f8816d"
   },
   "51030267164563": {
     "title": "Operational Budgeting - Edit Funding Packages Settings",
@@ -7418,11 +7393,6 @@
     "title": "Video: Disclosure Studio - Uploading Data",
     "filename": "Video Disclosure Studio - Uploading Data.docx",
     "content_hash": "2602cf16c8d54f8502a2bda873933c4df14ff64b92044cee546a48d517ed77cf"
-  },
-  "51215092932499": {
-    "title": "Video: Disclosure Studio - Managing Sections",
-    "filename": "Video Disclosure Studio - Managing Sections.docx",
-    "content_hash": "36101ed3e262896317ad217bf57e9fb402750d4484c104235df794667c6ebe16"
   },
   "51215094369299": {
     "title": "Video: Disclosure Studio - Navigating Disclosure Studio",
@@ -8464,11 +8434,6 @@
     "filename": "Video - Gravity - CIP Templates.docx",
     "content_hash": "e14883a23a999b335da546ad98085eb7183f3ff3d662cb8d3e70be8f1e499c68"
   },
-  "52686007912467": {
-    "title": "Video - Disclosure Studio - Charts",
-    "filename": "Video - Disclosure Studio - Charts.docx",
-    "content_hash": "94a3c0524bf80d90a6a9a64fd1aea5094bbd29297d3474933023d4b194dfe061"
-  },
   "52686034581907": {
     "title": "Video - Gravity - GASB 87 Templates",
     "filename": "Video - Gravity - GASB 87 Templates.docx",
@@ -8534,11 +8499,6 @@
     "filename": "Video - Gravity - MDFM Report Items.docx",
     "content_hash": "257758d8f9f97e7d1bcdd38c704eda433a326f60e2c826b52180e1799b93b77f"
   },
-  "52686357552787": {
-    "title": "Video - Disclosure Studio - Report Variables",
-    "filename": "Video - Disclosure Studio - Report Variables.docx",
-    "content_hash": "1ef786e406df042f1fc52261c0170c0a71bb63116ec05c9758c5fc0f21bc771e"
-  },
   "52686378212115": {
     "title": "Video - Gravity - Charts",
     "filename": "Video - Gravity - Charts.docx",
@@ -8573,11 +8533,6 @@
     "title": "Video - Disclosure Studio - Rolling Your ACFR Forward",
     "filename": "Video - Disclosure Studio - Rolling Your ACFR Forward.docx",
     "content_hash": "e739d95cbba165bffaf298b7613bbef5330a48337ac7933517ff34e16d9e8852"
-  },
-  "52739258799379": {
-    "title": "Video - Disclosure Studio - Using Linked Numbers",
-    "filename": "Video - Disclosure Studio - Using Linked Numbers.docx",
-    "content_hash": "4e49e03dee59554e52fa29ac6ff43d7147e90c99179e372f02f4ec82f5cd0347"
   },
   "52749490870675": {
     "title": "Template - Article - Multistep",
@@ -8668,16 +8623,6 @@
     "title": "Video - Gravity - Roll Forward your Budget Book",
     "filename": "Video - Gravity - Roll Forward your Budget Book.docx",
     "content_hash": "2314a9225d665442bea03341d282df70f05943f68d885ae3cd31d6fe0d318c44"
-  },
-  "52849953579283": {
-    "title": "Video - Disclosure Studio - Import Automated Reports",
-    "filename": "Video - Disclosure Studio - Import Automated Reports.docx",
-    "content_hash": "f3b21025422a8dbdcf7481b3a949814c245f5a56795c31f3bf48b7f99fb9cefd"
-  },
-  "52849987911827": {
-    "title": "Video - Disclosure Studio - Manual Tables",
-    "filename": "Video - Disclosure Studio - Manual Tables.docx",
-    "content_hash": "4bc0def5361dd836d7b1af6e17ea71d068601a78c1e3c5d660e1a3831ff24d12"
   },
   "52850053888915": {
     "title": "Video - Gravity - Data Validation in the MDFM",
@@ -8979,11 +8924,6 @@
     "filename": "Disclosure Studio - Configure Rollover Rules.docx",
     "content_hash": "a195d1f4faedcb1b62d64fc801455fa7c1e3af25a09154644a2dbdb89ef1869d"
   },
-  "53497769352211": {
-    "title": "Video - Disclosure Studio - Automating Note Numbers",
-    "filename": "Video - Disclosure Studio - Automating Note Numbers.docx",
-    "content_hash": "d9e0b5576d15b9d1015b281a993ec1c359ffb3dfc5a8a4e041fe687d4e181708"
-  },
   "53506681543443": {
     "title": "Disclosure Studio - Roll your Quarterly/Monthly Report Forward",
     "filename": "Disclosure Studio - Roll your QuarterlyMonthly Report Forward.docx",
@@ -8998,26 +8938,6 @@
     "title": "Build and Manage Group Content Blocks in a Report",
     "filename": "Build and Manage Group Content Blocks in a Report.docx",
     "content_hash": "16fa843eae585dc7249b504b66de80c3de34dd0063bd35f81126111211f55dbd"
-  },
-  "53508137565715": {
-    "title": "Disclosure Studio - Divider Page",
-    "filename": "Disclosure Studio - Divider Page.docx",
-    "content_hash": "6952be7a2995418cd7af845aed24cc9dddb79548992086447d54f73272920558"
-  },
-  "53508362782867": {
-    "title": "Disclosure Studio - Content Pages",
-    "filename": "Disclosure Studio - Content Pages.docx",
-    "content_hash": "59c58352cdb1992cf345ee12e73589b3dbafbe14d2d1419b2945dc0a550a413e"
-  },
-  "53508583057299": {
-    "title": "Disclosure Studio - Cover Pages",
-    "filename": "Disclosure Studio - Cover Pages.docx",
-    "content_hash": "56f8c6e71c0a7ea96b2b11dbdf412385bae56f3deae27325326ba0972ef12ca9"
-  },
-  "53508890422291": {
-    "title": "Disclosure Studio - General Pages",
-    "filename": "Disclosure Studio - General Pages.docx",
-    "content_hash": "80aa515f4e6338a04fd313a49bbe962b37469b867e6d46e14aec8cef19afbfc9"
   },
   "53537672698003": {
     "title": "Disclosure Studio - Logging into Disclosure Studio",
@@ -9428,11 +9348,6 @@
     "title": "Build and Manage Pages and Content Blocks of a Report Section in Disclosure Studio",
     "filename": "Build and Manage Pages and Content Blocks of a Report Section in Disclosure Studio.docx",
     "content_hash": "38f25401ff7276395e877b1a9b6253a6545120640a667678733499d0390b5a01"
-  },
-  "55853878313107": {
-    "title": "Change a Section\u2019s Layout and Orientation in a Report",
-    "filename": "Change a Section\u2019s Layout and Orientation in a Report.docx",
-    "content_hash": "0abca7879bc663404ab55137cd9113ee4ddf5af037f57e4b6871eefae450d28a"
   },
   "55856448496019": {
     "title": "Add and Manage an Image in a Report",
