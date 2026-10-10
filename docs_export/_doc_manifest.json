@@ -7065,9 +7065,9 @@
     "content_hash": "c64beebb15531315dcb1dc259e0fb20f780481a94ea66d6f0c85d29190db080a"
   },
   "49386413947155": {
-    "title": "Disclosure Studio - Navigate the MDFM",
-    "filename": "Disclosure Studio - Navigate the MDFM.docx",
-    "content_hash": "351096bd2e6d08c3530727b36880c9025750fafb0528f39e12a6cd03d87b8788"
+    "title": "Navigate the MDFM in Disclosure Studio",
+    "filename": "Navigate the MDFM in Disclosure Studio.docx",
+    "content_hash": "fbbadf561adc688a107246617a5f1e9d942a6a5d429448abcfe288615eddb191"
   },
   "49386487834515": {
     "title": "Add and Manage Users in Disclosure Studio",
@@ -7185,9 +7185,9 @@
     "content_hash": "7ccaea05b5a0e99ce620c3834fdca7dd5264c5c95585c432594cb1b68ffaa054"
   },
   "50013120799251": {
-    "title": "Disclosure Studio - Change Your Password",
-    "filename": "Disclosure Studio - Change Your Password.docx",
-    "content_hash": "aba40ac5bd9bb5b9adc034fe473de27fb569dc7a8f9fce2f5f0cc5a7b468099b"
+    "title": "Change your Password for Disclosure Studio",
+    "filename": "Change your Password for Disclosure Studio.docx",
+    "content_hash": "d9af7a660463a08abcc5d0deb417afafb81a094af0273807aced478775d88448"
   },
   "50082907196563": {
     "title": "Document Building - Enable Document Chat",
@@ -7815,9 +7815,9 @@
     "content_hash": "437f227b83cdb3ec0ace285b01ef6f4557e3120720086a68fc76c025eeb449e2"
   },
   "52238295943443": {
-    "title": "Disclosure Studio - Logging into Disclosure Studio",
-    "filename": "Disclosure Studio - Logging into Disclosure Studio.docx",
-    "content_hash": "4a4665bc0a40b46c3bde441dd85c5bd47a1d597a698cbd29315c84c6180f159f"
+    "title": "Log-In to Disclosure Studio",
+    "filename": "Log-In to Disclosure Studio.docx",
+    "content_hash": "f1185bd164784fb6bd5064445ff1b00188e8eb87c656e30931b733b5eff37f7e"
   },
   "52277436283027": {
     "title": "Operational Budgeting - Open a Request Round",
@@ -8940,14 +8940,14 @@
     "content_hash": "16fa843eae585dc7249b504b66de80c3de34dd0063bd35f81126111211f55dbd"
   },
   "53537672698003": {
-    "title": "Disclosure Studio - Logging into Disclosure Studio",
-    "filename": "Disclosure Studio - Logging into Disclosure Studio.docx",
-    "content_hash": "4a4665bc0a40b46c3bde441dd85c5bd47a1d597a698cbd29315c84c6180f159f"
+    "title": "Log-In to Disclosure Studio",
+    "filename": "Log-In to Disclosure Studio.docx",
+    "content_hash": "f1185bd164784fb6bd5064445ff1b00188e8eb87c656e30931b733b5eff37f7e"
   },
   "53538128471827": {
-    "title": "Disclosure Studio - Navigate the MDFM",
-    "filename": "Disclosure Studio - Navigate the MDFM.docx",
-    "content_hash": "351096bd2e6d08c3530727b36880c9025750fafb0528f39e12a6cd03d87b8788"
+    "title": "Navigate the MDFM in Disclosure Studio",
+    "filename": "Navigate the MDFM in Disclosure Studio.docx",
+    "content_hash": "fbbadf561adc688a107246617a5f1e9d942a6a5d429448abcfe288615eddb191"
   },
   "53634818729491": {
     "title": "Data Onboarding - Trial Balance Requirements for Disclosure Studio Implementation",
@@ -9207,7 +9207,7 @@
   "54797777096083": {
     "title": "Digital Budget Books - Edit Global Chart Configurations",
     "filename": "Digital Budget Books - Edit Global Chart Configurations.docx",
-    "content_hash": "b31c0636b582aca597724bd13c98a5e83c619a5bed675db116d009f6734a174d"
+    "content_hash": "fbf6f22c9b008bc74b2f14dc0007384ed94ab5ea680bfea91dcef86d25f5d849"
   },
   "54798445694995": {
     "title": "Digital Budget Books - Financial Page Settings - Show and Hide Content Blocks",
@@ -9222,7 +9222,7 @@
   "54799483451283": {
     "title": "Digital Budget Books - Financial Page Settings - Configure Charts",
     "filename": "Digital Budget Books - Financial Page Settings - Configure Charts.docx",
-    "content_hash": "79ee513400186cceba0903fa656bc1a3807621c1f2f7864e285f0493d99384af"
+    "content_hash": "6c92465d86e765fc7e660e9a820640112bdfbb1383c0a8619cdcff4e343e1854"
   },
   "54809812316307": {
     "title": "ClearGov Training Offerings",
@@ -9280,9 +9280,9 @@
     "content_hash": "0ff701f7de88d0c3a555262e772b694fd5a80b6f1d51ca0648387d4432e6ab89"
   },
   "55262703157139": {
-    "title": "FAQ: How do I access Disclosure Studio once logged into ClearGov?",
-    "filename": "FAQ How do I access Disclosure Studio once logged into ClearGov.docx",
-    "content_hash": "32d547c86ab0ab2e78c3ca56003338a26a46fdc07bea0fa76b60e36993804930"
+    "title": "Access Disclosure Studio in ClearGov",
+    "filename": "Access Disclosure Studio in ClearGov.docx",
+    "content_hash": "8cb4a6ac13d143d7321aa43ed825c44af1835cecacd3f17d6e0b282c3cf1fcdc"
   },
   "55296917614227": {
     "title": "FAQ: What if I select the wrong option when assigning dimensions to my unmapped accounts?",
@@ -9443,5 +9443,55 @@
     "title": "Digital Budget Books - Recalculate Your Budget Book Data",
     "filename": "Digital Budget Books - Recalculate Your Budget Book Data.docx",
     "content_hash": "9ebe062e015e0fbc0c7a6132004c9c79c7025fa2336328b9df99b3fc77947e12"
+  },
+  "56258285837587": {
+    "title": "Edit your User Profile in Disclosure Studio",
+    "filename": "Edit your User Profile in Disclosure Studio.docx",
+    "content_hash": "7114487f6325e5bb25e4e241c6a050dae04bd327558abf5f2e9b15dcb5d26daf"
+  },
+  "56266786488595": {
+    "title": "Navigate the Report Builder in Disclosure Studio",
+    "filename": "Navigate the Report Builder in Disclosure Studio.docx",
+    "content_hash": "3b95939740b4df26e1df0c913c312a90d8a4c61c15a38c0d0ac6e5757fcc14aa"
+  },
+  "56267400813971": {
+    "title": "Navigate Settings in Disclosure Studio",
+    "filename": "Navigate Settings in Disclosure Studio.docx",
+    "content_hash": "82228547244d12b0664abc4932b7711a760a0ee232ca41b5b86a54cf86a828e1"
+  },
+  "56267494410515": {
+    "title": "Navigate Workflows in Disclosure Studio",
+    "filename": "Navigate Workflows in Disclosure Studio.docx",
+    "content_hash": "3d7341683533e461b4217fdcb652181cdf6bede1b28b0fdef97b9e9ee0fc4a50"
+  },
+  "56276825162387": {
+    "title": "Document Building - Attach Supporting Documents",
+    "filename": "Document Building - Attach Supporting Documents.docx",
+    "content_hash": "826463f88f54a3ab1d88d79d3d59d502123489313d054279c94d9e0c58480ff0"
+  },
+  "56276856794515": {
+    "title": "Document Building - Attach Supporting Documents",
+    "filename": "Document Building - Attach Supporting Documents.docx",
+    "content_hash": "826463f88f54a3ab1d88d79d3d59d502123489313d054279c94d9e0c58480ff0"
+  },
+  "56276857050899": {
+    "title": "Document Building - Attach Supporting Documents",
+    "filename": "Document Building - Attach Supporting Documents.docx",
+    "content_hash": "826463f88f54a3ab1d88d79d3d59d502123489313d054279c94d9e0c58480ff0"
+  },
+  "56277405270035": {
+    "title": "Document Building - Track Changes with Activity (Audit Trail)",
+    "filename": "Document Building - Track Changes with Activity (Audit Trail).docx",
+    "content_hash": "4cffe657b0de3e5d62ec4913c67f19fd7eff9c7fd8b7e413cfe93d8f7cd530ad"
+  },
+  "56278617974803": {
+    "title": "Document Building - Track Changes with Activity (Audit Trail)",
+    "filename": "Document Building - Track Changes with Activity (Audit Trail).docx",
+    "content_hash": "4cffe657b0de3e5d62ec4913c67f19fd7eff9c7fd8b7e413cfe93d8f7cd530ad"
+  },
+  "56278619137299": {
+    "title": "Document Building - Track Changes with Activity (Audit Trail)",
+    "filename": "Document Building - Track Changes with Activity (Audit Trail).docx",
+    "content_hash": "4cffe657b0de3e5d62ec4913c67f19fd7eff9c7fd8b7e413cfe93d8f7cd530ad"
   }
 }
