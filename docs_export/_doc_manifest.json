@@ -7627,7 +7627,7 @@
   "51876638086163": {
     "title": "Financial Engagement FAQ: How do I update Financial Data?",
     "filename": "Financial Engagement FAQ How do I update Financial Data.docx",
-    "content_hash": "f1670b774fa0dc7c62a739e8dcf158264135f68a8361cd0565fadb7589aa16a2"
+    "content_hash": "676debe462c1d62b89b25133cd3ff2831954cfa8bb5664fdda74efc4d3889d9c"
   },
   "51876694185491": {
     "title": "Engagement Website - Add Users",
@@ -9478,5 +9478,15 @@
     "title": "Document Building - Track Changes with Activity (Audit Trail)",
     "filename": "Document Building - Track Changes with Activity (Audit Trail).docx",
     "content_hash": "4cffe657b0de3e5d62ec4913c67f19fd7eff9c7fd8b7e413cfe93d8f7cd530ad"
+  },
+  "56323009929491": {
+    "title": "Financial Engagement - Transparency Settings: Financial Data",
+    "filename": "Financial Engagement - Transparency Settings Financial Data.docx",
+    "content_hash": "ab0084e793e8453a78e40c210cd02103d0fe57acbd3b07241eed919794ba6bb8"
+  },
+  "56323135010195": {
+    "title": "Financial Engagement - Transparency Settings: Years and Pages",
+    "filename": "Financial Engagement - Transparency Settings Years and Pages.docx",
+    "content_hash": "9018a2bbf47d41c356cc1b92338268f200491d3a10cd220a2f5ecb4d6eb969a9"
   }
 }
