@@ -1127,7 +1127,7 @@
   "360035050173": {
     "title": "FAQ: What is a service order and how do I get a copy?",
     "filename": "FAQ What is a service order and how do I get a copy.docx",
-    "content_hash": "46b258026b4edc9b736fdd1e43488848f7cb503b9dc9644bbf5c820020433620"
+    "content_hash": "58683e8ccfffd5a29afd9847c6b729cc8881fa0008bb95767b7c1e7190464343"
   },
   "360035060873": {
     "title": "Transparency - Manage Comment Notifications",
@@ -1282,7 +1282,7 @@
   "360062425994": {
     "title": "Checklist for Contributors: Capital Budgeting - Create and Submit Capital Requests",
     "filename": "Checklist for Contributors Capital Budgeting - Create and Submit Capital Requests.docx",
-    "content_hash": "7195a0b252ebeaaa26a9ad8392f25e000990433201fde6a17a282f4c62d9d372"
+    "content_hash": "a3f35c0df75a1f06a0a2833d206588e1b13b70c5f22ae68078f7eeaf8d14434a"
   },
   "360062791773": {
     "title": "February 2021",
@@ -6342,7 +6342,7 @@
   "47245754924307": {
     "title": "Checklist for Contributors: Capital Budgeting - Create and Submit Capital Requests",
     "filename": "Checklist for Contributors Capital Budgeting - Create and Submit Capital Requests.docx",
-    "content_hash": "7195a0b252ebeaaa26a9ad8392f25e000990433201fde6a17a282f4c62d9d372"
+    "content_hash": "a3f35c0df75a1f06a0a2833d206588e1b13b70c5f22ae68078f7eeaf8d14434a"
   },
   "47245800960659": {
     "title": "Checklist for Reviewers: Capital Budgeting - Review and Leave Feedback on a Capital Budget",
@@ -7062,7 +7062,7 @@
   "49386372216211": {
     "title": "Create and Format Manual Tables in a Report",
     "filename": "Create and Format Manual Tables in a Report.docx",
-    "content_hash": "c64beebb15531315dcb1dc259e0fb20f780481a94ea66d6f0c85d29190db080a"
+    "content_hash": "8f0e4932799b4beabfb37e448b0389abc67f6a02eecc1985801974ed2ac70f54"
   },
   "49386413947155": {
     "title": "Navigate the MDFM in Disclosure Studio",
@@ -8510,9 +8510,9 @@
     "content_hash": "1339f8a0ec35a371972c6e9f4880553a790ecd2dbcac293457c3a9f7fbe82147"
   },
   "52718763617171": {
-    "title": "Video - Disclosure Studio - Dynamic Cross-Table References",
-    "filename": "Video - Disclosure Studio - Dynamic Cross-Table References.docx",
-    "content_hash": "f93fee57917d309f8545e87c2e5d87b8ff6a7154c3c0535508d8ccafd6e016b9"
+    "title": "Reference Data Across Manual Tables and Charts",
+    "filename": "Reference Data Across Manual Tables and Charts.docx",
+    "content_hash": "35726d2c36ec5716bbb6ab0b1d122cda98b6ff4c4f7606905a129776794d5ee9"
   },
   "52727379709459": {
     "title": "Troubleshoot: Personnel or Capital to Operational Budgeting Import",
@@ -9250,9 +9250,9 @@
     "content_hash": "80d5adf7b32fe875e45cb26577971bfb8e1834d07e83ed515cbbed429ce3b3be"
   },
   "55251932794131": {
-    "title": "Financial Engagement - AI Chatbot",
-    "filename": "Financial Engagement - AI Chatbot.docx",
-    "content_hash": "a420fb520a15e4f3553b7a9f8ec6ed4836666576065d641413200bd8b0c805fd"
+    "title": "Financial Engagement - Budget Assistant (AI Chatbot)",
+    "filename": "Financial Engagement - Budget Assistant (AI Chatbot).docx",
+    "content_hash": "d0c15838295ff7e11bd9a891c1351e03d18c6e6a463fc8906a0bcd0352cbdfd7"
   },
   "55251959844115": {
     "title": "Financials - Add New Accounts",
@@ -9307,7 +9307,7 @@
   "55787900396563": {
     "title": "Financial Engagement - Checkbook",
     "filename": "Financial Engagement - Checkbook.docx",
-    "content_hash": "9e99ea0214152d8e7be46b6fdded30235097bb94e2448bead0061c1778d05960"
+    "content_hash": "a7615bc1ff2c9f1a527bcccba352b2181641c192e5ce606733b968ad4a82fae1"
   },
   "55814518087059": {
     "title": "Archive and Restore a Report in Disclosure Studio",
@@ -9332,7 +9332,7 @@
   "55853684415763": {
     "title": "Build and Manage Pages and Content Blocks of a Report Section in Disclosure Studio",
     "filename": "Build and Manage Pages and Content Blocks of a Report Section in Disclosure Studio.docx",
-    "content_hash": "38f25401ff7276395e877b1a9b6253a6545120640a667678733499d0390b5a01"
+    "content_hash": "cc7f416765724b55059994538402e856d38ad9b6b23cb3775b16da8b6224a236"
   },
   "55856448496019": {
     "title": "Add and Manage an Image in a Report",
@@ -9488,5 +9488,20 @@
     "title": "Financial Engagement - Transparency Settings: Years and Pages",
     "filename": "Financial Engagement - Transparency Settings Years and Pages.docx",
     "content_hash": "9018a2bbf47d41c356cc1b92338268f200491d3a10cd220a2f5ecb4d6eb969a9"
+  },
+  "56344181939731": {
+    "title": "How to Edit and Add Accounts in Gravity Resources Tables",
+    "filename": "How to Edit and Add Accounts in Gravity Resources Tables.docx",
+    "content_hash": "826af76e8e92669b5cab2e1cfff2b5241a5c58305ab89f04329019f6134afe4e"
+  },
+  "56344210178067": {
+    "title": "How to Edit and Add Accounts in Gravity Resources Tables",
+    "filename": "How to Edit and Add Accounts in Gravity Resources Tables.docx",
+    "content_hash": "826af76e8e92669b5cab2e1cfff2b5241a5c58305ab89f04329019f6134afe4e"
+  },
+  "56344250625171": {
+    "title": "Gravity - Budget Book Roll Forward",
+    "filename": "Gravity - Budget Book Roll Forward.docx",
+    "content_hash": "1adab8cb0aa075d60257c73b2dd057c17a7907064144e1ade1f498ff0a90eeec"
   }
 }
