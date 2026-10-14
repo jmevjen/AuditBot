@@ -635,9 +635,9 @@
     "content_hash": "e06383c78d56e0a13ecdefca8090ce8df5a1b296450a7d846c88ba210674cdf9"
   },
   "21687092897939": {
-    "title": "FAQ: When you reimport into the Operational Budget and don't clear itemizations, what will happen?",
-    "filename": "FAQ When you reimport into the Operational Budget and don't clear itemizations, what will happen.docx",
-    "content_hash": "847d2ba6dea72e46f6291fb9553143057a1ddbb1eb06e7a378a27ce31bc974ad"
+    "title": "FAQ: When you reimport into the Operational Budget and don't toggle on Keep existing imported itemizations, what will happen?",
+    "filename": "FAQ When you reimport into the Operational Budget and don't toggle on Keep existing imported itemizations, what will hap.docx",
+    "content_hash": "e4509f45b81ae96e1d8c32929d0e0dde7069472ecf3ef24580f0caba729575eb"
   },
   "21697257431827": {
     "title": "October 10, 2023",
@@ -697,7 +697,7 @@
   "25188674129939": {
     "title": "Personnel Budgeting - Import a Biennial Personnel Budget into Operational Budgeting",
     "filename": "Personnel Budgeting - Import a Biennial Personnel Budget into Operational Budgeting.docx",
-    "content_hash": "122b2ea415bdbabe2fa7834057cc4c421722cbc5166e64074345a17699c03e7a"
+    "content_hash": "b691cd17d76a9b45591f3972ca1894bc97cffb54f20d97dd3005d21182b6db00"
   },
   "25264022112275": {
     "title": "January 9, 2024",
@@ -3337,22 +3337,22 @@
   "46016006964499": {
     "title": "Operational Budgeting - Import a Personnel Budgeting Scenario",
     "filename": "Operational Budgeting - Import a Personnel Budgeting Scenario.docx",
-    "content_hash": "d99e33d2e431578c0b7ec947dd0b0b720e2a716bf9698e75b0eca3c83fe76cec"
+    "content_hash": "35081bfb1b5d949427d9945b19c2d71b44b5d40753e7eeaa6e3b234a1748350a"
   },
   "46016045618451": {
     "title": "Operational Budgeting - Import a Personnel Budgeting Scenario",
     "filename": "Operational Budgeting - Import a Personnel Budgeting Scenario.docx",
-    "content_hash": "d99e33d2e431578c0b7ec947dd0b0b720e2a716bf9698e75b0eca3c83fe76cec"
+    "content_hash": "35081bfb1b5d949427d9945b19c2d71b44b5d40753e7eeaa6e3b234a1748350a"
   },
   "46016066536339": {
     "title": "Operational Budgeting - Import a Capital Budgeting Scenario",
     "filename": "Operational Budgeting - Import a Capital Budgeting Scenario.docx",
-    "content_hash": "9e6f62494177051eb74998714a4cd893469c2d650a3f0095f1c507d971b5c94f"
+    "content_hash": "2ee6d9ecac3109bdd1c131374e097fd068179d5bc132e957c3015839cb53a052"
   },
   "46016080286355": {
     "title": "Operational Budgeting - Import a Capital Budgeting Scenario",
     "filename": "Operational Budgeting - Import a Capital Budgeting Scenario.docx",
-    "content_hash": "9e6f62494177051eb74998714a4cd893469c2d650a3f0095f1c507d971b5c94f"
+    "content_hash": "2ee6d9ecac3109bdd1c131374e097fd068179d5bc132e957c3015839cb53a052"
   },
   "46016119596947": {
     "title": "CIP Document - Review Capital Requests in a CIP Document",
@@ -3372,7 +3372,7 @@
   "46016346011027": {
     "title": "Operational Budgeting - Import Accounts from the Financials Tool",
     "filename": "Operational Budgeting - Import Accounts from the Financials Tool.docx",
-    "content_hash": "3a050170f5352f9683384209a1758b145c7a42d666e2a9814208285857c783f0"
+    "content_hash": "70d572d30b44cfd2bd1d3e6ac895889ed8ce46fa7d829477835f1dc49424b595"
   },
   "46016379585171": {
     "title": "Document Building - Restore or Delete a Document",
@@ -4017,7 +4017,7 @@
   "46055453582099": {
     "title": "Operational Budgeting - Report Types",
     "filename": "Operational Budgeting - Report Types.docx",
-    "content_hash": "1659d30efec0554b2432a9d53ad2e7b9e331eb8dc921652d047b868103680a5e"
+    "content_hash": "223b38242dafc5488399cfe3f003b576ce2e7a555aff986e3783741ef0467e57"
   },
   "46055601595667": {
     "title": "Video: Operational Budgeting - How to Add Collaborators",
@@ -6840,9 +6840,9 @@
     "content_hash": "573c5de25139562820706baa001652cb6dd967aeca164c0fa5f172469a325c4d"
   },
   "48773566562451": {
-    "title": "FAQ: When you reimport into the Operational Budget and don't clear itemizations, what will happen?",
-    "filename": "FAQ When you reimport into the Operational Budget and don't clear itemizations, what will happen.docx",
-    "content_hash": "847d2ba6dea72e46f6291fb9553143057a1ddbb1eb06e7a378a27ce31bc974ad"
+    "title": "FAQ: When you reimport into the Operational Budget and don't toggle on Keep existing imported itemizations, what will happen?",
+    "filename": "FAQ When you reimport into the Operational Budget and don't toggle on Keep existing imported itemizations, what will hap.docx",
+    "content_hash": "e4509f45b81ae96e1d8c32929d0e0dde7069472ecf3ef24580f0caba729575eb"
   },
   "48773612221587": {
     "title": "FAQ: Will Imported Itemizations in the Operational Budget carry forward to next year's Operational Budget?",
@@ -7737,7 +7737,7 @@
   "51897709114771": {
     "title": "Personnel Budgeting - Import a Biennial Personnel Budget into Operational Budgeting",
     "filename": "Personnel Budgeting - Import a Biennial Personnel Budget into Operational Budgeting.docx",
-    "content_hash": "122b2ea415bdbabe2fa7834057cc4c421722cbc5166e64074345a17699c03e7a"
+    "content_hash": "b691cd17d76a9b45591f3972ca1894bc97cffb54f20d97dd3005d21182b6db00"
   },
   "51897725219475": {
     "title": "FAQ: How do I hide my Capital Projects from the public in my Digital Budget Book?",
@@ -7772,7 +7772,7 @@
   "52038711606163": {
     "title": "Operational Budgeting - Import a CSV File into the Worksheet",
     "filename": "Operational Budgeting - Import a CSV File into the Worksheet.docx",
-    "content_hash": "ab5cec70b9ad6228ad3fc85224bf2e37e4e39972c7618484402bfc0d3b8f177f"
+    "content_hash": "3d2a0b879dfafc558f51407d812dc69a76ec897942becf834747adab7eda6571"
   },
   "52072376441491": {
     "title": "Checklist for Editors: Digital Budget Book - Carry Forward Your Legacy Digital Budget Book to the New Editor",
@@ -8517,7 +8517,7 @@
   "52727379709459": {
     "title": "Troubleshoot: Personnel or Capital to Operational Budgeting Import",
     "filename": "Troubleshoot Personnel or Capital to Operational Budgeting Import.docx",
-    "content_hash": "80615d818ae443d72f995b6b9a67fdadcacf4532aff25ae0dd9bf5a8b742f173"
+    "content_hash": "5c4ff836d9c19b7be2b0cdd4bc7c3b4d73ca1c1dc13b743cc2479476efeed88e"
   },
   "52739023822227": {
     "title": "Video - Disclosure Studio - Rolling Your ACFR Forward",
@@ -8662,12 +8662,12 @@
   "52889702653331": {
     "title": "Troubleshoot: Personnel or Capital to Operational Budgeting Import",
     "filename": "Troubleshoot Personnel or Capital to Operational Budgeting Import.docx",
-    "content_hash": "80615d818ae443d72f995b6b9a67fdadcacf4532aff25ae0dd9bf5a8b742f173"
+    "content_hash": "5c4ff836d9c19b7be2b0cdd4bc7c3b4d73ca1c1dc13b743cc2479476efeed88e"
   },
   "52889708370195": {
     "title": "Troubleshoot: Personnel or Capital to Operational Budgeting Import",
     "filename": "Troubleshoot Personnel or Capital to Operational Budgeting Import.docx",
-    "content_hash": "80615d818ae443d72f995b6b9a67fdadcacf4532aff25ae0dd9bf5a8b742f173"
+    "content_hash": "5c4ff836d9c19b7be2b0cdd4bc7c3b4d73ca1c1dc13b743cc2479476efeed88e"
   },
   "52913546051987": {
     "title": "FAQ: Who adds Tasks in Capital Project Tracking?",
@@ -9182,12 +9182,12 @@
   "54749944026003": {
     "title": "Operational Budgeting - Monthly Budgeting",
     "filename": "Operational Budgeting - Monthly Budgeting.docx",
-    "content_hash": "4d3ee6fe8482262271e84fdc29960495fe5de578cb01bf9fa3f221f6758ad7df"
+    "content_hash": "efb2d8a240bec3d2805302dc288d94fd0d88e0241500ba47109c948b80a0e126"
   },
   "54758864878099": {
     "title": "Operational Budgeting - Edit Monthly Spread Settings",
     "filename": "Operational Budgeting - Edit Monthly Spread Settings.docx",
-    "content_hash": "39352656af518fbf5483ee3d965086ead63558435c79be9dcb38c529373c02dc"
+    "content_hash": "4e6b3ca8a2c74829a7c9295db822cc4733b6d8037c0b6e2f3a0f0bae1aa21222"
   },
   "54797777096083": {
     "title": "Digital Budget Books - Edit Global Chart Configurations",
@@ -9232,12 +9232,12 @@
   "55227495609491": {
     "title": "Data Connections - ERP - Initial Onboarding Process",
     "filename": "Data Connections - ERP - Initial Onboarding Process.docx",
-    "content_hash": "ed955a02ebe63a81a30716ba32cd49f4519768b9ff456f93ef08557ca0a2f929"
+    "content_hash": "d0101e9de7651a89dfc5fbc6caed55dc5b806a819f3c5b30a4c1e9916f7375b6"
   },
   "55227542830739": {
     "title": "Data Connections - ERP - Initial Onboarding Process",
     "filename": "Data Connections - ERP - Initial Onboarding Process.docx",
-    "content_hash": "ed955a02ebe63a81a30716ba32cd49f4519768b9ff456f93ef08557ca0a2f929"
+    "content_hash": "d0101e9de7651a89dfc5fbc6caed55dc5b806a819f3c5b30a4c1e9916f7375b6"
   },
   "55227989224851": {
     "title": "Financials - Map and Validate New Accounts",
@@ -9503,5 +9503,10 @@
     "title": "Gravity - Budget Book Roll Forward",
     "filename": "Gravity - Budget Book Roll Forward.docx",
     "content_hash": "1adab8cb0aa075d60257c73b2dd057c17a7907064144e1ade1f498ff0a90eeec"
+  },
+  "56385403188243": {
+    "title": "October 13, 2026",
+    "filename": "October 13, 2026.docx",
+    "content_hash": "1032388f80fb9ad4603cbc94ff69c420c97e772c5c55be6d1f9d4688473d8fe5"
   }
 }
