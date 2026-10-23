@@ -7315,14 +7315,14 @@
     "content_hash": "c71b47757380f09d71cf1b192e1ecae108b34da3fb6b26db1504de53c18f0feb"
   },
   "50826207690387": {
-    "title": "Disclosure Studio - Rolling the MDFM Forward",
-    "filename": "Disclosure Studio - Rolling the MDFM Forward.docx",
-    "content_hash": "31e1535eb972485cc17e454a1eda96166ea1783ade4f3427abcf5e173cfdd816"
+    "title": "Roll Forward the MDFM and Change the Period of Table Views",
+    "filename": "Roll Forward the MDFM and Change the Period of Table Views.docx",
+    "content_hash": "f2e6ed56a0efb4ade394164ab14550266576cc469e40aaa354f2468873d628e6"
   },
   "50826216432659": {
-    "title": "Disclosure Studio - Rolling your Report Forward",
-    "filename": "Disclosure Studio - Rolling your Report Forward.docx",
-    "content_hash": "0614853defdb2f1d046583bee865d3b9e33484cd1c3cbb4a090f6a06d80b6d10"
+    "title": "Copy and Roll Forward a Report in Disclosure Studio",
+    "filename": "Copy and Roll Forward a Report in Disclosure Studio.docx",
+    "content_hash": "fa2b4817c4ec3052cc963a7be752118e5d340650986e94ae7dc64b2a2bc8fe1c"
   },
   "50828442329363": {
     "title": "Workday ERP - Budget to Actuals Report Data Export Instructions",
@@ -7332,7 +7332,7 @@
   "50843503291411": {
     "title": "User and Group Permissions in Disclosure Studio",
     "filename": "User and Group Permissions in Disclosure Studio.docx",
-    "content_hash": "997e085a4844952caf7310d08631dc00edc157412fffcfc438ac5cd6b1326495"
+    "content_hash": "89ee490cf3c20534bfc21590d7d6a11e583cb186ac7f0e4064488b80f28284ae"
   },
   "50862596780435": {
     "title": "Create Calculated Variables from Financial Data in the MDFM",
@@ -10018,5 +10018,15 @@
     "title": "Collaborate in Disclosure Studio with Users, Groups and Workflows",
     "filename": "Collaborate in Disclosure Studio with Users, Groups and Workflows.docx",
     "content_hash": "4a3458dd8d7b0f7a5c759606db2f0f3b9c2806e1cd0d296858a0d71783257f86"
+  },
+  "56694462600339": {
+    "title": "Add a Global Period in the MDFM for the Roll Forward Process",
+    "filename": "Add a Global Period in the MDFM for the Roll Forward Process.docx",
+    "content_hash": "4191c736ccfc5549b303974c72277c2131011b95e642686c93e0dd3cf43803fe"
+  },
+  "56694873606163": {
+    "title": "Review and Edit a Report in Disclosure Studio",
+    "filename": "Review and Edit a Report in Disclosure Studio.docx",
+    "content_hash": "399601f4a5684df713876ef0d4a55e357db8cc4e7ec72f2f98f2a0a717a15cc3"
   }
 }
