@@ -7274,11 +7274,6 @@
     "filename": "Change a Section\u2019s Layout and Orientation in a Report.docx",
     "content_hash": "2933327fd2e3665a9c6c56d987f41457b792a41f33497f48b2fb57757db6cd76"
   },
-  "50700447821459": {
-    "title": "Disclosure Studio - Review Past Versions of a Report",
-    "filename": "Disclosure Studio - Review Past Versions of a Report.docx",
-    "content_hash": "d74b332e60ca0161c1b711f39f37b6640bc0ba803f6791d362ba7a1bc8435169"
-  },
   "50712369418771": {
     "title": "Checklist: Disclosure Studio - Getting Started with an Annual Comprehensive Financial Report (ACFR)",
     "filename": "Checklist Disclosure Studio - Getting Started with an Annual Comprehensive Financial Report (ACFR).docx",
@@ -7293,11 +7288,6 @@
     "title": "Checklist: MDFM - Prepare Financial Statements for an ACFR Report",
     "filename": "Checklist MDFM - Prepare Financial Statements for an ACFR Report.docx",
     "content_hash": "c58c1434bc8bb8a1dea3e5651e8ca1172ee313dd3b85af677039492f3b941d48"
-  },
-  "50721620819091": {
-    "title": "Disclosure Studio - Structure of a Report",
-    "filename": "Disclosure Studio - Structure of a Report.docx",
-    "content_hash": "0fac088a6b7d5227d34e069dfffd36f17adde2f492ccd5326290ef5ce2cdf01d"
   },
   "50789404349459": {
     "title": "Disclosure Studio - Roll your ACFR Forward",
@@ -7374,25 +7364,10 @@
     "filename": "Operational Budgeting - Edit Dashboard Settings.docx",
     "content_hash": "a299f94e97a9be24c796356073b77239441ad030eca3708aaaaf89e56fd8d835"
   },
-  "51209524126739": {
-    "title": "Disclosure Studio - SSO Login Guide",
-    "filename": "Disclosure Studio - SSO Login Guide.docx",
-    "content_hash": "eb3e175964f0db59c1f41fbae10bbbf3e5a1bb0fb121ef5f75e801b331a8d17a"
-  },
-  "51213520746515": {
-    "title": "Disclosure Studio - Settings - Activity Log",
-    "filename": "Disclosure Studio - Settings - Activity Log.docx",
-    "content_hash": "b0dcf2e4d07636dfc527b3fa9800e247ef078da59b87744e2f8e7818240385b0"
-  },
   "51214972453011": {
     "title": "Video: Disclosure Studio - Uploading Data",
     "filename": "Video Disclosure Studio - Uploading Data.docx",
     "content_hash": "2602cf16c8d54f8502a2bda873933c4df14ff64b92044cee546a48d517ed77cf"
-  },
-  "51215094369299": {
-    "title": "Video: Disclosure Studio - Navigating Disclosure Studio",
-    "filename": "Video Disclosure Studio - Navigating Disclosure Studio.docx",
-    "content_hash": "d758dc18aba0256639c5e2f8a6b77cc08cc20d33ab8442ef3ac2544c2e197c24"
   },
   "51333910403219": {
     "title": "Disclosure Studio - MDFM - Create a Local Rule",
@@ -8519,11 +8494,6 @@
     "filename": "Troubleshoot Personnel or Capital to Operational Budgeting Import.docx",
     "content_hash": "5c4ff836d9c19b7be2b0cdd4bc7c3b4d73ca1c1dc13b743cc2479476efeed88e"
   },
-  "52739023822227": {
-    "title": "Video - Disclosure Studio - Rolling Your ACFR Forward",
-    "filename": "Video - Disclosure Studio - Rolling Your ACFR Forward.docx",
-    "content_hash": "e739d95cbba165bffaf298b7613bbef5330a48337ac7933517ff34e16d9e8852"
-  },
   "52749490870675": {
     "title": "Template - Article - Multistep",
     "filename": "Template - Article - Multistep.docx",
@@ -8909,11 +8879,6 @@
     "filename": "Change a Workflow's Step for a Report or a Specific Report Section.docx",
     "content_hash": "37b3e91882ed7c88b50b2ca5945f57af8e036277310d9e81de2d2938be16e5b7"
   },
-  "53440907662483": {
-    "title": "Disclosure Studio - Configure Rollover Rules",
-    "filename": "Disclosure Studio - Configure Rollover Rules.docx",
-    "content_hash": "a195d1f4faedcb1b62d64fc801455fa7c1e3af25a09154644a2dbdb89ef1869d"
-  },
   "53506681543443": {
     "title": "Disclosure Studio - Roll your Quarterly/Monthly Report Forward",
     "filename": "Disclosure Studio - Roll your QuarterlyMonthly Report Forward.docx",
@@ -8988,11 +8953,6 @@
     "title": "Reference Common Text and Images with Report Variables",
     "filename": "Reference Common Text and Images with Report Variables.docx",
     "content_hash": "0595de2b9cc27bb25c699267d11f55aae9159dd2c129eb4d4bad6c24a1a5db1b"
-  },
-  "53644112543379": {
-    "title": "Video: Disclosure Studio - User Management",
-    "filename": "Video Disclosure Studio - User Management.docx",
-    "content_hash": "674a4d4aa3f4a4fc647e7ae6740ba6272893bdee069cac28773d35ff6642a613"
   },
   "53644141438611": {
     "title": "Video: Disclosure Studio - Local Rules Menu Overview",
