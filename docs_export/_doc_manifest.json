@@ -6975,9 +6975,9 @@
     "content_hash": "2d7e171d03eff64ea77bd8c39ae0deb1fd36d564e097e704bf7027a3d1897397"
   },
   "49224732254995": {
-    "title": "Disclosure Studio - MDFM - Post Journal Entry Adjustments",
-    "filename": "Disclosure Studio - MDFM - Post Journal Entry Adjustments.docx",
-    "content_hash": "f3f19dc5c3c8ce8b35e8fa112107169151ce2b57f7230085e2c4601749d68d5e"
+    "title": "Create and Post Journal Entries (Adjustments) for Statements",
+    "filename": "Create and Post Journal Entries (Adjustments) for Statements.docx",
+    "content_hash": "73c85c26df6d24d3aa788daf884cf55907038957ea922a1d047031eb826d8843"
   },
   "49229721464083": {
     "title": "Operational Budgeting - Create and Manage Teams for Funding Packages",
@@ -7015,9 +7015,9 @@
     "content_hash": "c58c1434bc8bb8a1dea3e5651e8ca1172ee313dd3b85af677039492f3b941d48"
   },
   "49385718147475": {
-    "title": "Disclosure Studio - MDFM Dimensions - Add New Line or New Fund to Statements",
-    "filename": "Disclosure Studio - MDFM Dimensions - Add New Line or New Fund to Statements.docx",
-    "content_hash": "0a271913c6173beff1a8b523e085a6b1fef377cccf8c1c11ac1a937967038055"
+    "title": "Add New Line or New Fund to Statements",
+    "filename": "Add New Line or New Fund to Statements.docx",
+    "content_hash": "32bffc97246fe9f2b13ef8905250430cc7e58dab41d15579792808732ed9e5a1"
   },
   "49385743295251": {
     "title": "Reference a Number from an MDFM Pivot Table",
@@ -7030,9 +7030,9 @@
     "content_hash": "993f413f35a3d6eb300d5e51e19920f5fe0330384b514ca246cc2b1cfb9a4fc7"
   },
   "49385909554451": {
-    "title": "Disclosure Studio - MDFM Tables - Create New Table Views",
-    "filename": "Disclosure Studio - MDFM Tables - Create New Table Views.docx",
-    "content_hash": "afe2dcdfbc272db8a9b21e40a5647dad9ff6819fa34941df574dc75a202c4d72"
+    "title": "Create a New Table View for a Data Model in the MDFM",
+    "filename": "Create a New Table View for a Data Model in the MDFM.docx",
+    "content_hash": "e3e137d5a81b9d30b90c761dd468e98cb390b94ce96faef0ed3a6d9ab4706551"
   },
   "49385943490451": {
     "title": "Disclosure Studio - Storage Setup & Dropbox Integration for Onboarding Data",
@@ -7225,9 +7225,9 @@
     "content_hash": "639ae9735d3cb3a0bf149a8e8609a7f682e190416c45269d52167ee62d6bfaeb"
   },
   "50605692161043": {
-    "title": "Disclosure Studio - MDFM - Map Fund Level Statements Accounts",
-    "filename": "Disclosure Studio - MDFM - Map Fund Level Statements Accounts.docx",
-    "content_hash": "8f42476ec6fd8665f2128a5b55a1992ca1473200fcbbbffa69b36769f849f2b1"
+    "title": "Map Unmapped Accounts in the Statement Data Models",
+    "filename": "Map Unmapped Accounts in the Statement Data Models.docx",
+    "content_hash": "cf81fd516b8e2684473d0697ec7418e96a10a16850dec1fb1829ad5d40dc2b5e"
   },
   "50605996265107": {
     "title": "Disclosure Studio - MDFM - Create Government Wide Statements",
@@ -7235,9 +7235,9 @@
     "content_hash": "d97189b45ac5692d026bce0355fe3f3343a5066a92ed70163d4ea2995c1cab08"
   },
   "50606014962707": {
-    "title": "Disclosure Studio - MDFM - Create Conversion Entries",
-    "filename": "Disclosure Studio - MDFM - Create Conversion Entries.docx",
-    "content_hash": "c0863ce6f24e971fb244c2daa29d79a0f81495944e1fe78a4d27911e647f8600"
+    "title": "Create and Post Conversion Entries in the Reconciliation for Government-Wide Data Model",
+    "filename": "Create and Post Conversion Entries in the Reconciliation for Government-Wide Data Model.docx",
+    "content_hash": "aba34143fce990d3f766c50aaee3d8e5e7b624ad1f53fb9288760311ba4b8f9f"
   },
   "50606404487827": {
     "title": "Checklist: Disclosure Studio - Finalize MD&A (Management Discussion and Analysis) in your ACFR Report",
@@ -7255,9 +7255,9 @@
     "content_hash": "1d2dc6d46ae61178d8b3b446db78ce63180415647411e7f9f0a2c18e350f88e0"
   },
   "50614029157139": {
-    "title": "Disclosure Studio - MDFM - Upload your Trial Balance",
-    "filename": "Disclosure Studio - MDFM - Upload your Trial Balance.docx",
-    "content_hash": "f190e9678168dbf9014f6c5641b4d0105ead07cc39315be81dc8a5c8219ae4bf"
+    "title": "Manually Upload Data to the MDFM",
+    "filename": "Manually Upload Data to the MDFM.docx",
+    "content_hash": "71b9fd259feec6d65242c7051d06d708e2ee121a071d510263ea6692b3b10b52"
   },
   "50614113646227": {
     "title": "Disclosure Studio - Upload Budgetary Data",
@@ -7520,9 +7520,9 @@
     "content_hash": "bb7812fdbb70e85b54f0aa60613d1b03d8fec626dc8fbde2ad5ee58a3d3b982f"
   },
   "51751365586963": {
-    "title": "Disclosure Studio - MDFM Adjustments - Validate Journal Entries",
-    "filename": "Disclosure Studio - MDFM Adjustments - Validate Journal Entries.docx",
-    "content_hash": "7c0b52083dfea7ccf575def34bfeaacb399980950e368d44a7c053a7a752d674"
+    "title": "Edit, Manage and Validate Existing Adjustments in the MDFM",
+    "filename": "Edit, Manage and Validate Existing Adjustments in the MDFM.docx",
+    "content_hash": "1106ccd6e53ad27583e840bd880c26bd4352c18ad81bf810dedc3a8e0b90fc03"
   },
   "51754294123283": {
     "title": "FAQ: Are There Any Impacts to Having the Data Team Remove or Hide Account Lines?",
@@ -8835,9 +8835,9 @@
     "content_hash": "23f5f3d5f8a897c3a172a805c3b47e310f253c63f3a30bd0edec0e61471cb4fb"
   },
   "53250299788563": {
-    "title": "Disclosure Studio - How to Upload Adjustments",
-    "filename": "Disclosure Studio - How to Upload Adjustments.docx",
-    "content_hash": "9f8a40061ad6d8c92d1141d5e56c7201666982f020a3cc75d40c609c62b7ed87"
+    "title": "Upload Adjustments to the MDFM",
+    "filename": "Upload Adjustments to the MDFM.docx",
+    "content_hash": "21b21cad68772ef745258bc58b07a71e2d14b9664b7bdeee141a2f2eacd13e91"
   },
   "53263471804051": {
     "title": "July 7, 2026",
@@ -8935,9 +8935,9 @@
     "content_hash": "b89ce1c73ba1c26680c70d30ee371ff823a8c6e22603c1a46c6bcd01befcfd38"
   },
   "53641455512851": {
-    "title": "Disclosure Studio - Refresh your Cash Flow",
-    "filename": "Disclosure Studio - Refresh your Cash Flow.docx",
-    "content_hash": "5973defdbd9f4e3358e22500c862c379fbded7fede3f6bd778b3073af8408661"
+    "title": "Disclosure Studio - Refresh Cash Flow Data",
+    "filename": "Disclosure Studio - Refresh Cash Flow Data.docx",
+    "content_hash": "638438b4aee237aa2144a3e8568253b9494c23a96721734275d988f596892fb3"
   },
   "53643175414419": {
     "title": "Gravity GASB 103 Updates Instructions",
@@ -8955,9 +8955,9 @@
     "content_hash": "0595de2b9cc27bb25c699267d11f55aae9159dd2c129eb4d4bad6c24a1a5db1b"
   },
   "53644141438611": {
-    "title": "Video: Disclosure Studio - Local Rules Menu Overview",
-    "filename": "Video Disclosure Studio - Local Rules Menu Overview.docx",
-    "content_hash": "85e347452eb061eed5553ed63593bb43b9686ca3af7b6853a7dfbba0a34847e6"
+    "title": "Navigate Mapping in the Data Model",
+    "filename": "Navigate Mapping in the Data Model.docx",
+    "content_hash": "95ea5f33e3d1cc6a1f31e8bec4307fbb72fa7a35c4f90a1c15b3d845dd5d6003"
   },
   "53646084053907": {
     "title": "FAQ: Can I use Landscape Orientation in my document?",
@@ -9252,7 +9252,7 @@
   "55679649448467": {
     "title": "Map Funds with Shared Rules in the MDFM",
     "filename": "Map Funds with Shared Rules in the MDFM.docx",
-    "content_hash": "9fef5bd29008902813e742d8260aa9e1dfe0a928a80a185fade647b1f4a7afd7"
+    "content_hash": "acc64bd0c5ff7b159101e6c5a3a7d0f9e88af503a56a23352f712c38db61b7e7"
   },
   "55748912211219": {
     "title": "FAQ: What do Contributor Statuses mean on the Collaborators tab?",
@@ -9347,7 +9347,7 @@
   "55948396999059": {
     "title": "Evaluate Major and Non Major-Fund Classifications against GASB 34 Thresholds",
     "filename": "Evaluate Major and Non Major-Fund Classifications against GASB 34 Thresholds.docx",
-    "content_hash": "e7893e26d0e55e63e56974789504966e90a3e49000a908024c9bd21b155e4610"
+    "content_hash": "5abb9af0b192feabc8eb81e4106e60567250ba12e33e974b91b7c7da8593b2e8"
   },
   "56001722776083": {
     "title": "Financials - Import Checkbook Data",
@@ -9988,5 +9988,45 @@
     "title": "Review and Edit a Report in Disclosure Studio",
     "filename": "Review and Edit a Report in Disclosure Studio.docx",
     "content_hash": "399601f4a5684df713876ef0d4a55e357db8cc4e7ec72f2f98f2a0a717a15cc3"
+  },
+  "56832668672275": {
+    "title": "Use Checks to Reconcile Data in the MDFM",
+    "filename": "Use Checks to Reconcile Data in the MDFM.docx",
+    "content_hash": "944c765baec8467043c31e8e14855ef291fc4de23ca7856b43ce45402f3676f3"
+  },
+  "56834752287379": {
+    "title": "Navigate and Manage Table Views in a Data Model",
+    "filename": "Navigate and Manage Table Views in a Data Model.docx",
+    "content_hash": "3c6ba9684bd65566f75ea15151161a75fd4e649c707daebb086cc4603040900b"
+  },
+  "56835525106707": {
+    "title": "Review for and Resolve Rounding Differences in Your Financial Statements",
+    "filename": "Review for and Resolve Rounding Differences in Your Financial Statements.docx",
+    "content_hash": "2fc411da831ae9d847953e79c7a0f05c911c4d18c788c677989bf1ea56d53618"
+  },
+  "56835645992083": {
+    "title": "Review and Balance Fund-Level Statements and Budgetary Schedules with Rounding Adjustments",
+    "filename": "Review and Balance Fund-Level Statements and Budgetary Schedules with Rounding Adjustments.docx",
+    "content_hash": "e86cbf209d6d4e6a57462deae557857f42e74410106ca9b9613d3018f0fff152"
+  },
+  "56835802883859": {
+    "title": "Create and Post a Rounding Adjustment",
+    "filename": "Create and Post a Rounding Adjustment.docx",
+    "content_hash": "a2b67b4884e5f877fb51cfd67e05065933bf19419d84c47653dbce09c0232825"
+  },
+  "56857773271187": {
+    "title": "Start Your Next Report (Roll Forward Process)",
+    "filename": "Start Your Next Report (Roll Forward Process).docx",
+    "content_hash": "6b167519a1a482690724da5c950f92262aed5648db5215f14c4ffa28f836469a"
+  },
+  "56857930730003": {
+    "title": "Review and Finalize your Financial Data in the MDFM",
+    "filename": "Review and Finalize your Financial Data in the MDFM.docx",
+    "content_hash": "9ba42826eb4b8d727e756d38104ce24f9992706154bd2b6ba5220de4bfd194ba"
+  },
+  "56858089575443": {
+    "title": "Reconcile Government-Wide Statements (Statement of Activities and Net Position) for Rounding Differences",
+    "filename": "Reconcile Government-Wide Statements (Statement of Activities and Net Position) for Rounding Differences.docx",
+    "content_hash": "e35d15c73cc0fcca4465ccd0efcaa413b7363b8445675c5d4f8f125a80527886"
   }
 }
