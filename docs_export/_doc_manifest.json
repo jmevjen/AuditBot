@@ -782,7 +782,7 @@
   "30010534750355": {
     "title": "Financials - Manage Your Financial Data",
     "filename": "Financials - Manage Your Financial Data.docx",
-    "content_hash": "b57e62fd0ce42de555de29d63aa1972efd093dd2064af2ed33350d14b912d9dc"
+    "content_hash": "773067ca3f39b3379821e12a0edd49ec800cba01950a8d260b0f71dbf9e9b029"
   },
   "30230391488147": {
     "title": "June 14, 2024",
@@ -7042,7 +7042,7 @@
   "49385982878611": {
     "title": "Build and Manage a Table of Contents in Disclosure Studio",
     "filename": "Build and Manage a Table of Contents in Disclosure Studio.docx",
-    "content_hash": "a2254819c94c86686195b729e2c1c4e336222a84761a1ac48cf1ed8b459d32d8"
+    "content_hash": "389f6fa45f713363040e8539d21c5ca15debd86dbd8f45f2ccea2700f165707a"
   },
   "49386001102611": {
     "title": "Manage the Report Theme and Brand Colors in Report Settings",
@@ -7057,7 +7057,7 @@
   "49386060997395": {
     "title": "Generate a PDF of your Report in Disclosure Studio",
     "filename": "Generate a PDF of your Report in Disclosure Studio.docx",
-    "content_hash": "04e3df1340913e877e874a577e2dc9a1983447b1880f42b58511b4dad0defd0c"
+    "content_hash": "ad7f7a04486919f5e6004aa1c8b5f2b9003fca9952315fc80d23b558ff4ae573"
   },
   "49386372216211": {
     "title": "Create and Format Manual Tables in a Report",
@@ -9987,7 +9987,7 @@
   "56694873606163": {
     "title": "Review and Edit a Report in Disclosure Studio",
     "filename": "Review and Edit a Report in Disclosure Studio.docx",
-    "content_hash": "399601f4a5684df713876ef0d4a55e357db8cc4e7ec72f2f98f2a0a717a15cc3"
+    "content_hash": "27fe66626fb379fad3ff76b0e7b543c01dd5b247a8aad4beda0373ba3d6333be"
   },
   "56832668672275": {
     "title": "Use Checks to Reconcile Data in the MDFM",
@@ -10017,16 +10017,21 @@
   "56857773271187": {
     "title": "Start Your Next Report (Roll Forward Process)",
     "filename": "Start Your Next Report (Roll Forward Process).docx",
-    "content_hash": "6b167519a1a482690724da5c950f92262aed5648db5215f14c4ffa28f836469a"
+    "content_hash": "e298c55dffee633adb7bebfa1dab8244ebaa9b59f62cec88ea05c2bd56814ee3"
   },
   "56857930730003": {
     "title": "Review and Finalize your Financial Data in the MDFM",
     "filename": "Review and Finalize your Financial Data in the MDFM.docx",
-    "content_hash": "9ba42826eb4b8d727e756d38104ce24f9992706154bd2b6ba5220de4bfd194ba"
+    "content_hash": "0d21a595da9558cc00c037532ca101b214653a372b161ab7d76693f5946530b4"
   },
   "56858089575443": {
     "title": "Reconcile Government-Wide Statements (Statement of Activities and Net Position) for Rounding Differences",
     "filename": "Reconcile Government-Wide Statements (Statement of Activities and Net Position) for Rounding Differences.docx",
     "content_hash": "e35d15c73cc0fcca4465ccd0efcaa413b7363b8445675c5d4f8f125a80527886"
+  },
+  "56908897207187": {
+    "title": "Utilize Documents to Store and Reference Files",
+    "filename": "Utilize Documents to Store and Reference Files.docx",
+    "content_hash": "7a7fa8abe3a09b34929802cc05ca42282be3601b69466d705edae379027a7a61"
   }
 }
