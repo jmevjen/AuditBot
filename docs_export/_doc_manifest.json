@@ -7259,11 +7259,6 @@
     "filename": "Manually Upload Data to the MDFM.docx",
     "content_hash": "71b9fd259feec6d65242c7051d06d708e2ee121a071d510263ea6692b3b10b52"
   },
-  "50614113646227": {
-    "title": "Disclosure Studio - Upload Budgetary Data",
-    "filename": "Disclosure Studio - Upload Budgetary Data.docx",
-    "content_hash": "43588eb7fa5eae098399a153e176b0e9fe331cc071ad882687b23d037f0b9a7d"
-  },
   "50621444485779": {
     "title": "Add and Manage a Header in a Report",
     "filename": "Add and Manage a Header in a Report.docx",
@@ -7288,21 +7283,6 @@
     "title": "Checklist: MDFM - Prepare Financial Statements for an ACFR Report",
     "filename": "Checklist MDFM - Prepare Financial Statements for an ACFR Report.docx",
     "content_hash": "c58c1434bc8bb8a1dea3e5651e8ca1172ee313dd3b85af677039492f3b941d48"
-  },
-  "50789404349459": {
-    "title": "Disclosure Studio - Roll your ACFR Forward",
-    "filename": "Disclosure Studio - Roll your ACFR Forward.docx",
-    "content_hash": "c2ed7d751a1474a1f3ebdd8d26440c565cb621d575d6ec94f87afdc2eb6e9cba"
-  },
-  "50826124385811": {
-    "title": "Disclosure Studio - Updating Pivot Views",
-    "filename": "Disclosure Studio - Updating Pivot Views.docx",
-    "content_hash": "37abf64712ac7be768c6427b3f82f569a36d0322cd151b9c4011ebd459ac4e81"
-  },
-  "50826188061203": {
-    "title": "Disclosure Studio - Creating your New Fiscal Period",
-    "filename": "Disclosure Studio - Creating your New Fiscal Period.docx",
-    "content_hash": "c71b47757380f09d71cf1b192e1ecae108b34da3fb6b26db1504de53c18f0feb"
   },
   "50826207690387": {
     "title": "Roll Forward the MDFM and Change the Period of Table Views",
@@ -7364,21 +7344,6 @@
     "filename": "Operational Budgeting - Edit Dashboard Settings.docx",
     "content_hash": "a299f94e97a9be24c796356073b77239441ad030eca3708aaaaf89e56fd8d835"
   },
-  "51214972453011": {
-    "title": "Video: Disclosure Studio - Uploading Data",
-    "filename": "Video Disclosure Studio - Uploading Data.docx",
-    "content_hash": "2602cf16c8d54f8502a2bda873933c4df14ff64b92044cee546a48d517ed77cf"
-  },
-  "51333910403219": {
-    "title": "Disclosure Studio - MDFM - Create a Local Rule",
-    "filename": "Disclosure Studio - MDFM - Create a Local Rule.docx",
-    "content_hash": "32a1734db8e1ed695bf38fc68e55c246dc5edd50bdf6d31066b5e5344314ba38"
-  },
-  "51333964178707": {
-    "title": "Disclosure Studio - MDFM - Edit a Local Rule",
-    "filename": "Disclosure Studio - MDFM - Edit a Local Rule.docx",
-    "content_hash": "8c1191e3465a4a21193b36965f5668582dc5945be521f203c13c07e8c232ca37"
-  },
   "51402321855251": {
     "title": "Capital Budgeting - Reports for Collaborators",
     "filename": "Capital Budgeting - Reports for Collaborators.docx",
@@ -7414,11 +7379,6 @@
     "filename": "Document Building - Manage your Dynamic Figures.docx",
     "content_hash": "ce76cbfbc16507b27d53ec8b997d41e7c4792c7832788796aae93ce0c66427a4"
   },
-  "51612324151059": {
-    "title": "Disclosure Studio - MDFM - Resolve a Local Rule Conflict",
-    "filename": "Disclosure Studio - MDFM - Resolve a Local Rule Conflict.docx",
-    "content_hash": "e412e2e15fedf9a23db281a10bdf134e4f022bcfbd4aa4422f79ead21a8975c2"
-  },
   "51612956454803": {
     "title": "Create and Manage a Team (Group) in Disclosure Studio",
     "filename": "Create and Manage a Team (Group) in Disclosure Studio.docx",
@@ -7433,11 +7393,6 @@
     "title": "Data Updates - Remap Your Data: What to Expect",
     "filename": "Data Updates - Remap Your Data What to Expect.docx",
     "content_hash": "295d32a5dac0c0f927f1a505383ff3fa3910ee863a1d0757a3ae8a2a6fd4c017"
-  },
-  "51635365301907": {
-    "title": "Disclosure Studio - Settings - View the Status of a Data Upload",
-    "filename": "Disclosure Studio - Settings - View the Status of a Data Upload.docx",
-    "content_hash": "3af34caf9bc436adf0112c7cea7ceecc8dc28a7042a6f2e9a82ddbfbec37e314"
   },
   "51646949889683": {
     "title": "Personnel Budgeting - End Position",
@@ -8364,11 +8319,6 @@
     "filename": "Video - Gravity - Utilizing Charts in Gravity.docx",
     "content_hash": "ec57a3306466a71a3e0537bccec7a2067e160ae4bad54f6e67deadd4f8f83f4e"
   },
-  "52655240755859": {
-    "title": "Video - Disclosure Studio - Mapping and Local Rules",
-    "filename": "Video - Disclosure Studio - Mapping and Local Rules.docx",
-    "content_hash": "902920441df617df2f6700c893a7b676b6457b72161a3b6a9ca7b9e90f6915a8"
-  },
   "52657007831571": {
     "title": "FAQ: Why is my Position Count Report missing vacancies or jobs?",
     "filename": "FAQ Why is my Position Count Report missing vacancies or jobs.docx",
@@ -8553,11 +8503,6 @@
     "title": "Video: Digital Budget Book - How to Generate Financial Pages",
     "filename": "Video Digital Budget Book - How to Generate Financial Pages.docx",
     "content_hash": "c57eb8e7230d1571a275a0adf8fecfff5d70a1ab7336416f426ad8f1ff01cd0a"
-  },
-  "52849664862739": {
-    "title": "Video - Disclosure Studio - Making Adjustments",
-    "filename": "Video - Disclosure Studio - Making Adjustments.docx",
-    "content_hash": "604aa1a9d36a6017aefce345b35ca5eb18c071733808159cdbfaab758ae4c59b"
   },
   "52849766195859": {
     "title": "Video - Gravity - HR Roll Forward",
@@ -8878,11 +8823,6 @@
     "title": "Change a Workflow's Step for a Report or a Specific Report Section",
     "filename": "Change a Workflow's Step for a Report or a Specific Report Section.docx",
     "content_hash": "37b3e91882ed7c88b50b2ca5945f57af8e036277310d9e81de2d2938be16e5b7"
-  },
-  "53506681543443": {
-    "title": "Disclosure Studio - Roll your Quarterly/Monthly Report Forward",
-    "filename": "Disclosure Studio - Roll your QuarterlyMonthly Report Forward.docx",
-    "content_hash": "80e040f94fc8ae9672dcb44809dd2a1398f76ff990a2332e3b2dc9525d2ca9a3"
   },
   "53506832675475": {
     "title": "Create and Customize Charts in a Report",
