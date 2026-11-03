@@ -782,7 +782,7 @@
   "30010534750355": {
     "title": "Financials - Manage Your Financial Data",
     "filename": "Financials - Manage Your Financial Data.docx",
-    "content_hash": "773067ca3f39b3379821e12a0edd49ec800cba01950a8d260b0f71dbf9e9b029"
+    "content_hash": "126f91f7de387d084edb4bd751fbd7d078458d3b1a8de2f81741bf5ae75d4cdb"
   },
   "30230391488147": {
     "title": "June 14, 2024",
@@ -7255,9 +7255,9 @@
     "content_hash": "1d2dc6d46ae61178d8b3b446db78ce63180415647411e7f9f0a2c18e350f88e0"
   },
   "50614029157139": {
-    "title": "Manually Upload Data to the MDFM",
-    "filename": "Manually Upload Data to the MDFM.docx",
-    "content_hash": "71b9fd259feec6d65242c7051d06d708e2ee121a071d510263ea6692b3b10b52"
+    "title": "Upload Data to the MDFM",
+    "filename": "Upload Data to the MDFM.docx",
+    "content_hash": "ca3e6a5410025dd07fbabb228266aa115142bb593d63dace8a2968740dd6b94f"
   },
   "50621444485779": {
     "title": "Add and Manage a Header in a Report",
@@ -8822,7 +8822,7 @@
   "53440899045139": {
     "title": "Change a Workflow's Step for a Report or a Specific Report Section",
     "filename": "Change a Workflow's Step for a Report or a Specific Report Section.docx",
-    "content_hash": "37b3e91882ed7c88b50b2ca5945f57af8e036277310d9e81de2d2938be16e5b7"
+    "content_hash": "a9c0e8ad33e1a2bfe8e1fa02809985ea294d98c8283bd07ecd8d45f1ed291e70"
   },
   "53506832675475": {
     "title": "Create and Customize Charts in a Report",
@@ -9978,5 +9978,10 @@
     "title": "October 27, 2026",
     "filename": "October 27, 2026.docx",
     "content_hash": "a1b825dbb17376bba6bb005ec33f7545e46462f344abb84f4ff3c97762abd59c"
+  },
+  "57066272674451": {
+    "title": "Financials - Checklist for Admins: Getting Started with the Financials Tool",
+    "filename": "Financials - Checklist for Admins Getting Started with the Financials Tool.docx",
+    "content_hash": "1cbe28e83c4e71e67b4e98aba0264c847a3b308771908bb71109ddeb8de0fd62"
   }
 }
