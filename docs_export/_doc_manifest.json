@@ -7027,7 +7027,7 @@
   "49385812387603": {
     "title": "Add and Manage Automated MDFM Tables in a Report",
     "filename": "Add and Manage Automated MDFM Tables in a Report.docx",
-    "content_hash": "c3f6b796925a6e748f06f2703beff9429bf8acde079d2120ad803f0be1259e36"
+    "content_hash": "a1355eb20578711afc0d315f3dcba5faa0ceeb1502931444d810adf94c181907"
   },
   "49385909554451": {
     "title": "Create a New Table View for a Data Model in the MDFM",
@@ -7042,12 +7042,12 @@
   "49385982878611": {
     "title": "Build and Manage a Table of Contents in Disclosure Studio",
     "filename": "Build and Manage a Table of Contents in Disclosure Studio.docx",
-    "content_hash": "18aacaac71b6c01917431880f30bbf4c03ee616ed2be8d72e9205dfb9556f7c0"
+    "content_hash": "345cf1a4ff35a22e50eff5c016d2f871e8269b9f074920df9bfbd17c051728e3"
   },
   "49386001102611": {
     "title": "Manage the Report Theme and Brand Colors in Report Settings",
     "filename": "Manage the Report Theme and Brand Colors in Report Settings.docx",
-    "content_hash": "88574e764684c836dc029ab2f9b8a03c0cd7e7a47e134c8158fa6d850e2a0c6c"
+    "content_hash": "08824dbb4b2603fefe0468f9d83b6538b33d4c0f4a82aab8a41482d73d287159"
   },
   "49386009729171": {
     "title": "Reference a Page Number for Specific Content within Narrative Text",
@@ -7287,7 +7287,7 @@
   "50826207690387": {
     "title": "Roll Forward the MDFM and Change the Period of Table Views",
     "filename": "Roll Forward the MDFM and Change the Period of Table Views.docx",
-    "content_hash": "f2e6ed56a0efb4ade394164ab14550266576cc469e40aaa354f2468873d628e6"
+    "content_hash": "88d14cb9550b49bf7daca49e51cf759be0fb657aeae1533b06ea2f5b0133f1f4"
   },
   "50826216432659": {
     "title": "Copy and Roll Forward a Report in Disclosure Studio",
@@ -7477,7 +7477,7 @@
   "51751365586963": {
     "title": "Edit, Manage and Validate Existing Adjustments in the MDFM",
     "filename": "Edit, Manage and Validate Existing Adjustments in the MDFM.docx",
-    "content_hash": "1106ccd6e53ad27583e840bd880c26bd4352c18ad81bf810dedc3a8e0b90fc03"
+    "content_hash": "a9768b056081dca332d27bd6b82ff6ee24378a1f462ec5a7924e7f455f379cba"
   },
   "51754294123283": {
     "title": "FAQ: Are There Any Impacts to Having the Data Team Remove or Hide Account Lines?",
@@ -8269,11 +8269,6 @@
     "filename": "FAQ How do I export my Operational Budget to my ERP.docx",
     "content_hash": "7122f0fec3ea093885187a7b7bae7ac7525f6b60f6108246cd08d689153f136f"
   },
-  "52525542869779": {
-    "title": "FAQ: Why is my Position Count Report missing vacancies or jobs?",
-    "filename": "FAQ Why is my Position Count Report missing vacancies or jobs.docx",
-    "content_hash": "f25bc5e560be1f5baf55bf7768a68c3e18c0930ef0a155c077f16f447b2b13f5"
-  },
   "52552759440403": {
     "title": "Video - Gravity - GASB 88 Debt Management Templates",
     "filename": "Video - Gravity - GASB 88 Debt Management Templates.docx",
@@ -8318,11 +8313,6 @@
     "title": "Video - Gravity - Utilizing Charts in Gravity",
     "filename": "Video - Gravity - Utilizing Charts in Gravity.docx",
     "content_hash": "ec57a3306466a71a3e0537bccec7a2067e160ae4bad54f6e67deadd4f8f83f4e"
-  },
-  "52657007831571": {
-    "title": "FAQ: Why is my Position Count Report missing vacancies or jobs?",
-    "filename": "FAQ Why is my Position Count Report missing vacancies or jobs.docx",
-    "content_hash": "f25bc5e560be1f5baf55bf7768a68c3e18c0930ef0a155c077f16f447b2b13f5"
   },
   "52684657130643": {
     "title": "Video - Disclosure Studio - ACFR Overview",
@@ -8827,7 +8817,7 @@
   "53506832675475": {
     "title": "Create and Customize Charts in a Report",
     "filename": "Create and Customize Charts in a Report.docx",
-    "content_hash": "b342f6fec123500f78fc39d983433ba3eae59c29fa89f74d4809a9c8e7229cc8"
+    "content_hash": "712fe418bc59c3b39c3430b98869e621e2d9f38b002cfc9fae0e7fa2664ceae2"
   },
   "53507299156499": {
     "title": "Build and Manage Group Content Blocks in a Report",
@@ -8953,11 +8943,6 @@
     "title": "ClearGov Rocketlane - Collaborate with your ClearGov Team",
     "filename": "ClearGov Rocketlane - Collaborate with your ClearGov Team.docx",
     "content_hash": "0e3588560b24ed77ac644e51f6119d1b38a2ce9c903a5038a0b2a2bfac5e6e0c"
-  },
-  "53678199188371": {
-    "title": "Add and Manage Files in Document Storage",
-    "filename": "Add and Manage Files in Document Storage.docx",
-    "content_hash": "79a32e688e838a60d32e15d6498adad26d143b249490b3d2b878b7f451ec3662"
   },
   "53873894859155": {
     "title": "Create a Report in Disclosure Studio",
